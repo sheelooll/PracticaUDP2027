@@ -19,6 +19,10 @@ Abre <http://localhost:8080>. No hay que instalar ni compilar nada. Abrir `index
 
 Tests de ejemplo para «Unirse a test»: `PY-CONTROL-3` con clave `bucles27`, y `PY-SOLEMNE-3` con clave `objetos27`.
 
+## Publicación
+
+Cada cambio en `main` publica la carpeta `frontend/` en <https://sheelooll.github.io/PracticaUDP2027/> (`.github/workflows/pages.yml`). Requiere elegir «GitHub Actions» en *Settings → Pages*. El sitio es público, incluidas las contraseñas de prueba y las soluciones de los JSON.
+
 ## Estructura
 
 ```
