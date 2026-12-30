@@ -1,0 +1,775 @@
+[
+  {
+    "id": "ej-01",
+    "nombre": "Ficha de estudiante",
+    "tema": "variables",
+    "subtema": "Asignación",
+    "tipo": "arrastre",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "Completa el programa para que guarde los datos de una estudiante y muestre su ficha en una línea.",
+    "fecha": "2026-10-14",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "nombre = {{\"Antonia\"}}\nedad = {{19}}\npromedio = 5.8\nprint({{f\"{nombre} tiene {edad} años y promedio {promedio}\"}})",
+      "distractores": [
+        "Antonia",
+        "edad == 19"
+      ],
+      "salidaEsperada": "Antonia tiene 19 años y promedio 5.8"
+    }
+  },
+  {
+    "id": "ej-02",
+    "nombre": "Boleta con IVA",
+    "tema": "variables",
+    "subtema": "Tipos numéricos",
+    "tipo": "explicacion",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "Un cálculo de boleta con el impuesto incluido, explicado línea por línea.",
+    "fecha": "2026-11-20",
+    "autorId": "prof-01",
+    "contenido": {
+      "lineas": [
+        {
+          "codigo": "neto = 12000",
+          "explicacion": "Asigna el entero 12000 a la variable neto, el precio sin impuesto"
+        },
+        {
+          "codigo": "iva = neto * 0.19",
+          "explicacion": "Multiplica el neto por 0.19 para calcular el impuesto; el resultado es un decimal (float)"
+        },
+        {
+          "codigo": "total = round(neto + iva)",
+          "explicacion": "Suma neto e iva y redondea el resultado a un entero"
+        },
+        {
+          "codigo": "print(\"Total:\", total)",
+          "explicacion": "Muestra en pantalla el texto Total: seguido del valor de total"
+        }
+      ],
+      "salidaEsperada": "Total: 14280"
+    }
+  },
+  {
+    "id": "ej-03",
+    "nombre": "Conversor de temperatura",
+    "tema": "variables",
+    "subtema": "Conversión de tipos",
+    "tipo": "desde-cero",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "El sensor entrega la temperatura como texto. Convierte \"25\" a número, pásala a Fahrenheit (C × 9 / 5 + 32) y muestra el resultado.",
+    "fecha": "2026-09-23",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "lectura = \"25\"\n# Convierte la lectura y calcula los grados Fahrenheit",
+      "solucion": "lectura = \"25\"\ncelsius = float(lectura)\nfahrenheit = celsius * 9 / 5 + 32\nprint(fahrenheit)",
+      "requiere": [
+        "conversion",
+        "print"
+      ],
+      "salidaEsperada": "77.0",
+      "casos": []
+    }
+  },
+  {
+    "id": "ej-04",
+    "nombre": "Aprobado o reprobado",
+    "tema": "condicionales",
+    "subtema": "if / else",
+    "tipo": "arrastre",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "En Chile se aprueba con nota 4.0 o superior. Completa la condición y las ramas.",
+    "fecha": "2026-10-30",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "nota = 4.0\n{{if}} nota {{>=}} 4.0:\n    print(\"Aprobado\")\n{{else}}:\n    print(\"Reprobado\")",
+      "distractores": [
+        "elif",
+        "<=",
+        "while"
+      ],
+      "salidaEsperada": "Aprobado"
+    }
+  },
+  {
+    "id": "ej-05",
+    "nombre": "Tarifa del metro",
+    "tema": "condicionales",
+    "subtema": "elif",
+    "tipo": "explicacion",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Así decide un programa la tarifa según la hora del día.",
+    "fecha": "2026-12-06",
+    "autorId": "prof-01",
+    "contenido": {
+      "lineas": [
+        {
+          "codigo": "hora = 8",
+          "explicacion": "Guarda la hora 8 en la variable hora"
+        },
+        {
+          "codigo": "if 7 <= hora < 9:",
+          "explicacion": "Comprueba si la hora está entre las 7 y antes de las 9, el horario punta"
+        },
+        {
+          "codigo": "    tarifa = 870",
+          "explicacion": "Si la condición es verdadera, asigna la tarifa punta de 870"
+        },
+        {
+          "codigo": "elif hora < 7:",
+          "explicacion": "Si la primera condición fue falsa, comprueba si la hora es menor que 7"
+        },
+        {
+          "codigo": "    tarifa = 710",
+          "explicacion": "En ese caso asigna la tarifa baja de 710"
+        },
+        {
+          "codigo": "else:",
+          "explicacion": "Cubre cualquier otra hora que no cumplió las condiciones anteriores"
+        },
+        {
+          "codigo": "    tarifa = 790",
+          "explicacion": "Asigna la tarifa normal de 790"
+        },
+        {
+          "codigo": "print(tarifa)",
+          "explicacion": "Muestra en pantalla la tarifa elegida"
+        }
+      ],
+      "salidaEsperada": "870"
+    }
+  },
+  {
+    "id": "ej-06",
+    "nombre": "Año bisiesto",
+    "tema": "condicionales",
+    "subtema": "Operadores lógicos",
+    "tipo": "desde-cero",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Un año es bisiesto si es divisible por 4 y no por 100, o si es divisible por 400. Escribe la función es_bisiesto(anio) y muestra el resultado para 2028.",
+    "fecha": "2026-10-09",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "def es_bisiesto(anio):\n    # Devuelve True o False\n    pass",
+      "solucion": "def es_bisiesto(anio):\n    if anio % 400 == 0:\n        return True\n    return anio % 4 == 0 and anio % 100 != 0\n\nprint(es_bisiesto(2028))",
+      "requiere": [
+        "def",
+        "return",
+        "print"
+      ],
+      "salidaEsperada": "True",
+      "casos": [
+        {
+          "entrada": "es_bisiesto(2028)",
+          "salida": "True"
+        },
+        {
+          "entrada": "es_bisiesto(1900)",
+          "salida": "False"
+        },
+        {
+          "entrada": "es_bisiesto(2000)",
+          "salida": "True"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ej-07",
+    "nombre": "Suma de pares",
+    "tema": "bucles",
+    "subtema": "Acumuladores",
+    "tipo": "arrastre",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "Completa el bucle para sumar los números pares del 1 al 10.",
+    "fecha": "2026-11-15",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "total = {{0}}\nfor n in {{range(1, 11)}}:\n    if n % 2 {{==}} 0:\n        total {{+=}} n\nprint(total)",
+      "distractores": [
+        "range(1, 10)",
+        "=",
+        "1"
+      ],
+      "salidaEsperada": "30"
+    }
+  },
+  {
+    "id": "ej-08",
+    "nombre": "Cuenta regresiva",
+    "tema": "bucles",
+    "subtema": "while",
+    "tipo": "explicacion",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "Observa cómo avanza y cuándo termina este bucle.",
+    "fecha": "2026-09-18",
+    "autorId": "prof-01",
+    "contenido": {
+      "lineas": [
+        {
+          "codigo": "segundos = 3",
+          "explicacion": "Asigna 3 a la variable segundos, el punto de partida del contador"
+        },
+        {
+          "codigo": "while segundos > 0:",
+          "explicacion": "Repite el bloque mientras segundos sea mayor que cero"
+        },
+        {
+          "codigo": "    print(segundos)",
+          "explicacion": "Muestra en pantalla el valor actual de segundos"
+        },
+        {
+          "codigo": "    segundos -= 1",
+          "explicacion": "Resta uno al contador para que el bucle termine"
+        },
+        {
+          "codigo": "print(\"Despegue\")",
+          "explicacion": "Cuando el bucle termina, muestra el mensaje Despegue"
+        }
+      ],
+      "salidaEsperada": "3\n2\n1\nDespegue"
+    }
+  },
+  {
+    "id": "ej-09",
+    "nombre": "Tabla de multiplicar",
+    "tema": "bucles",
+    "subtema": "for y range",
+    "tipo": "desde-cero",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "Muestra la tabla del 7, desde 7 x 1 hasta 7 x 5, con el formato «7 x 1 = 7».",
+    "fecha": "2026-10-25",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "numero = 7\n# Recorre del 1 al 5",
+      "solucion": "numero = 7\nfor i in range(1, 6):\n    print(f\"{numero} x {i} = {numero * i}\")",
+      "requiere": [
+        "for",
+        "print"
+      ],
+      "salidaEsperada": "7 x 1 = 7\n7 x 2 = 14\n7 x 3 = 21\n7 x 4 = 28\n7 x 5 = 35",
+      "casos": []
+    }
+  },
+  {
+    "id": "ej-10",
+    "nombre": "Función con descuento",
+    "tema": "funciones",
+    "subtema": "Valores por defecto",
+    "tipo": "arrastre",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Completa una función que aplique un descuento, de 10 % si no se indica otro.",
+    "fecha": "2026-12-01",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "{{def}} aplicar_descuento(precio, {{porcentaje=10}}):\n    rebaja = precio * porcentaje / 100\n    {{return}} precio - rebaja\n\nprint(aplicar_descuento({{20000}}))",
+      "distractores": [
+        "print",
+        "porcentaje==10",
+        "class"
+      ],
+      "salidaEsperada": "18000.0"
+    }
+  },
+  {
+    "id": "ej-11",
+    "nombre": "Factorial recursivo",
+    "tema": "funciones",
+    "subtema": "Recursión",
+    "tipo": "explicacion",
+    "uso": "clase",
+    "dificultad": 3,
+    "elo": 1500,
+    "enunciado": "La función se llama a sí misma. Fíjate en qué momento se detiene.",
+    "fecha": "2026-10-04",
+    "autorId": "prof-01",
+    "contenido": {
+      "lineas": [
+        {
+          "codigo": "def factorial(n):",
+          "explicacion": "Define la función factorial, que recibe el parámetro n"
+        },
+        {
+          "codigo": "    if n <= 1:",
+          "explicacion": "Comprueba el caso base: si n es menor o igual a uno"
+        },
+        {
+          "codigo": "        return 1",
+          "explicacion": "En el caso base devuelve 1 y detiene la recursión"
+        },
+        {
+          "codigo": "    return n * factorial(n - 1)",
+          "explicacion": "Devuelve n multiplicado por el factorial de n menos uno, llamando a la misma función"
+        },
+        {
+          "codigo": "print(factorial(5))",
+          "explicacion": "Llama a la función con 5 y muestra el resultado en pantalla"
+        }
+      ],
+      "salidaEsperada": "120"
+    }
+  },
+  {
+    "id": "ej-12",
+    "nombre": "Promedio de notas",
+    "tema": "funciones",
+    "subtema": "return",
+    "tipo": "desde-cero",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "Escribe la función promedio(notas), que recibe una lista y devuelve el promedio redondeado a un decimal. Muestra el promedio de [5.5, 6.2, 4.8].",
+    "fecha": "2026-11-10",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "def promedio(notas):\n    pass",
+      "solucion": "def promedio(notas):\n    return round(sum(notas) / len(notas), 1)\n\nprint(promedio([5.5, 6.2, 4.8]))",
+      "requiere": [
+        "def",
+        "return",
+        "print"
+      ],
+      "salidaEsperada": "5.5",
+      "casos": [
+        {
+          "entrada": "promedio([5.5, 6.2, 4.8])",
+          "salida": "5.5"
+        },
+        {
+          "entrada": "promedio([7.0])",
+          "salida": "7.0"
+        },
+        {
+          "entrada": "promedio([1.0, 7.0])",
+          "salida": "4.0"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ej-13",
+    "nombre": "Contador de palabras",
+    "tema": "estructuras",
+    "subtema": "Diccionarios",
+    "tipo": "arrastre",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Completa el programa que cuenta cuántas veces aparece cada palabra.",
+    "fecha": "2026-09-13",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "texto = \"sol mar sol cielo mar sol\"\nconteo = {{dict()}}\nfor palabra in texto.{{split()}}:\n    conteo[palabra] = conteo.{{get(palabra, 0)}} + 1\nprint(conteo)",
+      "distractores": [
+        "list()",
+        "join()",
+        "get(0, palabra)"
+      ],
+      "salidaEsperada": "{'sol': 3, 'mar': 2, 'cielo': 1}"
+    }
+  },
+  {
+    "id": "ej-14",
+    "nombre": "Filtro de aprobados",
+    "tema": "estructuras",
+    "subtema": "Comprensiones",
+    "tipo": "explicacion",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Así se construye una lista nueva a partir de otra.",
+    "fecha": "2026-10-20",
+    "autorId": "prof-01",
+    "contenido": {
+      "lineas": [
+        {
+          "codigo": "notas = [3.5, 6.1, 4.0, 2.9]",
+          "explicacion": "Crea una lista con cuatro notas"
+        },
+        {
+          "codigo": "aprobadas = [n for n in notas if n >= 4.0]",
+          "explicacion": "Crea una nueva lista por comprensión solo con las notas mayores o iguales a 4.0"
+        },
+        {
+          "codigo": "aprobadas.sort(reverse=True)",
+          "explicacion": "Ordena la lista de mayor a menor"
+        },
+        {
+          "codigo": "print(aprobadas)",
+          "explicacion": "Muestra en pantalla la lista de aprobadas ordenada"
+        }
+      ],
+      "salidaEsperada": "[6.1, 4.0]"
+    }
+  },
+  {
+    "id": "ej-15",
+    "nombre": "Inventario de bodega",
+    "tema": "estructuras",
+    "subtema": "Diccionarios",
+    "tipo": "desde-cero",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Con el diccionario inventario, muestra el nombre de cada producto con menos de 5 unidades, uno por línea.",
+    "fecha": "2026-11-26",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "inventario = {\"teclado\": 12, \"mouse\": 3, \"monitor\": 7, \"cable\": 1}",
+      "solucion": "inventario = {\"teclado\": 12, \"mouse\": 3, \"monitor\": 7, \"cable\": 1}\nfor producto, unidades in inventario.items():\n    if unidades < 5:\n        print(producto)",
+      "requiere": [
+        "for",
+        "if",
+        "print"
+      ],
+      "salidaEsperada": "mouse\ncable",
+      "casos": []
+    }
+  },
+  {
+    "id": "ej-16",
+    "nombre": "Clase Mascota",
+    "tema": "poo",
+    "subtema": "Clases y objetos",
+    "tipo": "arrastre",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Completa la clase para que cada mascota guarde su nombre y se presente.",
+    "fecha": "2026-09-29",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "{{class}} Mascota:\n    def {{__init__}}(self, nombre):\n        {{self.nombre}} = nombre\n\n    def presentarse(self):\n        return f\"Soy {self.nombre}\"\n\nprint({{Mascota(\"Kira\")}}.presentarse())",
+      "distractores": [
+        "def",
+        "init",
+        "nombre",
+        "Mascota.Kira"
+      ],
+      "salidaEsperada": "Soy Kira"
+    }
+  },
+  {
+    "id": "ej-17",
+    "nombre": "Cuenta bancaria",
+    "tema": "poo",
+    "subtema": "Métodos",
+    "tipo": "explicacion",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "El papel de cada línea en una clase con atributos y métodos.",
+    "fecha": "2026-11-05",
+    "autorId": "prof-01",
+    "contenido": {
+      "lineas": [
+        {
+          "codigo": "class Cuenta:",
+          "explicacion": "Define la clase Cuenta, el molde para crear objetos"
+        },
+        {
+          "codigo": "    def __init__(self, saldo):",
+          "explicacion": "Define el constructor, que recibe el saldo inicial al crear el objeto"
+        },
+        {
+          "codigo": "        self.saldo = saldo",
+          "explicacion": "Guarda el saldo como atributo del objeto"
+        },
+        {
+          "codigo": "    def depositar(self, monto):",
+          "explicacion": "Define el método depositar, que recibe un monto"
+        },
+        {
+          "codigo": "        self.saldo += monto",
+          "explicacion": "Suma el monto al saldo del objeto"
+        },
+        {
+          "codigo": "cuenta = Cuenta(1000)",
+          "explicacion": "Crea un objeto Cuenta con saldo inicial 1000"
+        },
+        {
+          "codigo": "cuenta.depositar(500)",
+          "explicacion": "Llama al método depositar para sumar 500 al saldo"
+        },
+        {
+          "codigo": "print(cuenta.saldo)",
+          "explicacion": "Muestra en pantalla el saldo final de la cuenta"
+        }
+      ],
+      "salidaEsperada": "1500"
+    }
+  },
+  {
+    "id": "ej-18",
+    "nombre": "Figuras con herencia",
+    "tema": "poo",
+    "subtema": "Herencia",
+    "tipo": "desde-cero",
+    "uso": "clase",
+    "dificultad": 3,
+    "elo": 1500,
+    "enunciado": "Crea la clase Figura con un método area() que devuelva 0. Luego crea Rectangulo, que herede de Figura, reciba ancho y alto, y calcule su área. Muestra el área de un rectángulo de 4 por 3.",
+    "fecha": "2026-09-08",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "class Figura:\n    def area(self):\n        return 0\n\n# Crea Rectangulo a partir de Figura",
+      "solucion": "class Figura:\n    def area(self):\n        return 0\n\nclass Rectangulo(Figura):\n    def __init__(self, ancho, alto):\n        self.ancho = ancho\n        self.alto = alto\n\n    def area(self):\n        return self.ancho * self.alto\n\nprint(Rectangulo(4, 3).area())",
+      "requiere": [
+        "class",
+        "herencia",
+        "def",
+        "return",
+        "print"
+      ],
+      "salidaEsperada": "12",
+      "casos": [
+        {
+          "entrada": "Rectangulo(4, 3).area()",
+          "salida": "12"
+        },
+        {
+          "entrada": "Rectangulo(10, 2).area()",
+          "salida": "20"
+        },
+        {
+          "entrada": "Figura().area()",
+          "salida": "0"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ej-19",
+    "nombre": "División segura",
+    "tema": "archivos",
+    "subtema": "try / except",
+    "tipo": "arrastre",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Completa el manejo del error para que el programa no se detenga al dividir por cero.",
+    "fecha": "2026-10-15",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "{{try}}:\n    resultado = 10 / 0\n{{except}} {{ZeroDivisionError}}:\n    resultado = None\nprint(\"Resultado:\", resultado)",
+      "distractores": [
+        "catch",
+        "ValueError",
+        "if"
+      ],
+      "salidaEsperada": "Resultado: None"
+    }
+  },
+  {
+    "id": "ej-20",
+    "nombre": "Validar edad",
+    "tema": "archivos",
+    "subtema": "raise",
+    "tipo": "explicacion",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Así se lanza un error y se captura sin detener el programa.",
+    "fecha": "2026-11-21",
+    "autorId": "prof-01",
+    "contenido": {
+      "lineas": [
+        {
+          "codigo": "def validar(edad):",
+          "explicacion": "Define la función validar, que recibe la edad"
+        },
+        {
+          "codigo": "    if edad < 0:",
+          "explicacion": "Comprueba si la edad es menor que cero, un valor negativo"
+        },
+        {
+          "codigo": "        raise ValueError(\"Edad inválida\")",
+          "explicacion": "Lanza un error ValueError con un mensaje"
+        },
+        {
+          "codigo": "    return edad",
+          "explicacion": "Si la edad es válida, la devuelve"
+        },
+        {
+          "codigo": "try:",
+          "explicacion": "Abre un bloque donde puede ocurrir un error"
+        },
+        {
+          "codigo": "    validar(-3)",
+          "explicacion": "Llama a la función validar con un número negativo"
+        },
+        {
+          "codigo": "except ValueError as error:",
+          "explicacion": "Captura el error ValueError y lo guarda en la variable error"
+        },
+        {
+          "codigo": "    print(error)",
+          "explicacion": "Muestra en pantalla el mensaje del error"
+        }
+      ],
+      "salidaEsperada": "Edad inválida"
+    }
+  },
+  {
+    "id": "ej-21",
+    "nombre": "Convertir con cuidado",
+    "tema": "archivos",
+    "subtema": "try / except",
+    "tipo": "desde-cero",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Escribe a_entero(texto), que convierta un texto a entero y devuelva 0 si no es posible. Muestra el resultado de \"42\" y de \"hola\".",
+    "fecha": "2026-09-24",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "def a_entero(texto):\n    pass",
+      "solucion": "def a_entero(texto):\n    try:\n        return int(texto)\n    except ValueError:\n        return 0\n\nprint(a_entero(\"42\"))\nprint(a_entero(\"hola\"))",
+      "requiere": [
+        "def",
+        "try",
+        "return",
+        "print"
+      ],
+      "salidaEsperada": "42\n0",
+      "casos": [
+        {
+          "entrada": "a_entero(\"42\")",
+          "salida": "42"
+        },
+        {
+          "entrada": "a_entero(\"hola\")",
+          "salida": "0"
+        },
+        {
+          "entrada": "a_entero(\"-7\")",
+          "salida": "-7"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ej-22",
+    "nombre": "Control: buscar el mayor",
+    "tema": "bucles",
+    "subtema": "for y range",
+    "tipo": "arrastre",
+    "uso": "control",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Completa el recorrido para encontrar el número mayor sin usar max().",
+    "fecha": "2026-10-31",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "numeros = [8, 23, 15, 4]\nmayor = {{numeros[0]}}\nfor n in {{numeros}}:\n    {{if n > mayor}}:\n        mayor = {{n}}\nprint(mayor)",
+      "distractores": [
+        "if n < mayor",
+        "0",
+        "mayor"
+      ],
+      "salidaEsperada": "23"
+    }
+  },
+  {
+    "id": "ej-23",
+    "nombre": "Control: contar vocales",
+    "tema": "bucles",
+    "subtema": "Acumuladores",
+    "tipo": "desde-cero",
+    "uso": "control",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Escribe contar_vocales(texto), que devuelva cuántas vocales hay. Muestra el resultado de \"programacion\".",
+    "fecha": "2026-12-07",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "def contar_vocales(texto):\n    pass",
+      "solucion": "def contar_vocales(texto):\n    total = 0\n    for letra in texto:\n        if letra in \"aeiou\":\n            total += 1\n    return total\n\nprint(contar_vocales(\"programacion\"))",
+      "requiere": [
+        "def",
+        "for",
+        "return",
+        "print"
+      ],
+      "salidaEsperada": "5",
+      "casos": [
+        {
+          "entrada": "contar_vocales(\"programacion\")",
+          "salida": "5"
+        },
+        {
+          "entrada": "contar_vocales(\"xyz\")",
+          "salida": "0"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ej-24",
+    "nombre": "Solemne: ranking de puntajes",
+    "tema": "estructuras",
+    "subtema": "Diccionarios",
+    "tipo": "arrastre",
+    "uso": "solemne",
+    "dificultad": 3,
+    "elo": 1500,
+    "enunciado": "Completa el programa para mostrar a la persona con el puntaje más alto.",
+    "fecha": "2026-10-10",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "puntajes = {\"Ana\": 82, \"Luis\": 95}\nmejor = None\nfor nombre, puntos in {{puntajes.items()}}:\n    if mejor is None or {{puntos > puntajes[mejor]}}:\n        mejor = {{nombre}}\nprint(mejor, {{puntajes[mejor]}})",
+      "distractores": [
+        "puntajes.keys()",
+        "puntos < puntajes[mejor]",
+        "puntos",
+        "mejor[puntajes]"
+      ],
+      "salidaEsperada": "Luis 95"
+    }
+  },
+  {
+    "id": "ej-25",
+    "nombre": "Solemne: carrito de compras",
+    "tema": "poo",
+    "subtema": "Métodos",
+    "tipo": "desde-cero",
+    "uso": "solemne",
+    "dificultad": 3,
+    "elo": 1500,
+    "enunciado": "Crea la clase Carrito con los métodos agregar(nombre, precio) y total(). Agrega «pan» a 1500 y «leche» a 1200, y muestra el total.",
+    "fecha": "2026-11-16",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "class Carrito:\n    pass",
+      "solucion": "class Carrito:\n    def __init__(self):\n        self.items = []\n\n    def agregar(self, nombre, precio):\n        self.items.append((nombre, precio))\n\n    def total(self):\n        return sum(precio for _, precio in self.items)\n\ncarrito = Carrito()\ncarrito.agregar(\"pan\", 1500)\ncarrito.agregar(\"leche\", 1200)\nprint(carrito.total())",
+      "requiere": [
+        "class",
+        "def",
+        "return",
+        "print"
+      ],
+      "salidaEsperada": "2700",
+      "casos": []
+    }
+  }
+]

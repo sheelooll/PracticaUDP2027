@@ -1,0 +1,76 @@
+[
+  {
+    "id": "variables",
+    "nombre": "Variables y tipos",
+    "descripcion": "Nombres, asignación, tipos básicos y conversión",
+    "subtemas": [
+      "Asignación",
+      "Tipos numéricos",
+      "Cadenas",
+      "Conversión de tipos"
+    ]
+  },
+  {
+    "id": "condicionales",
+    "nombre": "Condicionales",
+    "descripcion": "Decisiones con if, elif y else",
+    "subtemas": [
+      "if / else",
+      "elif",
+      "Operadores lógicos"
+    ]
+  },
+  {
+    "id": "bucles",
+    "nombre": "Bucles",
+    "descripcion": "Repetición con for y while",
+    "subtemas": [
+      "for y range",
+      "while",
+      "break y continue",
+      "Acumuladores"
+    ]
+  },
+  {
+    "id": "funciones",
+    "nombre": "Funciones",
+    "descripcion": "Definición, parámetros y retorno",
+    "subtemas": [
+      "Parámetros",
+      "return",
+      "Valores por defecto",
+      "Recursión"
+    ]
+  },
+  {
+    "id": "estructuras",
+    "nombre": "Estructuras de datos",
+    "descripcion": "Listas, tuplas, diccionarios y conjuntos",
+    "subtemas": [
+      "Listas",
+      "Diccionarios",
+      "Tuplas y conjuntos",
+      "Comprensiones"
+    ]
+  },
+  {
+    "id": "poo",
+    "nombre": "Programación orientada a objetos",
+    "descripcion": "Clases, objetos, métodos y herencia",
+    "subtemas": [
+      "Clases y objetos",
+      "Métodos",
+      "Herencia"
+    ]
+  },
+  {
+    "id": "archivos",
+    "nombre": "Archivos y excepciones",
+    "descripcion": "Lectura, escritura y manejo de errores",
+    "subtemas": [
+      "Lectura y escritura",
+      "try / except",
+      "raise"
+    ]
+  }
+]

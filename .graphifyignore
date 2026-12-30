@@ -1,0 +1,7 @@
+data/
+tests/e2e/node_modules/
+tests/e2e/capturas/
+.claude/
+.tools/
+skills-lock.json
+package-lock.json

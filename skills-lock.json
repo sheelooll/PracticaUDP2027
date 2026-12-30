@@ -1,0 +1,29 @@
+{
+  "skills": {
+    "frontend-design": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "installMode": "copy",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "graphify": {
+      "commit": "5e47ba759087462481ac1903a94134d394b83c48",
+      "computedHash": "186204c1508465eef9e089064baae965b194baecad1906afcc37e4b384bb8745",
+      "installMode": "copy",
+      "skillPath": "graphify/skill.md",
+      "source": "Graphify-Labs/graphify",
+      "sourceType": "github"
+    },
+    "playwright-cli": {
+      "commit": "030f1f2d2e9462631507ec8a4957d79d5f9ae5c5",
+      "computedHash": "96f6387ae279535deef88f8cb397c60b5bc4a3902c7f987e1b44920f746cd277",
+      "installMode": "copy",
+      "skillPath": "skills/playwright-cli/SKILL.md",
+      "source": "microsoft/playwright-cli",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

@@ -1,0 +1,11 @@
+MANEJO DE EXCEPCIONES
+
+try:
+    numero = int(texto)
+except ValueError:
+    print("Eso no es un número entero")
+
+Captura siempre el error más específico posible.
+Evita usar except sin indicar el tipo de error.
+
+Para archivos usa with: cierra el archivo aunque ocurra un error.

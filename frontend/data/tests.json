@@ -1,0 +1,22 @@
+[
+  {
+    "id": "PY-CONTROL-3",
+    "clave": "bucles27",
+    "nombre": "Control 3: bucles",
+    "creado": "2026-12-14",
+    "ejercicios": [
+      "ej-22",
+      "ej-23"
+    ]
+  },
+  {
+    "id": "PY-SOLEMNE-3",
+    "clave": "objetos27",
+    "nombre": "Solemne 3: estructuras y objetos",
+    "creado": "2026-12-21",
+    "ejercicios": [
+      "ej-24",
+      "ej-25"
+    ]
+  }
+]

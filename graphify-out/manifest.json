@@ -1,0 +1,356 @@
+{
+  "frontend/css/base.css": {
+    "mtime": 1798648388.1323352,
+    "seen": 1798648685.0150514,
+    "ast_hash": "b95fb040406d355348988dc63d8badaa",
+    "semantic_hash": ""
+  },
+  "frontend/css/componentes.css": {
+    "mtime": 1798648388.1327827,
+    "seen": 1798648685.0151353,
+    "ast_hash": "9cbdca19744514efc6c8c6b3b61c03a3",
+    "semantic_hash": ""
+  },
+  "frontend/css/vistas.css": {
+    "mtime": 1798648672.8224444,
+    "seen": 1798648685.0151842,
+    "ast_hash": "1163747bc8c96c8d5492867cb06ea982",
+    "semantic_hash": ""
+  },
+  "frontend/js/components/arrastre.js": {
+    "mtime": 1798644901.3744555,
+    "seen": 1798646074.9289188,
+    "ast_hash": "9c65c1966299234e093cb72b6784b401",
+    "semantic_hash": ""
+  },
+  "frontend/js/components/documentos.js": {
+    "mtime": 1798644901.3826942,
+    "seen": 1798646074.9289286,
+    "ast_hash": "ff1e571f01f4cd8cc8b4511ddd469752",
+    "semantic_hash": ""
+  },
+  "frontend/js/components/editor.js": {
+    "mtime": 1798644901.373566,
+    "seen": 1798646074.9289384,
+    "ast_hash": "caa7fc735266e561173ff2b1b446c144",
+    "semantic_hash": ""
+  },
+  "frontend/js/components/explicacion.js": {
+    "mtime": 1798648388.1166162,
+    "seen": 1798648685.0152392,
+    "ast_hash": "29e2de9778cdcb69a18759f23917bad9",
+    "semantic_hash": ""
+  },
+  "frontend/js/components/graficos.js": {
+    "mtime": 1798644901.3775218,
+    "seen": 1798646074.9289706,
+    "ast_hash": "45453342457b46db81cfe1deb01c63db",
+    "semantic_hash": ""
+  },
+  "frontend/js/components/ontologia.js": {
+    "mtime": 1798648388.1169446,
+    "seen": 1798648685.015326,
+    "ast_hash": "899c4b44fe5f1abf95a3aa2e8b6be437",
+    "semantic_hash": ""
+  },
+  "frontend/js/components/python.js": {
+    "mtime": 1798644901.372622,
+    "seen": 1798646074.9289858,
+    "ast_hash": "4af3e5c55fc091f785139c0399556f9a",
+    "semantic_hash": ""
+  },
+  "frontend/js/config.js": {
+    "mtime": 1798644830.527807,
+    "seen": 1798646074.9289932,
+    "ast_hash": "a1a3c1ad0fdf1c8ec3482b5c22be425f",
+    "semantic_hash": ""
+  },
+  "frontend/js/core/archivos.js": {
+    "mtime": 1798644830.5320013,
+    "seen": 1798646074.9290009,
+    "ast_hash": "709a18774355e833cea98911a2343d4d",
+    "semantic_hash": ""
+  },
+  "frontend/js/core/dom.js": {
+    "mtime": 1798644830.5291126,
+    "seen": 1798646074.9290075,
+    "ast_hash": "468a1121a4a88cc8b4d37f2fba83a94e",
+    "semantic_hash": ""
+  },
+  "frontend/js/core/elo.js": {
+    "mtime": 1798645272.8448694,
+    "seen": 1798646074.9290156,
+    "ast_hash": "5995c7a3b9a59a0a1ae1509b2132520c",
+    "semantic_hash": ""
+  },
+  "frontend/js/core/formato.js": {
+    "mtime": 1798646071.8459587,
+    "seen": 1798646074.9290245,
+    "ast_hash": "fa182e61a50fd9b53ce31153d1ab1984",
+    "semantic_hash": ""
+  },
+  "frontend/js/core/repositorio.js": {
+    "mtime": 1798648425.8448753,
+    "seen": 1798648685.0154617,
+    "ast_hash": "922ac3e738e643f5a4a2f36cdcf41bcd",
+    "semantic_hash": ""
+  },
+  "frontend/js/core/router.js": {
+    "mtime": 1798644830.5338645,
+    "seen": 1798646074.9290345,
+    "ast_hash": "ff9a24b79d929b9720ad5056d2de5486",
+    "semantic_hash": ""
+  },
+  "frontend/js/core/ui.js": {
+    "mtime": 1798646071.8469207,
+    "seen": 1798646074.9290385,
+    "ast_hash": "3984ba5b6235b88fecad5a6901d9b8e8",
+    "semantic_hash": ""
+  },
+  "frontend/js/core/verificador.js": {
+    "mtime": 1798648388.1146052,
+    "seen": 1798648685.0155363,
+    "ast_hash": "6a5293f9fc1df6356122488a9860648e",
+    "semantic_hash": ""
+  },
+  "frontend/js/main.js": {
+    "mtime": 1798648388.124751,
+    "seen": 1798648685.0155542,
+    "ast_hash": "ff5cd24844aff84f5d0b5d06e91226a2",
+    "semantic_hash": ""
+  },
+  "frontend/js/package.json": {
+    "mtime": 1798644831.0470247,
+    "seen": 1798646074.9290512,
+    "ast_hash": "0209924a20de23601919c26068b8cfd1",
+    "semantic_hash": ""
+  },
+  "frontend/js/services/authService.js": {
+    "mtime": 1798644830.5416858,
+    "seen": 1798646074.9290555,
+    "ast_hash": "9352261d47685e06ac15a57817be42fd",
+    "semantic_hash": ""
+  },
+  "frontend/js/services/documentoService.js": {
+    "mtime": 1798644830.5436127,
+    "seen": 1798646074.9290612,
+    "ast_hash": "d39472c38c74ee35fcd70846ca4b9273",
+    "semantic_hash": ""
+  },
+  "frontend/js/services/ejercicioService.js": {
+    "mtime": 1798648388.111508,
+    "seen": 1798648685.015644,
+    "ast_hash": "8cffc8dbc0fa8924d3f3ad8cc05a9608",
+    "semantic_hash": ""
+  },
+  "frontend/js/services/estudianteService.js": {
+    "mtime": 1798648388.113575,
+    "seen": 1798648685.0156593,
+    "ast_hash": "d81941ba3b8f3c2edc4d793e8100f522",
+    "semantic_hash": ""
+  },
+  "frontend/js/services/iaService.js": {
+    "mtime": 1798648388.1128824,
+    "seen": 1798648685.0156786,
+    "ast_hash": "397bb085f608259f70010511d91566d6",
+    "semantic_hash": ""
+  },
+  "frontend/js/services/testService.js": {
+    "mtime": 1798648388.1120827,
+    "seen": 1798648685.0157163,
+    "ast_hash": "c5fa106005229defa7b330bbcfb853fa",
+    "semantic_hash": ""
+  },
+  "frontend/js/views/estudiante/biblioteca.js": {
+    "mtime": 1798645098.2556229,
+    "seen": 1798646074.929104,
+    "ast_hash": "36ae230b496bfa3ce76e738017e5118e",
+    "semantic_hash": ""
+  },
+  "frontend/js/views/estudiante/ejercicios.js": {
+    "mtime": 1798648388.1219156,
+    "seen": 1798648685.0157533,
+    "ast_hash": "37814ee742ea8b66f2b66e934f074a90",
+    "semantic_hash": ""
+  },
+  "frontend/js/views/estudiante/metricas.js": {
+    "mtime": 1798646071.8465943,
+    "seen": 1798646074.929118,
+    "ast_hash": "37791c672740d1e474a123b0c56b3dd2",
+    "semantic_hash": ""
+  },
+  "frontend/js/views/estudiante/ranking.js": {
+    "mtime": 1798645098.2625253,
+    "seen": 1798646074.9291248,
+    "ast_hash": "356970119f14777a10c6cf86888f94da",
+    "semantic_hash": ""
+  },
+  "frontend/js/views/estudiante/trabajo.js": {
+    "mtime": 1798648388.123555,
+    "seen": 1798648685.0158198,
+    "ast_hash": "66805bb2bd7e9a3542f159c4fb92e6ac",
+    "semantic_hash": ""
+  },
+  "frontend/js/views/estudiante/unirse.js": {
+    "mtime": 1798645098.2611125,
+    "seen": 1798646074.9291387,
+    "ast_hash": "ee3c2b9172b1191e7f1c4fbaeebabae2",
+    "semantic_hash": ""
+  },
+  "frontend/js/views/login.js": {
+    "mtime": 1798648388.125044,
+    "seen": 1798648685.0158553,
+    "ast_hash": "d1bcb8312475ce6a76937942e4554e22",
+    "semantic_hash": ""
+  },
+  "frontend/js/views/profesor/banco.js": {
+    "mtime": 1798645011.203796,
+    "seen": 1798646074.9291537,
+    "ast_hash": "7b5424b440644b393328973471a3e868",
+    "semantic_hash": ""
+  },
+  "frontend/js/views/profesor/contenidos.js": {
+    "mtime": 1798645011.208186,
+    "seen": 1798646074.9291577,
+    "ast_hash": "bad221e1cfb7cc6bde6f948265762edb",
+    "semantic_hash": ""
+  },
+  "frontend/js/views/profesor/crear.js": {
+    "mtime": 1798648388.1184435,
+    "seen": 1798648685.0159414,
+    "ast_hash": "a5cc7258a41f5c0c093038c93c19cb57",
+    "semantic_hash": ""
+  },
+  "frontend/js/views/profesor/dashboard.js": {
+    "mtime": 1798648388.1243987,
+    "seen": 1798648685.0159583,
+    "ast_hash": "7f310595964a87a982a19299b7db9d18",
+    "semantic_hash": ""
+  },
+  "frontend/js/views/profesor/test.js": {
+    "mtime": 1798648388.1196296,
+    "seen": 1798648685.016005,
+    "ast_hash": "9a2f66dbe786d45d4e215b39ff1c1b63",
+    "semantic_hash": ""
+  },
+  "tests/e2e/package.json": {
+    "mtime": 1798646857.8341358,
+    "seen": 1798647069.1175795,
+    "ast_hash": "6beb853d19dfdcff39814d73da876d37",
+    "semantic_hash": ""
+  },
+  "tests/e2e/recorridos.mjs": {
+    "mtime": 1798648672.8286095,
+    "seen": 1798648685.0160542,
+    "ast_hash": "7dc886cd756df25b6ac04b97dc34b8ae",
+    "semantic_hash": ""
+  },
+  "tests/verificador.test.mjs": {
+    "mtime": 1798648388.1151462,
+    "seen": 1798648685.0160766,
+    "ast_hash": "b20350f23c42b242fe31e1c220f70154",
+    "semantic_hash": ""
+  },
+  "tools/generar_datos.py": {
+    "mtime": 1798648388.1102953,
+    "seen": 1798648685.0160983,
+    "ast_hash": "14de7f7acf73a52615641b2df4bfe998",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1798648425.8459225,
+    "seen": 1798648685.0161176,
+    "ast_hash": "c275019579898d0f67adc03c5d7806ff",
+    "semantic_hash": ""
+  },
+  "backend/README.md": {
+    "mtime": 1798646071.8571813,
+    "seen": 1798646074.929212,
+    "ast_hash": "997ecf1f56c96461e2831cb09668173e",
+    "semantic_hash": ""
+  },
+  "docs/api.md": {
+    "mtime": 1798648425.8457444,
+    "seen": 1798648685.0161693,
+    "ast_hash": "0ed5db36c1715032577a45ac4797480c",
+    "semantic_hash": ""
+  },
+  "frontend/assets/fonts/LICENSE-atkinson.txt": {
+    "mtime": 1798644691.058288,
+    "seen": 1798646074.9292262,
+    "ast_hash": "6783603c82821e14899357132c46e567",
+    "semantic_hash": ""
+  },
+  "frontend/assets/fonts/LICENSE-commit-mono.txt": {
+    "mtime": 1798644691.060756,
+    "seen": 1798646074.9292355,
+    "ast_hash": "b18da22460b18154d6cde1e3a7b19934",
+    "semantic_hash": ""
+  },
+  "frontend/index.html": {
+    "mtime": 1798648388.1161711,
+    "seen": 1798648685.0162604,
+    "ast_hash": "b0e82d4a0ff434fd9f52fc2be8e10f0e",
+    "semantic_hash": ""
+  },
+  "frontend/assets/icono.svg": {
+    "mtime": 1798646938.9905858,
+    "seen": 1798647069.1176233,
+    "ast_hash": "51c39273da1e0d7a5783d35e53385e62",
+    "semantic_hash": ""
+  },
+  "frontend/css/movimiento.css": {
+    "mtime": 1798648672.8242598,
+    "seen": 1798648685.0151715,
+    "ast_hash": "54b1f1d47b31a2e255201977acd0f3ca",
+    "semantic_hash": ""
+  },
+  "frontend/js/components/fondo.js": {
+    "mtime": 1798646938.8977032,
+    "seen": 1798647069.1174474,
+    "ast_hash": "88450afb8c2d89f1619a02bb5b6cc075",
+    "semantic_hash": ""
+  },
+  "frontend/js/components/logos.js": {
+    "mtime": 1798646859.036308,
+    "seen": 1798647069.1174557,
+    "ast_hash": "d81348aad06176ffbdddcc8bb9b98936",
+    "semantic_hash": ""
+  },
+  "frontend/js/components/perfil.js": {
+    "mtime": 1798648388.1239033,
+    "seen": 1798648685.015344,
+    "ast_hash": "ee73915ebdf973c0e6bd72c38932da89",
+    "semantic_hash": ""
+  },
+  "frontend/js/core/tema.js": {
+    "mtime": 1798648388.1154284,
+    "seen": 1798648685.0154917,
+    "ast_hash": "016c6699fec0b26ede79bc0db84ec303",
+    "semantic_hash": ""
+  },
+  "frontend/js/services/perfilService.js": {
+    "mtime": 1798648388.1140883,
+    "seen": 1798648685.0157003,
+    "ast_hash": "9b55dd4c8857fc06f79d807fadc32c84",
+    "semantic_hash": ""
+  },
+  "frontend/js/views/estudiante/leccion.js": {
+    "mtime": 1798648388.1231613,
+    "seen": 1798648685.0157635,
+    "ast_hash": "3988100da57ab0da1984ea2fff23b7f3",
+    "semantic_hash": ""
+  },
+  "frontend/js/views/estudiante/perfil.js": {
+    "mtime": 1798648388.1237671,
+    "seen": 1798648685.015786,
+    "ast_hash": "a3cd5c6d686acc453df60a2155c02cc7",
+    "semantic_hash": ""
+  },
+  "frontend/js/views/profesor/perfil.js": {
+    "mtime": 1798648388.1240454,
+    "seen": 1798648685.01599,
+    "ast_hash": "ad585900aec36cd0badea59d2d2b37db",
+    "semantic_hash": ""
+  }
+}

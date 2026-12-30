@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sec-1",
+    "nombre": "Sección 1",
+    "horario": "Lunes y miércoles, 10:00",
+    "sala": "Laboratorio 2",
+    "profesorId": "prof-01"
+  },
+  {
+    "id": "sec-2",
+    "nombre": "Sección 2",
+    "horario": "Martes y jueves, 14:30",
+    "sala": "Laboratorio 3",
+    "profesorId": "prof-01"
+  },
+  {
+    "id": "sec-3",
+    "nombre": "Sección 3",
+    "horario": "Martes y jueves, 10:00",
+    "sala": "Sala 210",
+    "profesorId": "prof-02"
+  },
+  {
+    "id": "sec-4",
+    "nombre": "Sección 4",
+    "horario": "Viernes, 08:30",
+    "sala": "Laboratorio 1",
+    "profesorId": "prof-03"
+  }
+]

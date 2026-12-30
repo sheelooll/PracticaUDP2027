@@ -1,0 +1,16 @@
+[
+  {
+    "id": "prof-01",
+    "correo": "profesor@codequest.cl",
+    "clave": "prof123",
+    "rol": "profesor",
+    "nombre": "Camila Reyes"
+  },
+  {
+    "id": "est-01",
+    "correo": "alumno@codequest.cl",
+    "clave": "alum123",
+    "rol": "estudiante",
+    "nombre": "Martina Rojas"
+  }
+]

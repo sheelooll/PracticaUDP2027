@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "est-01",
+    "nombre": "Martina Rojas",
+    "seccionId": "sec-1",
+    "elo": 1385,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 4.6
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 5.2
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 4.7
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 5.2
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1096
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1124
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1178
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1179
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1211
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1261
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1279
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1329
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1334
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1385
+      }
+    ]
+  },
+  {
+    "id": "est-02",
+    "nombre": "Benjamín Soto",
+    "seccionId": "sec-1",
+    "elo": 1612,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 6.1
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 6.0
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 6.5
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 6.2
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1153
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1183
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1264
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1295
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1363
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1412
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1444
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1504
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1568
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1612
+      }
+    ]
+  },
+  {
+    "id": "est-03",
+    "nombre": "Catalina Muñoz",
+    "seccionId": "sec-2",
+    "elo": 1574,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 5.5
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 6.2
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 5.8
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 6.7
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1144
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1175
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1221
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1276
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1349
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1389
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1450
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1494
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1524
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1574
+      }
+    ]
+  },
+  {
+    "id": "est-04",
+    "nombre": "Vicente Araya",
+    "seccionId": "sec-1",
+    "elo": 1498,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 5.1
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 6.4
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 5.4
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 6.4
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1124
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1153
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1212
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1255
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1284
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1330
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1381
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1408
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1440
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1498
+      }
+    ]
+  },
+  {
+    "id": "est-05",
+    "nombre": "Florencia Díaz",
+    "seccionId": "sec-2",
+    "elo": 1463,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 5.9
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 5.9
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 6.3
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 6.3
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1116
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1173
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1206
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1252
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1257
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1312
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1361
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1381
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1424
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1463
+      }
+    ]
+  },
+  {
+    "id": "est-06",
+    "nombre": "Matías Contreras",
+    "seccionId": "sec-3",
+    "elo": 1421,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 5.5
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 5.5
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 5.5
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 4.9
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1105
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1150
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1181
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1218
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1230
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1288
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1301
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1342
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1370
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1421
+      }
+    ]
+  },
+  {
+    "id": "est-07",
+    "nombre": "Isidora Fuentes",
+    "seccionId": "sec-1",
+    "elo": 1342,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 5.4
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 5.2
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 4.8
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 5.8
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1086
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1130
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1149
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1160
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1179
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1214
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1270
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1266
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1322
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1342
+      }
+    ]
+  },
+  {
+    "id": "est-08",
+    "nombre": "Tomás Herrera",
+    "seccionId": "sec-2",
+    "elo": 1296,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 4.7
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 4.9
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 5.2
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 5.1
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1074
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1083
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1117
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1134
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1189
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1218
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1215
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1234
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1259
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1296
+      }
+    ]
+  },
+  {
+    "id": "est-09",
+    "nombre": "Javiera Castillo",
+    "seccionId": "sec-1",
+    "elo": 1258,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 3.9
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 4.1
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 4.4
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 4.7
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1064
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1068
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1108
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1149
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1138
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1159
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1192
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1225
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1258
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1258
+      }
+    ]
+  },
+  {
+    "id": "est-10",
+    "nombre": "Diego Sepúlveda",
+    "seccionId": "sec-2",
+    "elo": 1204,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 4.4
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 3.8
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 4.3
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 4.4
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1051
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1050
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1065
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1115
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1141
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1150
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1146
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1183
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1199
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1204
+      }
+    ]
+  },
+  {
+    "id": "est-11",
+    "nombre": "Antonia Vergara",
+    "seccionId": "sec-1",
+    "elo": 1147,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 4.5
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 3.4
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 4.1
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 3.9
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1037
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1051
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1040
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1071
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1074
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1080
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1123
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1127
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1135
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1147
+      }
+    ]
+  },
+  {
+    "id": "est-12",
+    "nombre": "Joaquín Pizarro",
+    "seccionId": "sec-2",
+    "elo": 1083,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 4.1
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 3.1
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 3.5
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 3.6
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1021
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1046
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1051
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1030
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1032
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1076
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1068
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1074
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1086
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1083
+      }
+    ]
+  },
+  {
+    "id": "est-13",
+    "nombre": "Emilia Tapia",
+    "seccionId": "sec-3",
+    "elo": 1035,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 3.3
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 3.8
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 3.7
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 3.8
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1009
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1030
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1031
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1016
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1039
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1020
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1015
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1018
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1028
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1035
+      }
+    ]
+  },
+  {
+    "id": "est-14",
+    "nombre": "Agustín Morales",
+    "seccionId": "sec-1",
+    "elo": 968,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 3.3
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 3.6
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 2.8
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 2.6
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 992
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 992
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 985
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 972
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 979
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 993
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 968
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 979
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 976
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 968
+      }
+    ]
+  },
+  {
+    "id": "est-15",
+    "nombre": "Renata Cáceres",
+    "seccionId": "sec-2",
+    "elo": 1536,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 5.6
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 6.5
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 5.5
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 6.1
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1134
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1162
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1243
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1289
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1318
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1347
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1381
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1443
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1472
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1536
+      }
+    ]
+  },
+  {
+    "id": "est-16",
+    "nombre": "Cristóbal Leiva",
+    "seccionId": "sec-3",
+    "elo": 1377,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 5.5
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 4.8
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 4.8
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 4.8
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1094
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1127
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1178
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1210
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1206
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1240
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1301
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1297
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1336
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1377
+      }
+    ]
+  },
+  {
+    "id": "est-17",
+    "nombre": "Amanda Riquelme",
+    "seccionId": "sec-1",
+    "elo": 1311,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 4.8
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 4.6
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 5.1
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 4.4
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1078
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1114
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1139
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1174
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1184
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1188
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1235
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1265
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1268
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1311
+      }
+    ]
+  },
+  {
+    "id": "est-18",
+    "nombre": "Ignacio Bravo",
+    "seccionId": "sec-4",
+    "elo": 1229,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 4.6
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 3.8
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 4.7
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 4.1
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1057
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1081
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1102
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1115
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1119
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1149
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1174
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1186
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1208
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1229
+      }
+    ]
+  },
+  {
+    "id": "est-19",
+    "nombre": "Sofía Navarro",
+    "seccionId": "sec-3",
+    "elo": 1452,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 4.9
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 5.9
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 5.4
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 6.4
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1113
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1143
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1186
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1245
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1248
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1289
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1342
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1382
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1423
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1452
+      }
+    ]
+  },
+  {
+    "id": "est-20",
+    "nombre": "Lucas Espinoza",
+    "seccionId": "sec-2",
+    "elo": 1168,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 3.8
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 4.2
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 4.5
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 4.5
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1042
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1060
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1055
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1083
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1086
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1115
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1136
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1122
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1158
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1168
+      }
+    ]
+  },
+  {
+    "id": "est-21",
+    "nombre": "Josefa Molina",
+    "seccionId": "sec-4",
+    "elo": 1405,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 4.7
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 5.4
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 5.7
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 5.9
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1101
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1139
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1157
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1213
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1230
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1281
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1291
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1320
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1368
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1405
+      }
+    ]
+  },
+  {
+    "id": "est-22",
+    "nombre": "Gabriel Ortiz",
+    "seccionId": "sec-3",
+    "elo": 1092,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 4.3
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 3.2
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 3.8
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 3.4
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1023
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1026
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1056
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1039
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1069
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1081
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1089
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1063
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1066
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1092
+      }
+    ]
+  },
+  {
+    "id": "est-23",
+    "nombre": "Trinidad Vega",
+    "seccionId": "sec-4",
+    "elo": 1273,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 4.6
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 4.2
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 4.7
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 4.2
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1068
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 1101
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 1125
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1127
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1165
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1204
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1193
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1229
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 1243
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1273
+      }
+    ]
+  },
+  {
+    "id": "est-24",
+    "nombre": "Bastián Reyes",
+    "seccionId": "sec-4",
+    "elo": 1016,
+    "notas": [
+      {
+        "evaluacion": "Control 1",
+        "fecha": "2026-09-25",
+        "nota": 3.8
+      },
+      {
+        "evaluacion": "Solemne 1",
+        "fecha": "2026-10-16",
+        "nota": 3.1
+      },
+      {
+        "evaluacion": "Control 2",
+        "fecha": "2026-11-13",
+        "nota": 3.9
+      },
+      {
+        "evaluacion": "Solemne 2",
+        "fecha": "2026-12-04",
+        "nota": 3.4
+      }
+    ],
+    "historialElo": [
+      {
+        "fecha": "2026-10-05",
+        "elo": 1004
+      },
+      {
+        "fecha": "2026-10-12",
+        "elo": 998
+      },
+      {
+        "fecha": "2026-10-19",
+        "elo": 987
+      },
+      {
+        "fecha": "2026-10-26",
+        "elo": 1003
+      },
+      {
+        "fecha": "2026-11-02",
+        "elo": 1030
+      },
+      {
+        "fecha": "2026-11-09",
+        "elo": 1008
+      },
+      {
+        "fecha": "2026-11-16",
+        "elo": 1032
+      },
+      {
+        "fecha": "2026-11-23",
+        "elo": 1002
+      },
+      {
+        "fecha": "2026-11-30",
+        "elo": 996
+      },
+      {
+        "fecha": "2026-12-07",
+        "elo": 1016
+      }
+    ]
+  }
+]

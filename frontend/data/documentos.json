@@ -1,0 +1,62 @@
+[
+  {
+    "id": "doc-01",
+    "titulo": "Guía 1: variables y tipos",
+    "archivo": "guia-variables.pdf",
+    "tema": "variables",
+    "extension": "pdf",
+    "bytes": 1284,
+    "fecha": "2026-09-08",
+    "url": "data/docs/guia-variables.pdf"
+  },
+  {
+    "id": "doc-02",
+    "titulo": "Clase 7: funciones",
+    "archivo": "clase-funciones.pdf",
+    "tema": "funciones",
+    "extension": "pdf",
+    "bytes": 1118,
+    "fecha": "2026-10-13",
+    "url": "data/docs/clase-funciones.pdf"
+  },
+  {
+    "id": "doc-03",
+    "titulo": "Guía 2: condicionales y bucles",
+    "archivo": "guia-condicionales-bucles.docx",
+    "tema": "bucles",
+    "extension": "docx",
+    "bytes": 2348,
+    "fecha": "2026-09-28",
+    "url": "data/docs/guia-condicionales-bucles.docx"
+  },
+  {
+    "id": "doc-04",
+    "titulo": "Resumen de estructuras de datos",
+    "archivo": "resumen-estructuras.txt",
+    "tema": "estructuras",
+    "extension": "txt",
+    "bytes": 355,
+    "fecha": "2026-11-03",
+    "url": "data/docs/resumen-estructuras.txt"
+  },
+  {
+    "id": "doc-05",
+    "titulo": "Código de ejemplo: clases y herencia",
+    "archivo": "ejemplo-clases.py",
+    "tema": "poo",
+    "extension": "py",
+    "bytes": 290,
+    "fecha": "2026-11-17",
+    "url": "data/docs/ejemplo-clases.py"
+  },
+  {
+    "id": "doc-06",
+    "titulo": "Pauta: manejo de excepciones",
+    "archivo": "pauta-excepciones.txt",
+    "tema": "archivos",
+    "extension": "txt",
+    "bytes": 279,
+    "fecha": "2026-11-30",
+    "url": "data/docs/pauta-excepciones.txt"
+  }
+]

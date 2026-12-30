@@ -1,0 +1,91 @@
+@font-face { font-family: "Atkinson Next"; src: url("../assets/fonts/atkinson-next.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+@font-face { font-family: "Commit Mono"; src: url("../assets/fonts/commit-mono-400.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Commit Mono"; src: url("../assets/fonts/commit-mono-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+
+:root {
+  color-scheme: light;
+  /* Superficies */
+  --fondo: #ffffff;
+  --panel: #ffffff;
+  --campo: #ffffff;
+  --suave: #f6f6f8;
+  --alto: #fdeced;
+  --linea: #e4e4e9;
+  --linea-fuerte: #8a8a94;
+  --icono: #a3a3ad;
+  --halo: #ffe3e5;
+  --rosa: #f0a9ae;
+  /* Tintas */
+  --tinta: #17171b;
+  --tinta-2: #5a5a64;
+  /* Rojo: marca, acción principal y posición actual */
+  --acento: #d8121f;
+  --acento-texto: #d8121f;
+  --sobre-acento: #ffffff;
+  /* Estados y sintaxis */
+  --error: #b80f1b;
+  --verde: #0f7040;
+  --ambar: #8a5a00;
+  --py-funcion: #1d4f91;
+  --py-valor: #7a3e9d;
+  --serie: #d8121f;
+  --ui: "Atkinson Next", system-ui, sans-serif;
+  --mono: "Commit Mono", ui-monospace, monospace;
+  --radio: 5px;
+}
+
+:root[data-tema="oscuro"] {
+  color-scheme: dark;
+  --fondo: #111115;
+  --panel: #1b1b21;
+  --campo: #131318;
+  --suave: #15151a;
+  --alto: #3b181d;
+  --linea: #32323b;
+  --linea-fuerte: #767683;
+  --icono: #6c6c78;
+  --halo: #3a1016;
+  --rosa: #7a2a32;
+  --tinta: #f3f3f5;
+  --tinta-2: #b3b3bd;
+  /* El rojo de relleno lleva texto blanco; el de texto se aclara para leerse sobre negro */
+  --acento: #d91f2c;
+  --acento-texto: #ff7b83;
+  --error: #ff8d94;
+  --verde: #6fd39b;
+  --ambar: #f0bd5c;
+  --py-funcion: #8bbcf5;
+  --py-valor: #cfa8ec;
+  --serie: #e8434e;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scrollbar-color: var(--linea-fuerte) transparent; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--fondo); color: var(--tinta); font: 400 1.0625rem/1.5 var(--ui); }
+h1, h2, h3, p, ul, dl, dd, figure, fieldset, pre { margin: 0; padding: 0; }
+ul { list-style: none; }
+fieldset { border: 0; min-width: 0; }
+h1, h2, h3 { line-height: 1.2; text-wrap: balance; font-weight: 700; }
+h1 { font: 400 2.1rem/1.2 var(--mono); letter-spacing: -0.045em; }
+h2 { font-size: 1.3rem; }
+h3 { font-size: 1.0625rem; }
+p { text-wrap: pretty; }
+a { color: var(--tinta); text-decoration-color: var(--acento); text-underline-offset: 0.2em; }
+small { font-size: 0.875rem; color: var(--tinta-2); }
+code, .mono { font-family: var(--mono); font-size: 0.92em; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
+main:focus { outline: none; }
+
+.solo-lector { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.der { text-align: right; }
+.nowrap { white-space: nowrap; }
+.mono, td.der { font-variant-numeric: tabular-nums; }
+.ayuda { color: var(--tinta-2); font-size: 0.9375rem; }
+.error { color: var(--error); }
+.error:empty { display: none; }
+.recuento { color: var(--tinta-2); margin-block: 0.25rem 0.75rem; }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

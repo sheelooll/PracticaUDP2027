@@ -1,0 +1,3260 @@
+[
+  {
+    "id": "int-001",
+    "estudianteId": "est-01",
+    "ejercicioId": "ej-02",
+    "intentos": 1,
+    "segundos": 271,
+    "resuelto": true,
+    "fecha": "2026-11-06"
+  },
+  {
+    "id": "int-002",
+    "estudianteId": "est-01",
+    "ejercicioId": "ej-03",
+    "intentos": 3,
+    "segundos": 284,
+    "resuelto": true,
+    "fecha": "2026-11-17"
+  },
+  {
+    "id": "int-003",
+    "estudianteId": "est-01",
+    "ejercicioId": "ej-06",
+    "intentos": 1,
+    "segundos": 541,
+    "resuelto": true,
+    "fecha": "2026-11-14"
+  },
+  {
+    "id": "int-004",
+    "estudianteId": "est-01",
+    "ejercicioId": "ej-08",
+    "intentos": 1,
+    "segundos": 260,
+    "resuelto": true,
+    "fecha": "2026-10-29"
+  },
+  {
+    "id": "int-005",
+    "estudianteId": "est-01",
+    "ejercicioId": "ej-10",
+    "intentos": 1,
+    "segundos": 124,
+    "resuelto": true,
+    "fecha": "2026-11-27"
+  },
+  {
+    "id": "int-006",
+    "estudianteId": "est-01",
+    "ejercicioId": "ej-11",
+    "intentos": 1,
+    "segundos": 370,
+    "resuelto": true,
+    "fecha": "2026-10-27"
+  },
+  {
+    "id": "int-007",
+    "estudianteId": "est-01",
+    "ejercicioId": "ej-12",
+    "intentos": 3,
+    "segundos": 368,
+    "resuelto": true,
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "int-008",
+    "estudianteId": "est-01",
+    "ejercicioId": "ej-13",
+    "intentos": 3,
+    "segundos": 144,
+    "resuelto": true,
+    "fecha": "2026-11-01"
+  },
+  {
+    "id": "int-009",
+    "estudianteId": "est-01",
+    "ejercicioId": "ej-14",
+    "intentos": 1,
+    "segundos": 343,
+    "resuelto": true,
+    "fecha": "2026-10-16"
+  },
+  {
+    "id": "int-010",
+    "estudianteId": "est-01",
+    "ejercicioId": "ej-17",
+    "intentos": 1,
+    "segundos": 261,
+    "resuelto": true,
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "int-011",
+    "estudianteId": "est-01",
+    "ejercicioId": "ej-18",
+    "intentos": 4,
+    "segundos": 876,
+    "resuelto": true,
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "int-012",
+    "estudianteId": "est-01",
+    "ejercicioId": "ej-19",
+    "intentos": 2,
+    "segundos": 134,
+    "resuelto": true,
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "int-013",
+    "estudianteId": "est-02",
+    "ejercicioId": "ej-01",
+    "intentos": 1,
+    "segundos": 70,
+    "resuelto": true,
+    "fecha": "2026-11-06"
+  },
+  {
+    "id": "int-014",
+    "estudianteId": "est-02",
+    "ejercicioId": "ej-02",
+    "intentos": 1,
+    "segundos": 225,
+    "resuelto": true,
+    "fecha": "2026-11-06"
+  },
+  {
+    "id": "int-015",
+    "estudianteId": "est-02",
+    "ejercicioId": "ej-03",
+    "intentos": 1,
+    "segundos": 233,
+    "resuelto": true,
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "int-016",
+    "estudianteId": "est-02",
+    "ejercicioId": "ej-04",
+    "intentos": 2,
+    "segundos": 80,
+    "resuelto": true,
+    "fecha": "2026-10-08"
+  },
+  {
+    "id": "int-017",
+    "estudianteId": "est-02",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 350,
+    "resuelto": true,
+    "fecha": "2026-10-26"
+  },
+  {
+    "id": "int-018",
+    "estudianteId": "est-02",
+    "ejercicioId": "ej-06",
+    "intentos": 2,
+    "segundos": 493,
+    "resuelto": true,
+    "fecha": "2026-10-31"
+  },
+  {
+    "id": "int-019",
+    "estudianteId": "est-02",
+    "ejercicioId": "ej-07",
+    "intentos": 1,
+    "segundos": 68,
+    "resuelto": true,
+    "fecha": "2026-11-11"
+  },
+  {
+    "id": "int-020",
+    "estudianteId": "est-02",
+    "ejercicioId": "ej-09",
+    "intentos": 1,
+    "segundos": 209,
+    "resuelto": true,
+    "fecha": "2026-11-02"
+  },
+  {
+    "id": "int-021",
+    "estudianteId": "est-02",
+    "ejercicioId": "ej-10",
+    "intentos": 2,
+    "segundos": 142,
+    "resuelto": true,
+    "fecha": "2026-10-22"
+  },
+  {
+    "id": "int-022",
+    "estudianteId": "est-02",
+    "ejercicioId": "ej-11",
+    "intentos": 1,
+    "segundos": 480,
+    "resuelto": true,
+    "fecha": "2026-11-01"
+  },
+  {
+    "id": "int-023",
+    "estudianteId": "est-02",
+    "ejercicioId": "ej-12",
+    "intentos": 1,
+    "segundos": 213,
+    "resuelto": true,
+    "fecha": "2026-10-15"
+  },
+  {
+    "id": "int-024",
+    "estudianteId": "est-02",
+    "ejercicioId": "ej-13",
+    "intentos": 1,
+    "segundos": 116,
+    "resuelto": true,
+    "fecha": "2026-10-13"
+  },
+  {
+    "id": "int-025",
+    "estudianteId": "est-02",
+    "ejercicioId": "ej-16",
+    "intentos": 1,
+    "segundos": 90,
+    "resuelto": true,
+    "fecha": "2026-10-26"
+  },
+  {
+    "id": "int-026",
+    "estudianteId": "est-02",
+    "ejercicioId": "ej-17",
+    "intentos": 1,
+    "segundos": 375,
+    "resuelto": true,
+    "fecha": "2026-11-27"
+  },
+  {
+    "id": "int-027",
+    "estudianteId": "est-02",
+    "ejercicioId": "ej-18",
+    "intentos": 3,
+    "segundos": 559,
+    "resuelto": true,
+    "fecha": "2026-11-30"
+  },
+  {
+    "id": "int-028",
+    "estudianteId": "est-02",
+    "ejercicioId": "ej-20",
+    "intentos": 1,
+    "segundos": 234,
+    "resuelto": true,
+    "fecha": "2026-11-10"
+  },
+  {
+    "id": "int-029",
+    "estudianteId": "est-02",
+    "ejercicioId": "ej-21",
+    "intentos": 1,
+    "segundos": 340,
+    "resuelto": true,
+    "fecha": "2026-10-29"
+  },
+  {
+    "id": "int-030",
+    "estudianteId": "est-03",
+    "ejercicioId": "ej-01",
+    "intentos": 1,
+    "segundos": 74,
+    "resuelto": true,
+    "fecha": "2026-10-29"
+  },
+  {
+    "id": "int-031",
+    "estudianteId": "est-03",
+    "ejercicioId": "ej-02",
+    "intentos": 1,
+    "segundos": 187,
+    "resuelto": true,
+    "fecha": "2026-11-11"
+  },
+  {
+    "id": "int-032",
+    "estudianteId": "est-03",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 243,
+    "resuelto": true,
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "int-033",
+    "estudianteId": "est-03",
+    "ejercicioId": "ej-08",
+    "intentos": 1,
+    "segundos": 208,
+    "resuelto": true,
+    "fecha": "2026-10-11"
+  },
+  {
+    "id": "int-034",
+    "estudianteId": "est-03",
+    "ejercicioId": "ej-09",
+    "intentos": 1,
+    "segundos": 361,
+    "resuelto": true,
+    "fecha": "2026-10-25"
+  },
+  {
+    "id": "int-035",
+    "estudianteId": "est-03",
+    "ejercicioId": "ej-10",
+    "intentos": 2,
+    "segundos": 89,
+    "resuelto": true,
+    "fecha": "2026-10-23"
+  },
+  {
+    "id": "int-036",
+    "estudianteId": "est-03",
+    "ejercicioId": "ej-12",
+    "intentos": 1,
+    "segundos": 247,
+    "resuelto": true,
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "int-037",
+    "estudianteId": "est-03",
+    "ejercicioId": "ej-13",
+    "intentos": 2,
+    "segundos": 136,
+    "resuelto": true,
+    "fecha": "2026-10-07"
+  },
+  {
+    "id": "int-038",
+    "estudianteId": "est-03",
+    "ejercicioId": "ej-14",
+    "intentos": 1,
+    "segundos": 374,
+    "resuelto": true,
+    "fecha": "2026-10-26"
+  },
+  {
+    "id": "int-039",
+    "estudianteId": "est-03",
+    "ejercicioId": "ej-15",
+    "intentos": 1,
+    "segundos": 582,
+    "resuelto": true,
+    "fecha": "2026-10-17"
+  },
+  {
+    "id": "int-040",
+    "estudianteId": "est-03",
+    "ejercicioId": "ej-16",
+    "intentos": 1,
+    "segundos": 146,
+    "resuelto": true,
+    "fecha": "2026-11-06"
+  },
+  {
+    "id": "int-041",
+    "estudianteId": "est-03",
+    "ejercicioId": "ej-17",
+    "intentos": 1,
+    "segundos": 316,
+    "resuelto": true,
+    "fecha": "2026-11-15"
+  },
+  {
+    "id": "int-042",
+    "estudianteId": "est-03",
+    "ejercicioId": "ej-18",
+    "intentos": 1,
+    "segundos": 829,
+    "resuelto": true,
+    "fecha": "2026-11-12"
+  },
+  {
+    "id": "int-043",
+    "estudianteId": "est-03",
+    "ejercicioId": "ej-20",
+    "intentos": 1,
+    "segundos": 251,
+    "resuelto": true,
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "int-044",
+    "estudianteId": "est-04",
+    "ejercicioId": "ej-01",
+    "intentos": 1,
+    "segundos": 60,
+    "resuelto": true,
+    "fecha": "2026-10-20"
+  },
+  {
+    "id": "int-045",
+    "estudianteId": "est-04",
+    "ejercicioId": "ej-02",
+    "intentos": 1,
+    "segundos": 156,
+    "resuelto": true,
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "int-046",
+    "estudianteId": "est-04",
+    "ejercicioId": "ej-04",
+    "intentos": 1,
+    "segundos": 60,
+    "resuelto": true,
+    "fecha": "2026-10-28"
+  },
+  {
+    "id": "int-047",
+    "estudianteId": "est-04",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 296,
+    "resuelto": true,
+    "fecha": "2026-11-13"
+  },
+  {
+    "id": "int-048",
+    "estudianteId": "est-04",
+    "ejercicioId": "ej-06",
+    "intentos": 1,
+    "segundos": 470,
+    "resuelto": true,
+    "fecha": "2026-11-20"
+  },
+  {
+    "id": "int-049",
+    "estudianteId": "est-04",
+    "ejercicioId": "ej-07",
+    "intentos": 1,
+    "segundos": 101,
+    "resuelto": true,
+    "fecha": "2026-11-24"
+  },
+  {
+    "id": "int-050",
+    "estudianteId": "est-04",
+    "ejercicioId": "ej-08",
+    "intentos": 1,
+    "segundos": 137,
+    "resuelto": true,
+    "fecha": "2026-10-21"
+  },
+  {
+    "id": "int-051",
+    "estudianteId": "est-04",
+    "ejercicioId": "ej-10",
+    "intentos": 1,
+    "segundos": 140,
+    "resuelto": true,
+    "fecha": "2026-10-05"
+  },
+  {
+    "id": "int-052",
+    "estudianteId": "est-04",
+    "ejercicioId": "ej-12",
+    "intentos": 1,
+    "segundos": 299,
+    "resuelto": true,
+    "fecha": "2026-10-07"
+  },
+  {
+    "id": "int-053",
+    "estudianteId": "est-04",
+    "ejercicioId": "ej-13",
+    "intentos": 3,
+    "segundos": 106,
+    "resuelto": true,
+    "fecha": "2026-11-05"
+  },
+  {
+    "id": "int-054",
+    "estudianteId": "est-04",
+    "ejercicioId": "ej-14",
+    "intentos": 1,
+    "segundos": 341,
+    "resuelto": true,
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "int-055",
+    "estudianteId": "est-04",
+    "ejercicioId": "ej-15",
+    "intentos": 3,
+    "segundos": 471,
+    "resuelto": true,
+    "fecha": "2026-10-05"
+  },
+  {
+    "id": "int-056",
+    "estudianteId": "est-04",
+    "ejercicioId": "ej-16",
+    "intentos": 2,
+    "segundos": 105,
+    "resuelto": true,
+    "fecha": "2026-11-18"
+  },
+  {
+    "id": "int-057",
+    "estudianteId": "est-04",
+    "ejercicioId": "ej-17",
+    "intentos": 1,
+    "segundos": 303,
+    "resuelto": true,
+    "fecha": "2026-10-21"
+  },
+  {
+    "id": "int-058",
+    "estudianteId": "est-04",
+    "ejercicioId": "ej-20",
+    "intentos": 1,
+    "segundos": 313,
+    "resuelto": true,
+    "fecha": "2026-11-29"
+  },
+  {
+    "id": "int-059",
+    "estudianteId": "est-04",
+    "ejercicioId": "ej-21",
+    "intentos": 2,
+    "segundos": 587,
+    "resuelto": true,
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "int-060",
+    "estudianteId": "est-05",
+    "ejercicioId": "ej-02",
+    "intentos": 1,
+    "segundos": 258,
+    "resuelto": true,
+    "fecha": "2026-10-10"
+  },
+  {
+    "id": "int-061",
+    "estudianteId": "est-05",
+    "ejercicioId": "ej-03",
+    "intentos": 1,
+    "segundos": 421,
+    "resuelto": true,
+    "fecha": "2026-11-01"
+  },
+  {
+    "id": "int-062",
+    "estudianteId": "est-05",
+    "ejercicioId": "ej-04",
+    "intentos": 1,
+    "segundos": 60,
+    "resuelto": true,
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "int-063",
+    "estudianteId": "est-05",
+    "ejercicioId": "ej-07",
+    "intentos": 1,
+    "segundos": 85,
+    "resuelto": true,
+    "fecha": "2026-10-06"
+  },
+  {
+    "id": "int-064",
+    "estudianteId": "est-05",
+    "ejercicioId": "ej-10",
+    "intentos": 1,
+    "segundos": 141,
+    "resuelto": true,
+    "fecha": "2026-12-10"
+  },
+  {
+    "id": "int-065",
+    "estudianteId": "est-05",
+    "ejercicioId": "ej-11",
+    "intentos": 1,
+    "segundos": 493,
+    "resuelto": true,
+    "fecha": "2026-10-18"
+  },
+  {
+    "id": "int-066",
+    "estudianteId": "est-05",
+    "ejercicioId": "ej-13",
+    "intentos": 2,
+    "segundos": 176,
+    "resuelto": true,
+    "fecha": "2026-10-24"
+  },
+  {
+    "id": "int-067",
+    "estudianteId": "est-05",
+    "ejercicioId": "ej-16",
+    "intentos": 1,
+    "segundos": 113,
+    "resuelto": true,
+    "fecha": "2026-11-21"
+  },
+  {
+    "id": "int-068",
+    "estudianteId": "est-05",
+    "ejercicioId": "ej-17",
+    "intentos": 1,
+    "segundos": 288,
+    "resuelto": true,
+    "fecha": "2026-10-07"
+  },
+  {
+    "id": "int-069",
+    "estudianteId": "est-05",
+    "ejercicioId": "ej-19",
+    "intentos": 1,
+    "segundos": 121,
+    "resuelto": true,
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "int-070",
+    "estudianteId": "est-05",
+    "ejercicioId": "ej-20",
+    "intentos": 1,
+    "segundos": 356,
+    "resuelto": true,
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "int-071",
+    "estudianteId": "est-06",
+    "ejercicioId": "ej-01",
+    "intentos": 1,
+    "segundos": 71,
+    "resuelto": true,
+    "fecha": "2026-10-10"
+  },
+  {
+    "id": "int-072",
+    "estudianteId": "est-06",
+    "ejercicioId": "ej-02",
+    "intentos": 1,
+    "segundos": 244,
+    "resuelto": true,
+    "fecha": "2026-11-05"
+  },
+  {
+    "id": "int-073",
+    "estudianteId": "est-06",
+    "ejercicioId": "ej-03",
+    "intentos": 2,
+    "segundos": 239,
+    "resuelto": true,
+    "fecha": "2026-10-22"
+  },
+  {
+    "id": "int-074",
+    "estudianteId": "est-06",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 276,
+    "resuelto": true,
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "int-075",
+    "estudianteId": "est-06",
+    "ejercicioId": "ej-06",
+    "intentos": 1,
+    "segundos": 381,
+    "resuelto": true,
+    "fecha": "2026-11-10"
+  },
+  {
+    "id": "int-076",
+    "estudianteId": "est-06",
+    "ejercicioId": "ej-07",
+    "intentos": 2,
+    "segundos": 110,
+    "resuelto": true,
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "int-077",
+    "estudianteId": "est-06",
+    "ejercicioId": "ej-08",
+    "intentos": 1,
+    "segundos": 189,
+    "resuelto": true,
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "int-078",
+    "estudianteId": "est-06",
+    "ejercicioId": "ej-09",
+    "intentos": 1,
+    "segundos": 347,
+    "resuelto": true,
+    "fecha": "2026-10-25"
+  },
+  {
+    "id": "int-079",
+    "estudianteId": "est-06",
+    "ejercicioId": "ej-10",
+    "intentos": 1,
+    "segundos": 131,
+    "resuelto": true,
+    "fecha": "2026-11-27"
+  },
+  {
+    "id": "int-080",
+    "estudianteId": "est-06",
+    "ejercicioId": "ej-11",
+    "intentos": 1,
+    "segundos": 518,
+    "resuelto": true,
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "int-081",
+    "estudianteId": "est-06",
+    "ejercicioId": "ej-13",
+    "intentos": 3,
+    "segundos": 104,
+    "resuelto": true,
+    "fecha": "2026-10-15"
+  },
+  {
+    "id": "int-082",
+    "estudianteId": "est-06",
+    "ejercicioId": "ej-14",
+    "intentos": 1,
+    "segundos": 434,
+    "resuelto": true,
+    "fecha": "2026-11-29"
+  },
+  {
+    "id": "int-083",
+    "estudianteId": "est-06",
+    "ejercicioId": "ej-15",
+    "intentos": 2,
+    "segundos": 380,
+    "resuelto": true,
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "int-084",
+    "estudianteId": "est-06",
+    "ejercicioId": "ej-18",
+    "intentos": 3,
+    "segundos": 622,
+    "resuelto": true,
+    "fecha": "2026-10-18"
+  },
+  {
+    "id": "int-085",
+    "estudianteId": "est-06",
+    "ejercicioId": "ej-20",
+    "intentos": 1,
+    "segundos": 332,
+    "resuelto": true,
+    "fecha": "2026-11-15"
+  },
+  {
+    "id": "int-086",
+    "estudianteId": "est-07",
+    "ejercicioId": "ej-01",
+    "intentos": 3,
+    "segundos": 99,
+    "resuelto": true,
+    "fecha": "2026-11-17"
+  },
+  {
+    "id": "int-087",
+    "estudianteId": "est-07",
+    "ejercicioId": "ej-04",
+    "intentos": 1,
+    "segundos": 71,
+    "resuelto": true,
+    "fecha": "2026-11-12"
+  },
+  {
+    "id": "int-088",
+    "estudianteId": "est-07",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 422,
+    "resuelto": true,
+    "fecha": "2026-10-12"
+  },
+  {
+    "id": "int-089",
+    "estudianteId": "est-07",
+    "ejercicioId": "ej-06",
+    "intentos": 2,
+    "segundos": 558,
+    "resuelto": true,
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "int-090",
+    "estudianteId": "est-07",
+    "ejercicioId": "ej-07",
+    "intentos": 1,
+    "segundos": 78,
+    "resuelto": true,
+    "fecha": "2026-12-10"
+  },
+  {
+    "id": "int-091",
+    "estudianteId": "est-07",
+    "ejercicioId": "ej-09",
+    "intentos": 1,
+    "segundos": 421,
+    "resuelto": true,
+    "fecha": "2026-11-13"
+  },
+  {
+    "id": "int-092",
+    "estudianteId": "est-07",
+    "ejercicioId": "ej-10",
+    "intentos": 1,
+    "segundos": 160,
+    "resuelto": true,
+    "fecha": "2026-11-22"
+  },
+  {
+    "id": "int-093",
+    "estudianteId": "est-07",
+    "ejercicioId": "ej-11",
+    "intentos": 1,
+    "segundos": 619,
+    "resuelto": true,
+    "fecha": "2026-11-26"
+  },
+  {
+    "id": "int-094",
+    "estudianteId": "est-07",
+    "ejercicioId": "ej-12",
+    "intentos": 1,
+    "segundos": 387,
+    "resuelto": true,
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "int-095",
+    "estudianteId": "est-07",
+    "ejercicioId": "ej-13",
+    "intentos": 3,
+    "segundos": 149,
+    "resuelto": true,
+    "fecha": "2026-10-17"
+  },
+  {
+    "id": "int-096",
+    "estudianteId": "est-07",
+    "ejercicioId": "ej-14",
+    "intentos": 1,
+    "segundos": 380,
+    "resuelto": true,
+    "fecha": "2026-10-13"
+  },
+  {
+    "id": "int-097",
+    "estudianteId": "est-07",
+    "ejercicioId": "ej-15",
+    "intentos": 2,
+    "segundos": 615,
+    "resuelto": true,
+    "fecha": "2026-11-24"
+  },
+  {
+    "id": "int-098",
+    "estudianteId": "est-07",
+    "ejercicioId": "ej-16",
+    "intentos": 1,
+    "segundos": 132,
+    "resuelto": true,
+    "fecha": "2026-11-26"
+  },
+  {
+    "id": "int-099",
+    "estudianteId": "est-07",
+    "ejercicioId": "ej-17",
+    "intentos": 1,
+    "segundos": 384,
+    "resuelto": true,
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "int-100",
+    "estudianteId": "est-07",
+    "ejercicioId": "ej-20",
+    "intentos": 1,
+    "segundos": 401,
+    "resuelto": true,
+    "fecha": "2026-11-30"
+  },
+  {
+    "id": "int-101",
+    "estudianteId": "est-07",
+    "ejercicioId": "ej-21",
+    "intentos": 3,
+    "segundos": 498,
+    "resuelto": true,
+    "fecha": "2026-11-04"
+  },
+  {
+    "id": "int-102",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-01",
+    "intentos": 2,
+    "segundos": 76,
+    "resuelto": true,
+    "fecha": "2026-11-24"
+  },
+  {
+    "id": "int-103",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-03",
+    "intentos": 3,
+    "segundos": 342,
+    "resuelto": true,
+    "fecha": "2026-11-22"
+  },
+  {
+    "id": "int-104",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-04",
+    "intentos": 1,
+    "segundos": 108,
+    "resuelto": true,
+    "fecha": "2026-10-21"
+  },
+  {
+    "id": "int-105",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 460,
+    "resuelto": true,
+    "fecha": "2026-10-31"
+  },
+  {
+    "id": "int-106",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-06",
+    "intentos": 1,
+    "segundos": 642,
+    "resuelto": true,
+    "fecha": "2026-11-20"
+  },
+  {
+    "id": "int-107",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-07",
+    "intentos": 1,
+    "segundos": 72,
+    "resuelto": true,
+    "fecha": "2026-11-04"
+  },
+  {
+    "id": "int-108",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-08",
+    "intentos": 1,
+    "segundos": 171,
+    "resuelto": true,
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "int-109",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-09",
+    "intentos": 1,
+    "segundos": 323,
+    "resuelto": true,
+    "fecha": "2026-11-06"
+  },
+  {
+    "id": "int-110",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-11",
+    "intentos": 1,
+    "segundos": 618,
+    "resuelto": true,
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "int-111",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-12",
+    "intentos": 1,
+    "segundos": 289,
+    "resuelto": true,
+    "fecha": "2026-10-24"
+  },
+  {
+    "id": "int-112",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-13",
+    "intentos": 3,
+    "segundos": 122,
+    "resuelto": true,
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "int-113",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-14",
+    "intentos": 1,
+    "segundos": 406,
+    "resuelto": true,
+    "fecha": "2026-11-12"
+  },
+  {
+    "id": "int-114",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-15",
+    "intentos": 2,
+    "segundos": 420,
+    "resuelto": true,
+    "fecha": "2026-11-10"
+  },
+  {
+    "id": "int-115",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-16",
+    "intentos": 1,
+    "segundos": 159,
+    "resuelto": true,
+    "fecha": "2026-11-08"
+  },
+  {
+    "id": "int-116",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-17",
+    "intentos": 1,
+    "segundos": 378,
+    "resuelto": true,
+    "fecha": "2026-10-30"
+  },
+  {
+    "id": "int-117",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-18",
+    "intentos": 3,
+    "segundos": 980,
+    "resuelto": true,
+    "fecha": "2026-11-01"
+  },
+  {
+    "id": "int-118",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-19",
+    "intentos": 2,
+    "segundos": 140,
+    "resuelto": true,
+    "fecha": "2026-11-13"
+  },
+  {
+    "id": "int-119",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-20",
+    "intentos": 1,
+    "segundos": 406,
+    "resuelto": true,
+    "fecha": "2026-10-06"
+  },
+  {
+    "id": "int-120",
+    "estudianteId": "est-08",
+    "ejercicioId": "ej-21",
+    "intentos": 3,
+    "segundos": 685,
+    "resuelto": true,
+    "fecha": "2026-10-29"
+  },
+  {
+    "id": "int-121",
+    "estudianteId": "est-09",
+    "ejercicioId": "ej-04",
+    "intentos": 1,
+    "segundos": 84,
+    "resuelto": true,
+    "fecha": "2026-11-26"
+  },
+  {
+    "id": "int-122",
+    "estudianteId": "est-09",
+    "ejercicioId": "ej-07",
+    "intentos": 1,
+    "segundos": 113,
+    "resuelto": true,
+    "fecha": "2026-11-22"
+  },
+  {
+    "id": "int-123",
+    "estudianteId": "est-09",
+    "ejercicioId": "ej-09",
+    "intentos": 2,
+    "segundos": 451,
+    "resuelto": true,
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "int-124",
+    "estudianteId": "est-09",
+    "ejercicioId": "ej-10",
+    "intentos": 3,
+    "segundos": 184,
+    "resuelto": true,
+    "fecha": "2026-11-17"
+  },
+  {
+    "id": "int-125",
+    "estudianteId": "est-09",
+    "ejercicioId": "ej-11",
+    "intentos": 1,
+    "segundos": 705,
+    "resuelto": true,
+    "fecha": "2026-11-18"
+  },
+  {
+    "id": "int-126",
+    "estudianteId": "est-09",
+    "ejercicioId": "ej-12",
+    "intentos": 1,
+    "segundos": 397,
+    "resuelto": true,
+    "fecha": "2026-11-14"
+  },
+  {
+    "id": "int-127",
+    "estudianteId": "est-09",
+    "ejercicioId": "ej-13",
+    "intentos": 2,
+    "segundos": 123,
+    "resuelto": true,
+    "fecha": "2026-11-07"
+  },
+  {
+    "id": "int-128",
+    "estudianteId": "est-09",
+    "ejercicioId": "ej-14",
+    "intentos": 1,
+    "segundos": 375,
+    "resuelto": true,
+    "fecha": "2026-10-23"
+  },
+  {
+    "id": "int-129",
+    "estudianteId": "est-09",
+    "ejercicioId": "ej-15",
+    "intentos": 3,
+    "segundos": 761,
+    "resuelto": true,
+    "fecha": "2026-10-23"
+  },
+  {
+    "id": "int-130",
+    "estudianteId": "est-09",
+    "ejercicioId": "ej-16",
+    "intentos": 4,
+    "segundos": 128,
+    "resuelto": true,
+    "fecha": "2026-11-22"
+  },
+  {
+    "id": "int-131",
+    "estudianteId": "est-09",
+    "ejercicioId": "ej-17",
+    "intentos": 1,
+    "segundos": 411,
+    "resuelto": true,
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "int-132",
+    "estudianteId": "est-09",
+    "ejercicioId": "ej-18",
+    "intentos": 2,
+    "segundos": 984,
+    "resuelto": true,
+    "fecha": "2026-11-29"
+  },
+  {
+    "id": "int-133",
+    "estudianteId": "est-09",
+    "ejercicioId": "ej-19",
+    "intentos": 3,
+    "segundos": 144,
+    "resuelto": true,
+    "fecha": "2026-10-10"
+  },
+  {
+    "id": "int-134",
+    "estudianteId": "est-09",
+    "ejercicioId": "ej-20",
+    "intentos": 1,
+    "segundos": 336,
+    "resuelto": true,
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "int-135",
+    "estudianteId": "est-09",
+    "ejercicioId": "ej-21",
+    "intentos": 3,
+    "segundos": 483,
+    "resuelto": true,
+    "fecha": "2026-11-14"
+  },
+  {
+    "id": "int-136",
+    "estudianteId": "est-10",
+    "ejercicioId": "ej-01",
+    "intentos": 2,
+    "segundos": 129,
+    "resuelto": true,
+    "fecha": "2026-10-23"
+  },
+  {
+    "id": "int-137",
+    "estudianteId": "est-10",
+    "ejercicioId": "ej-02",
+    "intentos": 1,
+    "segundos": 272,
+    "resuelto": true,
+    "fecha": "2026-11-21"
+  },
+  {
+    "id": "int-138",
+    "estudianteId": "est-10",
+    "ejercicioId": "ej-03",
+    "intentos": 1,
+    "segundos": 434,
+    "resuelto": true,
+    "fecha": "2026-11-23"
+  },
+  {
+    "id": "int-139",
+    "estudianteId": "est-10",
+    "ejercicioId": "ej-04",
+    "intentos": 1,
+    "segundos": 98,
+    "resuelto": true,
+    "fecha": "2026-11-01"
+  },
+  {
+    "id": "int-140",
+    "estudianteId": "est-10",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 336,
+    "resuelto": true,
+    "fecha": "2026-10-29"
+  },
+  {
+    "id": "int-141",
+    "estudianteId": "est-10",
+    "ejercicioId": "ej-06",
+    "intentos": 1,
+    "segundos": 569,
+    "resuelto": true,
+    "fecha": "2026-12-04"
+  },
+  {
+    "id": "int-142",
+    "estudianteId": "est-10",
+    "ejercicioId": "ej-08",
+    "intentos": 1,
+    "segundos": 240,
+    "resuelto": true,
+    "fecha": "2026-11-05"
+  },
+  {
+    "id": "int-143",
+    "estudianteId": "est-10",
+    "ejercicioId": "ej-09",
+    "intentos": 2,
+    "segundos": 287,
+    "resuelto": true,
+    "fecha": "2026-11-14"
+  },
+  {
+    "id": "int-144",
+    "estudianteId": "est-10",
+    "ejercicioId": "ej-10",
+    "intentos": 2,
+    "segundos": 171,
+    "resuelto": true,
+    "fecha": "2026-10-31"
+  },
+  {
+    "id": "int-145",
+    "estudianteId": "est-10",
+    "ejercicioId": "ej-13",
+    "intentos": 2,
+    "segundos": 165,
+    "resuelto": true,
+    "fecha": "2026-10-27"
+  },
+  {
+    "id": "int-146",
+    "estudianteId": "est-10",
+    "ejercicioId": "ej-15",
+    "intentos": 2,
+    "segundos": 558,
+    "resuelto": true,
+    "fecha": "2026-11-21"
+  },
+  {
+    "id": "int-147",
+    "estudianteId": "est-10",
+    "ejercicioId": "ej-16",
+    "intentos": 1,
+    "segundos": 138,
+    "resuelto": true,
+    "fecha": "2026-11-12"
+  },
+  {
+    "id": "int-148",
+    "estudianteId": "est-10",
+    "ejercicioId": "ej-18",
+    "intentos": 3,
+    "segundos": 1122,
+    "resuelto": true,
+    "fecha": "2026-10-25"
+  },
+  {
+    "id": "int-149",
+    "estudianteId": "est-10",
+    "ejercicioId": "ej-19",
+    "intentos": 3,
+    "segundos": 195,
+    "resuelto": true,
+    "fecha": "2026-11-24"
+  },
+  {
+    "id": "int-150",
+    "estudianteId": "est-10",
+    "ejercicioId": "ej-21",
+    "intentos": 3,
+    "segundos": 606,
+    "resuelto": true,
+    "fecha": "2026-11-16"
+  },
+  {
+    "id": "int-151",
+    "estudianteId": "est-11",
+    "ejercicioId": "ej-01",
+    "intentos": 1,
+    "segundos": 106,
+    "resuelto": true,
+    "fecha": "2026-11-20"
+  },
+  {
+    "id": "int-152",
+    "estudianteId": "est-11",
+    "ejercicioId": "ej-04",
+    "intentos": 2,
+    "segundos": 97,
+    "resuelto": true,
+    "fecha": "2026-11-03"
+  },
+  {
+    "id": "int-153",
+    "estudianteId": "est-11",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 454,
+    "resuelto": true,
+    "fecha": "2026-11-05"
+  },
+  {
+    "id": "int-154",
+    "estudianteId": "est-11",
+    "ejercicioId": "ej-06",
+    "intentos": 2,
+    "segundos": 561,
+    "resuelto": true,
+    "fecha": "2026-10-27"
+  },
+  {
+    "id": "int-155",
+    "estudianteId": "est-11",
+    "ejercicioId": "ej-07",
+    "intentos": 1,
+    "segundos": 97,
+    "resuelto": true,
+    "fecha": "2026-10-05"
+  },
+  {
+    "id": "int-156",
+    "estudianteId": "est-11",
+    "ejercicioId": "ej-08",
+    "intentos": 1,
+    "segundos": 201,
+    "resuelto": true,
+    "fecha": "2026-10-16"
+  },
+  {
+    "id": "int-157",
+    "estudianteId": "est-11",
+    "ejercicioId": "ej-09",
+    "intentos": 3,
+    "segundos": 427,
+    "resuelto": true,
+    "fecha": "2026-11-24"
+  },
+  {
+    "id": "int-158",
+    "estudianteId": "est-11",
+    "ejercicioId": "ej-10",
+    "intentos": 3,
+    "segundos": 218,
+    "resuelto": true,
+    "fecha": "2026-11-29"
+  },
+  {
+    "id": "int-159",
+    "estudianteId": "est-11",
+    "ejercicioId": "ej-11",
+    "intentos": 1,
+    "segundos": 733,
+    "resuelto": true,
+    "fecha": "2026-10-19"
+  },
+  {
+    "id": "int-160",
+    "estudianteId": "est-11",
+    "ejercicioId": "ej-12",
+    "intentos": 2,
+    "segundos": 365,
+    "resuelto": true,
+    "fecha": "2026-11-13"
+  },
+  {
+    "id": "int-161",
+    "estudianteId": "est-11",
+    "ejercicioId": "ej-13",
+    "intentos": 3,
+    "segundos": 166,
+    "resuelto": true,
+    "fecha": "2026-10-12"
+  },
+  {
+    "id": "int-162",
+    "estudianteId": "est-11",
+    "ejercicioId": "ej-14",
+    "intentos": 1,
+    "segundos": 377,
+    "resuelto": true,
+    "fecha": "2026-10-05"
+  },
+  {
+    "id": "int-163",
+    "estudianteId": "est-11",
+    "ejercicioId": "ej-15",
+    "intentos": 1,
+    "segundos": 613,
+    "resuelto": true,
+    "fecha": "2026-11-12"
+  },
+  {
+    "id": "int-164",
+    "estudianteId": "est-11",
+    "ejercicioId": "ej-16",
+    "intentos": 3,
+    "segundos": 126,
+    "resuelto": true,
+    "fecha": "2026-11-12"
+  },
+  {
+    "id": "int-165",
+    "estudianteId": "est-11",
+    "ejercicioId": "ej-17",
+    "intentos": 1,
+    "segundos": 436,
+    "resuelto": true,
+    "fecha": "2026-10-05"
+  },
+  {
+    "id": "int-166",
+    "estudianteId": "est-11",
+    "ejercicioId": "ej-18",
+    "intentos": 4,
+    "segundos": 739,
+    "resuelto": true,
+    "fecha": "2026-11-03"
+  },
+  {
+    "id": "int-167",
+    "estudianteId": "est-11",
+    "ejercicioId": "ej-19",
+    "intentos": 1,
+    "segundos": 192,
+    "resuelto": true,
+    "fecha": "2026-10-17"
+  },
+  {
+    "id": "int-168",
+    "estudianteId": "est-11",
+    "ejercicioId": "ej-21",
+    "intentos": 2,
+    "segundos": 496,
+    "resuelto": true,
+    "fecha": "2026-11-14"
+  },
+  {
+    "id": "int-169",
+    "estudianteId": "est-12",
+    "ejercicioId": "ej-01",
+    "intentos": 3,
+    "segundos": 124,
+    "resuelto": true,
+    "fecha": "2026-11-01"
+  },
+  {
+    "id": "int-170",
+    "estudianteId": "est-12",
+    "ejercicioId": "ej-04",
+    "intentos": 1,
+    "segundos": 100,
+    "resuelto": true,
+    "fecha": "2026-11-15"
+  },
+  {
+    "id": "int-171",
+    "estudianteId": "est-12",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 458,
+    "resuelto": true,
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "int-172",
+    "estudianteId": "est-12",
+    "ejercicioId": "ej-08",
+    "intentos": 1,
+    "segundos": 307,
+    "resuelto": true,
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "int-173",
+    "estudianteId": "est-12",
+    "ejercicioId": "ej-09",
+    "intentos": 2,
+    "segundos": 496,
+    "resuelto": true,
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "int-174",
+    "estudianteId": "est-12",
+    "ejercicioId": "ej-10",
+    "intentos": 2,
+    "segundos": 158,
+    "resuelto": true,
+    "fecha": "2026-12-10"
+  },
+  {
+    "id": "int-175",
+    "estudianteId": "est-12",
+    "ejercicioId": "ej-11",
+    "intentos": 1,
+    "segundos": 657,
+    "resuelto": true,
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "int-176",
+    "estudianteId": "est-12",
+    "ejercicioId": "ej-12",
+    "intentos": 1,
+    "segundos": 386,
+    "resuelto": true,
+    "fecha": "2026-10-29"
+  },
+  {
+    "id": "int-177",
+    "estudianteId": "est-12",
+    "ejercicioId": "ej-15",
+    "intentos": 1,
+    "segundos": 620,
+    "resuelto": true,
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "int-178",
+    "estudianteId": "est-12",
+    "ejercicioId": "ej-16",
+    "intentos": 3,
+    "segundos": 170,
+    "resuelto": true,
+    "fecha": "2026-10-24"
+  },
+  {
+    "id": "int-179",
+    "estudianteId": "est-12",
+    "ejercicioId": "ej-17",
+    "intentos": 1,
+    "segundos": 311,
+    "resuelto": true,
+    "fecha": "2026-11-19"
+  },
+  {
+    "id": "int-180",
+    "estudianteId": "est-12",
+    "ejercicioId": "ej-18",
+    "intentos": 2,
+    "segundos": 1167,
+    "resuelto": true,
+    "fecha": "2026-11-26"
+  },
+  {
+    "id": "int-181",
+    "estudianteId": "est-12",
+    "ejercicioId": "ej-20",
+    "intentos": 1,
+    "segundos": 538,
+    "resuelto": true,
+    "fecha": "2026-11-17"
+  },
+  {
+    "id": "int-182",
+    "estudianteId": "est-12",
+    "ejercicioId": "ej-21",
+    "intentos": 3,
+    "segundos": 757,
+    "resuelto": true,
+    "fecha": "2026-10-24"
+  },
+  {
+    "id": "int-183",
+    "estudianteId": "est-13",
+    "ejercicioId": "ej-01",
+    "intentos": 2,
+    "segundos": 80,
+    "resuelto": true,
+    "fecha": "2026-11-11"
+  },
+  {
+    "id": "int-184",
+    "estudianteId": "est-13",
+    "ejercicioId": "ej-03",
+    "intentos": 2,
+    "segundos": 364,
+    "resuelto": true,
+    "fecha": "2026-11-13"
+  },
+  {
+    "id": "int-185",
+    "estudianteId": "est-13",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 293,
+    "resuelto": true,
+    "fecha": "2026-11-24"
+  },
+  {
+    "id": "int-186",
+    "estudianteId": "est-13",
+    "ejercicioId": "ej-06",
+    "intentos": 2,
+    "segundos": 632,
+    "resuelto": true,
+    "fecha": "2026-10-12"
+  },
+  {
+    "id": "int-187",
+    "estudianteId": "est-13",
+    "ejercicioId": "ej-07",
+    "intentos": 3,
+    "segundos": 105,
+    "resuelto": true,
+    "fecha": "2026-10-19"
+  },
+  {
+    "id": "int-188",
+    "estudianteId": "est-13",
+    "ejercicioId": "ej-10",
+    "intentos": 3,
+    "segundos": 138,
+    "resuelto": true,
+    "fecha": "2026-11-16"
+  },
+  {
+    "id": "int-189",
+    "estudianteId": "est-13",
+    "ejercicioId": "ej-11",
+    "intentos": 1,
+    "segundos": 653,
+    "resuelto": true,
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "int-190",
+    "estudianteId": "est-13",
+    "ejercicioId": "ej-12",
+    "intentos": 2,
+    "segundos": 364,
+    "resuelto": true,
+    "fecha": "2026-10-07"
+  },
+  {
+    "id": "int-191",
+    "estudianteId": "est-13",
+    "ejercicioId": "ej-13",
+    "intentos": 2,
+    "segundos": 215,
+    "resuelto": true,
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "int-192",
+    "estudianteId": "est-13",
+    "ejercicioId": "ej-14",
+    "intentos": 1,
+    "segundos": 363,
+    "resuelto": true,
+    "fecha": "2026-11-20"
+  },
+  {
+    "id": "int-193",
+    "estudianteId": "est-13",
+    "ejercicioId": "ej-15",
+    "intentos": 3,
+    "segundos": 861,
+    "resuelto": true,
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "int-194",
+    "estudianteId": "est-13",
+    "ejercicioId": "ej-16",
+    "intentos": 4,
+    "segundos": 232,
+    "resuelto": true,
+    "fecha": "2026-10-30"
+  },
+  {
+    "id": "int-195",
+    "estudianteId": "est-13",
+    "ejercicioId": "ej-17",
+    "intentos": 1,
+    "segundos": 430,
+    "resuelto": true,
+    "fecha": "2026-11-29"
+  },
+  {
+    "id": "int-196",
+    "estudianteId": "est-13",
+    "ejercicioId": "ej-19",
+    "intentos": 3,
+    "segundos": 183,
+    "resuelto": true,
+    "fecha": "2026-11-12"
+  },
+  {
+    "id": "int-197",
+    "estudianteId": "est-14",
+    "ejercicioId": "ej-01",
+    "intentos": 1,
+    "segundos": 121,
+    "resuelto": true,
+    "fecha": "2026-10-09"
+  },
+  {
+    "id": "int-198",
+    "estudianteId": "est-14",
+    "ejercicioId": "ej-02",
+    "intentos": 1,
+    "segundos": 248,
+    "resuelto": true,
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "int-199",
+    "estudianteId": "est-14",
+    "ejercicioId": "ej-03",
+    "intentos": 3,
+    "segundos": 594,
+    "resuelto": true,
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "int-200",
+    "estudianteId": "est-14",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 528,
+    "resuelto": true,
+    "fecha": "2026-10-17"
+  },
+  {
+    "id": "int-201",
+    "estudianteId": "est-14",
+    "ejercicioId": "ej-06",
+    "intentos": 3,
+    "segundos": 843,
+    "resuelto": true,
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "int-202",
+    "estudianteId": "est-14",
+    "ejercicioId": "ej-09",
+    "intentos": 2,
+    "segundos": 382,
+    "resuelto": true,
+    "fecha": "2026-10-19"
+  },
+  {
+    "id": "int-203",
+    "estudianteId": "est-14",
+    "ejercicioId": "ej-10",
+    "intentos": 4,
+    "segundos": 229,
+    "resuelto": true,
+    "fecha": "2026-10-27"
+  },
+  {
+    "id": "int-204",
+    "estudianteId": "est-14",
+    "ejercicioId": "ej-11",
+    "intentos": 1,
+    "segundos": 476,
+    "resuelto": true,
+    "fecha": "2026-10-10"
+  },
+  {
+    "id": "int-205",
+    "estudianteId": "est-14",
+    "ejercicioId": "ej-12",
+    "intentos": 3,
+    "segundos": 485,
+    "resuelto": true,
+    "fecha": "2026-10-08"
+  },
+  {
+    "id": "int-206",
+    "estudianteId": "est-14",
+    "ejercicioId": "ej-13",
+    "intentos": 2,
+    "segundos": 225,
+    "resuelto": true,
+    "fecha": "2026-11-22"
+  },
+  {
+    "id": "int-207",
+    "estudianteId": "est-14",
+    "ejercicioId": "ej-15",
+    "intentos": 3,
+    "segundos": 654,
+    "resuelto": true,
+    "fecha": "2026-10-19"
+  },
+  {
+    "id": "int-208",
+    "estudianteId": "est-14",
+    "ejercicioId": "ej-16",
+    "intentos": 3,
+    "segundos": 238,
+    "resuelto": true,
+    "fecha": "2026-12-10"
+  },
+  {
+    "id": "int-209",
+    "estudianteId": "est-14",
+    "ejercicioId": "ej-17",
+    "intentos": 1,
+    "segundos": 394,
+    "resuelto": true,
+    "fecha": "2026-12-10"
+  },
+  {
+    "id": "int-210",
+    "estudianteId": "est-14",
+    "ejercicioId": "ej-19",
+    "intentos": 4,
+    "segundos": 193,
+    "resuelto": true,
+    "fecha": "2026-10-05"
+  },
+  {
+    "id": "int-211",
+    "estudianteId": "est-14",
+    "ejercicioId": "ej-20",
+    "intentos": 1,
+    "segundos": 495,
+    "resuelto": true,
+    "fecha": "2026-10-27"
+  },
+  {
+    "id": "int-212",
+    "estudianteId": "est-14",
+    "ejercicioId": "ej-21",
+    "intentos": 4,
+    "segundos": 837,
+    "resuelto": true,
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "int-213",
+    "estudianteId": "est-15",
+    "ejercicioId": "ej-01",
+    "intentos": 1,
+    "segundos": 57,
+    "resuelto": true,
+    "fecha": "2026-10-19"
+  },
+  {
+    "id": "int-214",
+    "estudianteId": "est-15",
+    "ejercicioId": "ej-02",
+    "intentos": 1,
+    "segundos": 178,
+    "resuelto": true,
+    "fecha": "2026-11-20"
+  },
+  {
+    "id": "int-215",
+    "estudianteId": "est-15",
+    "ejercicioId": "ej-03",
+    "intentos": 1,
+    "segundos": 323,
+    "resuelto": true,
+    "fecha": "2026-10-19"
+  },
+  {
+    "id": "int-216",
+    "estudianteId": "est-15",
+    "ejercicioId": "ej-04",
+    "intentos": 1,
+    "segundos": 102,
+    "resuelto": true,
+    "fecha": "2026-10-24"
+  },
+  {
+    "id": "int-217",
+    "estudianteId": "est-15",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 330,
+    "resuelto": true,
+    "fecha": "2026-10-20"
+  },
+  {
+    "id": "int-218",
+    "estudianteId": "est-15",
+    "ejercicioId": "ej-06",
+    "intentos": 2,
+    "segundos": 633,
+    "resuelto": true,
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "int-219",
+    "estudianteId": "est-15",
+    "ejercicioId": "ej-07",
+    "intentos": 1,
+    "segundos": 78,
+    "resuelto": true,
+    "fecha": "2026-10-29"
+  },
+  {
+    "id": "int-220",
+    "estudianteId": "est-15",
+    "ejercicioId": "ej-08",
+    "intentos": 1,
+    "segundos": 177,
+    "resuelto": true,
+    "fecha": "2026-11-09"
+  },
+  {
+    "id": "int-221",
+    "estudianteId": "est-15",
+    "ejercicioId": "ej-09",
+    "intentos": 1,
+    "segundos": 292,
+    "resuelto": true,
+    "fecha": "2026-11-14"
+  },
+  {
+    "id": "int-222",
+    "estudianteId": "est-15",
+    "ejercicioId": "ej-11",
+    "intentos": 1,
+    "segundos": 413,
+    "resuelto": true,
+    "fecha": "2026-11-14"
+  },
+  {
+    "id": "int-223",
+    "estudianteId": "est-15",
+    "ejercicioId": "ej-12",
+    "intentos": 2,
+    "segundos": 364,
+    "resuelto": true,
+    "fecha": "2026-10-07"
+  },
+  {
+    "id": "int-224",
+    "estudianteId": "est-15",
+    "ejercicioId": "ej-14",
+    "intentos": 1,
+    "segundos": 227,
+    "resuelto": true,
+    "fecha": "2026-11-07"
+  },
+  {
+    "id": "int-225",
+    "estudianteId": "est-15",
+    "ejercicioId": "ej-15",
+    "intentos": 1,
+    "segundos": 368,
+    "resuelto": true,
+    "fecha": "2026-11-11"
+  },
+  {
+    "id": "int-226",
+    "estudianteId": "est-15",
+    "ejercicioId": "ej-16",
+    "intentos": 3,
+    "segundos": 103,
+    "resuelto": true,
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "int-227",
+    "estudianteId": "est-15",
+    "ejercicioId": "ej-17",
+    "intentos": 1,
+    "segundos": 329,
+    "resuelto": true,
+    "fecha": "2026-11-29"
+  },
+  {
+    "id": "int-228",
+    "estudianteId": "est-15",
+    "ejercicioId": "ej-18",
+    "intentos": 3,
+    "segundos": 818,
+    "resuelto": true,
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "int-229",
+    "estudianteId": "est-15",
+    "ejercicioId": "ej-20",
+    "intentos": 1,
+    "segundos": 309,
+    "resuelto": true,
+    "fecha": "2026-10-27"
+  },
+  {
+    "id": "int-230",
+    "estudianteId": "est-15",
+    "ejercicioId": "ej-21",
+    "intentos": 3,
+    "segundos": 635,
+    "resuelto": true,
+    "fecha": "2026-11-10"
+  },
+  {
+    "id": "int-231",
+    "estudianteId": "est-16",
+    "ejercicioId": "ej-02",
+    "intentos": 1,
+    "segundos": 254,
+    "resuelto": true,
+    "fecha": "2026-10-19"
+  },
+  {
+    "id": "int-232",
+    "estudianteId": "est-16",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 298,
+    "resuelto": true,
+    "fecha": "2026-11-08"
+  },
+  {
+    "id": "int-233",
+    "estudianteId": "est-16",
+    "ejercicioId": "ej-07",
+    "intentos": 1,
+    "segundos": 110,
+    "resuelto": true,
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "int-234",
+    "estudianteId": "est-16",
+    "ejercicioId": "ej-10",
+    "intentos": 2,
+    "segundos": 120,
+    "resuelto": true,
+    "fecha": "2026-12-08"
+  },
+  {
+    "id": "int-235",
+    "estudianteId": "est-16",
+    "ejercicioId": "ej-11",
+    "intentos": 1,
+    "segundos": 629,
+    "resuelto": true,
+    "fecha": "2026-11-01"
+  },
+  {
+    "id": "int-236",
+    "estudianteId": "est-16",
+    "ejercicioId": "ej-12",
+    "intentos": 3,
+    "segundos": 326,
+    "resuelto": true,
+    "fecha": "2026-11-16"
+  },
+  {
+    "id": "int-237",
+    "estudianteId": "est-16",
+    "ejercicioId": "ej-14",
+    "intentos": 1,
+    "segundos": 439,
+    "resuelto": true,
+    "fecha": "2026-10-25"
+  },
+  {
+    "id": "int-238",
+    "estudianteId": "est-16",
+    "ejercicioId": "ej-16",
+    "intentos": 1,
+    "segundos": 124,
+    "resuelto": true,
+    "fecha": "2026-10-28"
+  },
+  {
+    "id": "int-239",
+    "estudianteId": "est-16",
+    "ejercicioId": "ej-18",
+    "intentos": 2,
+    "segundos": 978,
+    "resuelto": true,
+    "fecha": "2026-12-10"
+  },
+  {
+    "id": "int-240",
+    "estudianteId": "est-16",
+    "ejercicioId": "ej-19",
+    "intentos": 1,
+    "segundos": 191,
+    "resuelto": true,
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "int-241",
+    "estudianteId": "est-16",
+    "ejercicioId": "ej-20",
+    "intentos": 1,
+    "segundos": 278,
+    "resuelto": true,
+    "fecha": "2026-12-02"
+  },
+  {
+    "id": "int-242",
+    "estudianteId": "est-16",
+    "ejercicioId": "ej-21",
+    "intentos": 1,
+    "segundos": 497,
+    "resuelto": true,
+    "fecha": "2026-10-16"
+  },
+  {
+    "id": "int-243",
+    "estudianteId": "est-17",
+    "ejercicioId": "ej-01",
+    "intentos": 2,
+    "segundos": 77,
+    "resuelto": true,
+    "fecha": "2026-10-30"
+  },
+  {
+    "id": "int-244",
+    "estudianteId": "est-17",
+    "ejercicioId": "ej-02",
+    "intentos": 1,
+    "segundos": 162,
+    "resuelto": true,
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "int-245",
+    "estudianteId": "est-17",
+    "ejercicioId": "ej-03",
+    "intentos": 1,
+    "segundos": 293,
+    "resuelto": true,
+    "fecha": "2026-10-31"
+  },
+  {
+    "id": "int-246",
+    "estudianteId": "est-17",
+    "ejercicioId": "ej-04",
+    "intentos": 2,
+    "segundos": 113,
+    "resuelto": true,
+    "fecha": "2026-11-26"
+  },
+  {
+    "id": "int-247",
+    "estudianteId": "est-17",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 256,
+    "resuelto": true,
+    "fecha": "2026-11-23"
+  },
+  {
+    "id": "int-248",
+    "estudianteId": "est-17",
+    "ejercicioId": "ej-06",
+    "intentos": 2,
+    "segundos": 762,
+    "resuelto": true,
+    "fecha": "2026-10-07"
+  },
+  {
+    "id": "int-249",
+    "estudianteId": "est-17",
+    "ejercicioId": "ej-09",
+    "intentos": 1,
+    "segundos": 354,
+    "resuelto": true,
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "int-250",
+    "estudianteId": "est-17",
+    "ejercicioId": "ej-11",
+    "intentos": 1,
+    "segundos": 462,
+    "resuelto": true,
+    "fecha": "2026-11-29"
+  },
+  {
+    "id": "int-251",
+    "estudianteId": "est-17",
+    "ejercicioId": "ej-12",
+    "intentos": 2,
+    "segundos": 375,
+    "resuelto": true,
+    "fecha": "2026-11-20"
+  },
+  {
+    "id": "int-252",
+    "estudianteId": "est-17",
+    "ejercicioId": "ej-13",
+    "intentos": 4,
+    "segundos": 123,
+    "resuelto": true,
+    "fecha": "2026-10-17"
+  },
+  {
+    "id": "int-253",
+    "estudianteId": "est-17",
+    "ejercicioId": "ej-15",
+    "intentos": 2,
+    "segundos": 503,
+    "resuelto": true,
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "int-254",
+    "estudianteId": "est-17",
+    "ejercicioId": "ej-17",
+    "intentos": 1,
+    "segundos": 451,
+    "resuelto": true,
+    "fecha": "2026-11-29"
+  },
+  {
+    "id": "int-255",
+    "estudianteId": "est-17",
+    "ejercicioId": "ej-20",
+    "intentos": 1,
+    "segundos": 264,
+    "resuelto": true,
+    "fecha": "2026-11-30"
+  },
+  {
+    "id": "int-256",
+    "estudianteId": "est-18",
+    "ejercicioId": "ej-01",
+    "intentos": 2,
+    "segundos": 121,
+    "resuelto": true,
+    "fecha": "2026-12-07"
+  },
+  {
+    "id": "int-257",
+    "estudianteId": "est-18",
+    "ejercicioId": "ej-03",
+    "intentos": 2,
+    "segundos": 370,
+    "resuelto": true,
+    "fecha": "2026-11-19"
+  },
+  {
+    "id": "int-258",
+    "estudianteId": "est-18",
+    "ejercicioId": "ej-04",
+    "intentos": 2,
+    "segundos": 92,
+    "resuelto": true,
+    "fecha": "2026-10-21"
+  },
+  {
+    "id": "int-259",
+    "estudianteId": "est-18",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 437,
+    "resuelto": true,
+    "fecha": "2026-10-11"
+  },
+  {
+    "id": "int-260",
+    "estudianteId": "est-18",
+    "ejercicioId": "ej-06",
+    "intentos": 2,
+    "segundos": 667,
+    "resuelto": true,
+    "fecha": "2026-11-06"
+  },
+  {
+    "id": "int-261",
+    "estudianteId": "est-18",
+    "ejercicioId": "ej-07",
+    "intentos": 1,
+    "segundos": 87,
+    "resuelto": true,
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "int-262",
+    "estudianteId": "est-18",
+    "ejercicioId": "ej-08",
+    "intentos": 1,
+    "segundos": 177,
+    "resuelto": true,
+    "fecha": "2026-11-05"
+  },
+  {
+    "id": "int-263",
+    "estudianteId": "est-18",
+    "ejercicioId": "ej-09",
+    "intentos": 2,
+    "segundos": 501,
+    "resuelto": true,
+    "fecha": "2026-10-15"
+  },
+  {
+    "id": "int-264",
+    "estudianteId": "est-18",
+    "ejercicioId": "ej-10",
+    "intentos": 2,
+    "segundos": 138,
+    "resuelto": true,
+    "fecha": "2026-11-08"
+  },
+  {
+    "id": "int-265",
+    "estudianteId": "est-18",
+    "ejercicioId": "ej-12",
+    "intentos": 2,
+    "segundos": 334,
+    "resuelto": true,
+    "fecha": "2026-11-05"
+  },
+  {
+    "id": "int-266",
+    "estudianteId": "est-18",
+    "ejercicioId": "ej-14",
+    "intentos": 1,
+    "segundos": 322,
+    "resuelto": true,
+    "fecha": "2026-11-01"
+  },
+  {
+    "id": "int-267",
+    "estudianteId": "est-18",
+    "ejercicioId": "ej-15",
+    "intentos": 2,
+    "segundos": 502,
+    "resuelto": true,
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "int-268",
+    "estudianteId": "est-18",
+    "ejercicioId": "ej-16",
+    "intentos": 2,
+    "segundos": 125,
+    "resuelto": true,
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "int-269",
+    "estudianteId": "est-18",
+    "ejercicioId": "ej-19",
+    "intentos": 3,
+    "segundos": 205,
+    "resuelto": true,
+    "fecha": "2026-10-08"
+  },
+  {
+    "id": "int-270",
+    "estudianteId": "est-18",
+    "ejercicioId": "ej-20",
+    "intentos": 1,
+    "segundos": 282,
+    "resuelto": true,
+    "fecha": "2026-10-15"
+  },
+  {
+    "id": "int-271",
+    "estudianteId": "est-18",
+    "ejercicioId": "ej-21",
+    "intentos": 1,
+    "segundos": 433,
+    "resuelto": true,
+    "fecha": "2026-10-16"
+  },
+  {
+    "id": "int-272",
+    "estudianteId": "est-19",
+    "ejercicioId": "ej-02",
+    "intentos": 1,
+    "segundos": 171,
+    "resuelto": true,
+    "fecha": "2026-10-05"
+  },
+  {
+    "id": "int-273",
+    "estudianteId": "est-19",
+    "ejercicioId": "ej-03",
+    "intentos": 1,
+    "segundos": 269,
+    "resuelto": true,
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "int-274",
+    "estudianteId": "est-19",
+    "ejercicioId": "ej-04",
+    "intentos": 1,
+    "segundos": 82,
+    "resuelto": true,
+    "fecha": "2026-10-22"
+  },
+  {
+    "id": "int-275",
+    "estudianteId": "est-19",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 327,
+    "resuelto": true,
+    "fecha": "2026-11-17"
+  },
+  {
+    "id": "int-276",
+    "estudianteId": "est-19",
+    "ejercicioId": "ej-07",
+    "intentos": 2,
+    "segundos": 71,
+    "resuelto": true,
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "int-277",
+    "estudianteId": "est-19",
+    "ejercicioId": "ej-08",
+    "intentos": 1,
+    "segundos": 168,
+    "resuelto": true,
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "int-278",
+    "estudianteId": "est-19",
+    "ejercicioId": "ej-09",
+    "intentos": 1,
+    "segundos": 375,
+    "resuelto": true,
+    "fecha": "2026-11-22"
+  },
+  {
+    "id": "int-279",
+    "estudianteId": "est-19",
+    "ejercicioId": "ej-10",
+    "intentos": 3,
+    "segundos": 126,
+    "resuelto": true,
+    "fecha": "2026-11-21"
+  },
+  {
+    "id": "int-280",
+    "estudianteId": "est-19",
+    "ejercicioId": "ej-11",
+    "intentos": 1,
+    "segundos": 606,
+    "resuelto": true,
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "int-281",
+    "estudianteId": "est-19",
+    "ejercicioId": "ej-13",
+    "intentos": 2,
+    "segundos": 128,
+    "resuelto": true,
+    "fecha": "2026-10-28"
+  },
+  {
+    "id": "int-282",
+    "estudianteId": "est-19",
+    "ejercicioId": "ej-14",
+    "intentos": 1,
+    "segundos": 427,
+    "resuelto": true,
+    "fecha": "2026-11-19"
+  },
+  {
+    "id": "int-283",
+    "estudianteId": "est-19",
+    "ejercicioId": "ej-15",
+    "intentos": 2,
+    "segundos": 682,
+    "resuelto": true,
+    "fecha": "2026-10-23"
+  },
+  {
+    "id": "int-284",
+    "estudianteId": "est-19",
+    "ejercicioId": "ej-16",
+    "intentos": 2,
+    "segundos": 97,
+    "resuelto": true,
+    "fecha": "2026-12-13"
+  },
+  {
+    "id": "int-285",
+    "estudianteId": "est-19",
+    "ejercicioId": "ej-18",
+    "intentos": 2,
+    "segundos": 613,
+    "resuelto": true,
+    "fecha": "2026-11-16"
+  },
+  {
+    "id": "int-286",
+    "estudianteId": "est-19",
+    "ejercicioId": "ej-20",
+    "intentos": 1,
+    "segundos": 291,
+    "resuelto": true,
+    "fecha": "2026-10-23"
+  },
+  {
+    "id": "int-287",
+    "estudianteId": "est-19",
+    "ejercicioId": "ej-21",
+    "intentos": 2,
+    "segundos": 480,
+    "resuelto": true,
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "int-288",
+    "estudianteId": "est-20",
+    "ejercicioId": "ej-01",
+    "intentos": 2,
+    "segundos": 85,
+    "resuelto": true,
+    "fecha": "2026-10-26"
+  },
+  {
+    "id": "int-289",
+    "estudianteId": "est-20",
+    "ejercicioId": "ej-04",
+    "intentos": 2,
+    "segundos": 106,
+    "resuelto": true,
+    "fecha": "2026-11-09"
+  },
+  {
+    "id": "int-290",
+    "estudianteId": "est-20",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 462,
+    "resuelto": true,
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "int-291",
+    "estudianteId": "est-20",
+    "ejercicioId": "ej-06",
+    "intentos": 2,
+    "segundos": 784,
+    "resuelto": true,
+    "fecha": "2026-10-26"
+  },
+  {
+    "id": "int-292",
+    "estudianteId": "est-20",
+    "ejercicioId": "ej-07",
+    "intentos": 1,
+    "segundos": 110,
+    "resuelto": true,
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "int-293",
+    "estudianteId": "est-20",
+    "ejercicioId": "ej-08",
+    "intentos": 1,
+    "segundos": 198,
+    "resuelto": true,
+    "fecha": "2026-10-30"
+  },
+  {
+    "id": "int-294",
+    "estudianteId": "est-20",
+    "ejercicioId": "ej-09",
+    "intentos": 3,
+    "segundos": 284,
+    "resuelto": true,
+    "fecha": "2026-11-04"
+  },
+  {
+    "id": "int-295",
+    "estudianteId": "est-20",
+    "ejercicioId": "ej-10",
+    "intentos": 1,
+    "segundos": 120,
+    "resuelto": true,
+    "fecha": "2026-10-12"
+  },
+  {
+    "id": "int-296",
+    "estudianteId": "est-20",
+    "ejercicioId": "ej-11",
+    "intentos": 1,
+    "segundos": 573,
+    "resuelto": true,
+    "fecha": "2026-12-09"
+  },
+  {
+    "id": "int-297",
+    "estudianteId": "est-20",
+    "ejercicioId": "ej-13",
+    "intentos": 2,
+    "segundos": 165,
+    "resuelto": true,
+    "fecha": "2026-11-21"
+  },
+  {
+    "id": "int-298",
+    "estudianteId": "est-20",
+    "ejercicioId": "ej-14",
+    "intentos": 1,
+    "segundos": 395,
+    "resuelto": true,
+    "fecha": "2026-11-30"
+  },
+  {
+    "id": "int-299",
+    "estudianteId": "est-20",
+    "ejercicioId": "ej-15",
+    "intentos": 2,
+    "segundos": 663,
+    "resuelto": true,
+    "fecha": "2026-11-27"
+  },
+  {
+    "id": "int-300",
+    "estudianteId": "est-20",
+    "ejercicioId": "ej-16",
+    "intentos": 2,
+    "segundos": 200,
+    "resuelto": true,
+    "fecha": "2026-12-11"
+  },
+  {
+    "id": "int-301",
+    "estudianteId": "est-20",
+    "ejercicioId": "ej-21",
+    "intentos": 2,
+    "segundos": 688,
+    "resuelto": true,
+    "fecha": "2026-10-29"
+  },
+  {
+    "id": "int-302",
+    "estudianteId": "est-21",
+    "ejercicioId": "ej-01",
+    "intentos": 2,
+    "segundos": 100,
+    "resuelto": true,
+    "fecha": "2026-11-29"
+  },
+  {
+    "id": "int-303",
+    "estudianteId": "est-21",
+    "ejercicioId": "ej-02",
+    "intentos": 1,
+    "segundos": 227,
+    "resuelto": true,
+    "fecha": "2026-10-27"
+  },
+  {
+    "id": "int-304",
+    "estudianteId": "est-21",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 405,
+    "resuelto": true,
+    "fecha": "2026-10-09"
+  },
+  {
+    "id": "int-305",
+    "estudianteId": "est-21",
+    "ejercicioId": "ej-06",
+    "intentos": 2,
+    "segundos": 461,
+    "resuelto": true,
+    "fecha": "2026-11-09"
+  },
+  {
+    "id": "int-306",
+    "estudianteId": "est-21",
+    "ejercicioId": "ej-07",
+    "intentos": 1,
+    "segundos": 113,
+    "resuelto": true,
+    "fecha": "2026-10-18"
+  },
+  {
+    "id": "int-307",
+    "estudianteId": "est-21",
+    "ejercicioId": "ej-08",
+    "intentos": 1,
+    "segundos": 194,
+    "resuelto": true,
+    "fecha": "2026-11-01"
+  },
+  {
+    "id": "int-308",
+    "estudianteId": "est-21",
+    "ejercicioId": "ej-10",
+    "intentos": 4,
+    "segundos": 155,
+    "resuelto": true,
+    "fecha": "2026-11-15"
+  },
+  {
+    "id": "int-309",
+    "estudianteId": "est-21",
+    "ejercicioId": "ej-12",
+    "intentos": 1,
+    "segundos": 417,
+    "resuelto": true,
+    "fecha": "2026-11-24"
+  },
+  {
+    "id": "int-310",
+    "estudianteId": "est-21",
+    "ejercicioId": "ej-13",
+    "intentos": 1,
+    "segundos": 151,
+    "resuelto": true,
+    "fecha": "2026-10-06"
+  },
+  {
+    "id": "int-311",
+    "estudianteId": "est-21",
+    "ejercicioId": "ej-15",
+    "intentos": 1,
+    "segundos": 708,
+    "resuelto": true,
+    "fecha": "2026-11-06"
+  },
+  {
+    "id": "int-312",
+    "estudianteId": "est-21",
+    "ejercicioId": "ej-16",
+    "intentos": 1,
+    "segundos": 163,
+    "resuelto": true,
+    "fecha": "2026-11-20"
+  },
+  {
+    "id": "int-313",
+    "estudianteId": "est-21",
+    "ejercicioId": "ej-17",
+    "intentos": 1,
+    "segundos": 356,
+    "resuelto": true,
+    "fecha": "2026-11-21"
+  },
+  {
+    "id": "int-314",
+    "estudianteId": "est-21",
+    "ejercicioId": "ej-18",
+    "intentos": 2,
+    "segundos": 565,
+    "resuelto": true,
+    "fecha": "2026-12-05"
+  },
+  {
+    "id": "int-315",
+    "estudianteId": "est-21",
+    "ejercicioId": "ej-19",
+    "intentos": 3,
+    "segundos": 131,
+    "resuelto": true,
+    "fecha": "2026-12-10"
+  },
+  {
+    "id": "int-316",
+    "estudianteId": "est-21",
+    "ejercicioId": "ej-20",
+    "intentos": 1,
+    "segundos": 432,
+    "resuelto": true,
+    "fecha": "2026-10-09"
+  },
+  {
+    "id": "int-317",
+    "estudianteId": "est-22",
+    "ejercicioId": "ej-01",
+    "intentos": 2,
+    "segundos": 123,
+    "resuelto": true,
+    "fecha": "2026-10-13"
+  },
+  {
+    "id": "int-318",
+    "estudianteId": "est-22",
+    "ejercicioId": "ej-02",
+    "intentos": 1,
+    "segundos": 305,
+    "resuelto": true,
+    "fecha": "2026-11-20"
+  },
+  {
+    "id": "int-319",
+    "estudianteId": "est-22",
+    "ejercicioId": "ej-03",
+    "intentos": 2,
+    "segundos": 369,
+    "resuelto": true,
+    "fecha": "2026-10-22"
+  },
+  {
+    "id": "int-320",
+    "estudianteId": "est-22",
+    "ejercicioId": "ej-04",
+    "intentos": 2,
+    "segundos": 136,
+    "resuelto": true,
+    "fecha": "2026-11-07"
+  },
+  {
+    "id": "int-321",
+    "estudianteId": "est-22",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 448,
+    "resuelto": true,
+    "fecha": "2026-11-10"
+  },
+  {
+    "id": "int-322",
+    "estudianteId": "est-22",
+    "ejercicioId": "ej-06",
+    "intentos": 3,
+    "segundos": 732,
+    "resuelto": true,
+    "fecha": "2026-12-10"
+  },
+  {
+    "id": "int-323",
+    "estudianteId": "est-22",
+    "ejercicioId": "ej-10",
+    "intentos": 4,
+    "segundos": 174,
+    "resuelto": true,
+    "fecha": "2026-11-30"
+  },
+  {
+    "id": "int-324",
+    "estudianteId": "est-22",
+    "ejercicioId": "ej-12",
+    "intentos": 4,
+    "segundos": 520,
+    "resuelto": true,
+    "fecha": "2026-10-16"
+  },
+  {
+    "id": "int-325",
+    "estudianteId": "est-22",
+    "ejercicioId": "ej-13",
+    "intentos": 1,
+    "segundos": 142,
+    "resuelto": true,
+    "fecha": "2026-10-15"
+  },
+  {
+    "id": "int-326",
+    "estudianteId": "est-22",
+    "ejercicioId": "ej-14",
+    "intentos": 1,
+    "segundos": 499,
+    "resuelto": true,
+    "fecha": "2026-10-30"
+  },
+  {
+    "id": "int-327",
+    "estudianteId": "est-22",
+    "ejercicioId": "ej-15",
+    "intentos": 3,
+    "segundos": 597,
+    "resuelto": true,
+    "fecha": "2026-10-21"
+  },
+  {
+    "id": "int-328",
+    "estudianteId": "est-22",
+    "ejercicioId": "ej-16",
+    "intentos": 4,
+    "segundos": 222,
+    "resuelto": true,
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "int-329",
+    "estudianteId": "est-22",
+    "ejercicioId": "ej-18",
+    "intentos": 3,
+    "segundos": 1083,
+    "resuelto": true,
+    "fecha": "2026-12-06"
+  },
+  {
+    "id": "int-330",
+    "estudianteId": "est-22",
+    "ejercicioId": "ej-19",
+    "intentos": 2,
+    "segundos": 205,
+    "resuelto": true,
+    "fecha": "2026-11-01"
+  },
+  {
+    "id": "int-331",
+    "estudianteId": "est-22",
+    "ejercicioId": "ej-21",
+    "intentos": 2,
+    "segundos": 737,
+    "resuelto": true,
+    "fecha": "2026-11-25"
+  },
+  {
+    "id": "int-332",
+    "estudianteId": "est-23",
+    "ejercicioId": "ej-03",
+    "intentos": 1,
+    "segundos": 294,
+    "resuelto": true,
+    "fecha": "2026-10-18"
+  },
+  {
+    "id": "int-333",
+    "estudianteId": "est-23",
+    "ejercicioId": "ej-04",
+    "intentos": 1,
+    "segundos": 95,
+    "resuelto": true,
+    "fecha": "2026-10-28"
+  },
+  {
+    "id": "int-334",
+    "estudianteId": "est-23",
+    "ejercicioId": "ej-05",
+    "intentos": 1,
+    "segundos": 438,
+    "resuelto": true,
+    "fecha": "2026-11-20"
+  },
+  {
+    "id": "int-335",
+    "estudianteId": "est-23",
+    "ejercicioId": "ej-06",
+    "intentos": 2,
+    "segundos": 692,
+    "resuelto": true,
+    "fecha": "2026-10-26"
+  },
+  {
+    "id": "int-336",
+    "estudianteId": "est-23",
+    "ejercicioId": "ej-07",
+    "intentos": 3,
+    "segundos": 112,
+    "resuelto": true,
+    "fecha": "2026-11-18"
+  },
+  {
+    "id": "int-337",
+    "estudianteId": "est-23",
+    "ejercicioId": "ej-08",
+    "intentos": 1,
+    "segundos": 171,
+    "resuelto": true,
+    "fecha": "2026-11-05"
+  },
+  {
+    "id": "int-338",
+    "estudianteId": "est-23",
+    "ejercicioId": "ej-10",
+    "intentos": 1,
+    "segundos": 184,
+    "resuelto": true,
+    "fecha": "2026-10-09"
+  },
+  {
+    "id": "int-339",
+    "estudianteId": "est-23",
+    "ejercicioId": "ej-11",
+    "intentos": 1,
+    "segundos": 685,
+    "resuelto": true,
+    "fecha": "2026-10-08"
+  },
+  {
+    "id": "int-340",
+    "estudianteId": "est-23",
+    "ejercicioId": "ej-12",
+    "intentos": 1,
+    "segundos": 365,
+    "resuelto": true,
+    "fecha": "2026-12-01"
+  },
+  {
+    "id": "int-341",
+    "estudianteId": "est-23",
+    "ejercicioId": "ej-13",
+    "intentos": 2,
+    "segundos": 129,
+    "resuelto": true,
+    "fecha": "2026-11-08"
+  },
+  {
+    "id": "int-342",
+    "estudianteId": "est-23",
+    "ejercicioId": "ej-15",
+    "intentos": 2,
+    "segundos": 716,
+    "resuelto": true,
+    "fecha": "2026-10-16"
+  },
+  {
+    "id": "int-343",
+    "estudianteId": "est-23",
+    "ejercicioId": "ej-16",
+    "intentos": 1,
+    "segundos": 161,
+    "resuelto": true,
+    "fecha": "2026-10-10"
+  },
+  {
+    "id": "int-344",
+    "estudianteId": "est-23",
+    "ejercicioId": "ej-17",
+    "intentos": 1,
+    "segundos": 275,
+    "resuelto": true,
+    "fecha": "2026-12-03"
+  },
+  {
+    "id": "int-345",
+    "estudianteId": "est-23",
+    "ejercicioId": "ej-18",
+    "intentos": 1,
+    "segundos": 874,
+    "resuelto": true,
+    "fecha": "2026-11-17"
+  },
+  {
+    "id": "int-346",
+    "estudianteId": "est-23",
+    "ejercicioId": "ej-19",
+    "intentos": 3,
+    "segundos": 156,
+    "resuelto": true,
+    "fecha": "2026-11-22"
+  },
+  {
+    "id": "int-347",
+    "estudianteId": "est-23",
+    "ejercicioId": "ej-20",
+    "intentos": 1,
+    "segundos": 253,
+    "resuelto": true,
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "int-348",
+    "estudianteId": "est-23",
+    "ejercicioId": "ej-21",
+    "intentos": 2,
+    "segundos": 755,
+    "resuelto": true,
+    "fecha": "2026-11-06"
+  },
+  {
+    "id": "int-349",
+    "estudianteId": "est-24",
+    "ejercicioId": "ej-01",
+    "intentos": 4,
+    "segundos": 149,
+    "resuelto": true,
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "int-350",
+    "estudianteId": "est-24",
+    "ejercicioId": "ej-02",
+    "intentos": 1,
+    "segundos": 340,
+    "resuelto": true,
+    "fecha": "2026-11-07"
+  },
+  {
+    "id": "int-351",
+    "estudianteId": "est-24",
+    "ejercicioId": "ej-04",
+    "intentos": 5,
+    "segundos": 93,
+    "resuelto": true,
+    "fecha": "2026-12-12"
+  },
+  {
+    "id": "int-352",
+    "estudianteId": "est-24",
+    "ejercicioId": "ej-06",
+    "intentos": 3,
+    "segundos": 873,
+    "resuelto": true,
+    "fecha": "2026-11-05"
+  },
+  {
+    "id": "int-353",
+    "estudianteId": "est-24",
+    "ejercicioId": "ej-07",
+    "intentos": 2,
+    "segundos": 151,
+    "resuelto": true,
+    "fecha": "2026-10-16"
+  },
+  {
+    "id": "int-354",
+    "estudianteId": "est-24",
+    "ejercicioId": "ej-08",
+    "intentos": 1,
+    "segundos": 248,
+    "resuelto": true,
+    "fecha": "2026-11-19"
+  },
+  {
+    "id": "int-355",
+    "estudianteId": "est-24",
+    "ejercicioId": "ej-10",
+    "intentos": 2,
+    "segundos": 128,
+    "resuelto": true,
+    "fecha": "2026-10-10"
+  },
+  {
+    "id": "int-356",
+    "estudianteId": "est-24",
+    "ejercicioId": "ej-11",
+    "intentos": 1,
+    "segundos": 488,
+    "resuelto": true,
+    "fecha": "2026-11-11"
+  },
+  {
+    "id": "int-357",
+    "estudianteId": "est-24",
+    "ejercicioId": "ej-12",
+    "intentos": 3,
+    "segundos": 435,
+    "resuelto": true,
+    "fecha": "2026-10-15"
+  },
+  {
+    "id": "int-358",
+    "estudianteId": "est-24",
+    "ejercicioId": "ej-14",
+    "intentos": 1,
+    "segundos": 382,
+    "resuelto": true,
+    "fecha": "2026-10-07"
+  },
+  {
+    "id": "int-359",
+    "estudianteId": "est-24",
+    "ejercicioId": "ej-15",
+    "intentos": 2,
+    "segundos": 871,
+    "resuelto": true,
+    "fecha": "2026-10-20"
+  },
+  {
+    "id": "int-360",
+    "estudianteId": "est-24",
+    "ejercicioId": "ej-16",
+    "intentos": 2,
+    "segundos": 225,
+    "resuelto": true,
+    "fecha": "2026-10-12"
+  },
+  {
+    "id": "int-361",
+    "estudianteId": "est-24",
+    "ejercicioId": "ej-19",
+    "intentos": 2,
+    "segundos": 192,
+    "resuelto": true,
+    "fecha": "2026-11-28"
+  },
+  {
+    "id": "int-362",
+    "estudianteId": "est-24",
+    "ejercicioId": "ej-21",
+    "intentos": 4,
+    "segundos": 652,
+    "resuelto": true,
+    "fecha": "2026-12-13"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "prof-01",
+    "nombre": "Camila Reyes",
+    "correo": "profesor@codequest.cl",
+    "departamento": "Informática",
+    "oficina": "Oficina 402"
+  },
+  {
+    "id": "prof-02",
+    "nombre": "Rodrigo Salas",
+    "correo": "rsalas@codequest.cl",
+    "departamento": "Informática",
+    "oficina": "Oficina 407"
+  },
+  {
+    "id": "prof-03",
+    "nombre": "Paula Méndez",
+    "correo": "pmendez@codequest.cl",
+    "departamento": "Ciencia de Datos",
+    "oficina": "Oficina 315"
+  }
+]

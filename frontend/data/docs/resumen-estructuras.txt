@@ -1,0 +1,9 @@
+RESUMEN DE ESTRUCTURAS DE DATOS
+
+Lista        [1, 2, 3]        ordenada, se puede modificar
+Tupla        (1, 2, 3)        ordenada, no se puede modificar
+Diccionario  {"a": 1}         pares clave-valor
+Conjunto     {1, 2, 3}        sin repetidos ni orden
+
+Listas:        append(), pop(), sort(), len(lista)
+Diccionarios:  get(), keys(), values(), items()
