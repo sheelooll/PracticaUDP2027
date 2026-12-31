@@ -85,6 +85,7 @@
 .ia p { font-size: 0.9875rem; }
 .ia-estado { color: var(--tinta-2); margin-top: -0.7rem; }
 .ia-estado::before { content: ""; display: inline-block; width: 0.55rem; height: 0.55rem; margin-right: 0.45rem; border: 1.5px solid currentColor; border-radius: 50%; }
+.ia-estado.conectado::before { background: currentColor; }
 .ia-mensajes { display: grid; gap: 0.6rem; }
 
 /* ---------- tests ---------- */

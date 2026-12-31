@@ -5,3 +5,4 @@ graphify-out/cache/
 __pycache__/
 .claude/
 graphify-out/.graphify_build_state.json
+backend/api/.env

@@ -390,6 +390,19 @@ desde_cero("Solemne: carrito de compras", "poo", "Métodos", 3,
            print(carrito.total())
            ''', ["class", "def", "return", "print"], uso="solemne")
 
+# ------------------------------------------------- generados por el modelo #1
+# tools/generar_con_ia.py los crea; aquí se vuelven a ejecutar como los demás.
+GENERADOS = Path(__file__).resolve().parent / "ejercicios_ia.json"
+for g in json.loads(GENERADOS.read_text(encoding="utf-8")) if GENERADOS.exists() else []:
+    c = g["contenido"]
+    base = (g["nombre"], g["tema"], g["subtema"], g["dificultad"], g["enunciado"])
+    if g["tipo"] == "arrastre":
+        arrastre(*base, c["codigo"], c["distractores"], uso=g["uso"])
+    elif g["tipo"] == "explicacion":
+        explicacion(*base, [(l["codigo"], l["explicacion"]) for l in c["lineas"]], uso=g["uso"])
+    else:
+        desde_cero(*base, c["inicial"], c["solucion"], c["requiere"], [x["entrada"] for x in c["casos"]], uso=g["uso"])
+
 # -------------------------------------------------------------- estudiantes
 NOMBRES = [
     ("Martina Rojas", 1385), ("Benjamín Soto", 1612), ("Catalina Muñoz", 1574),

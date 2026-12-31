@@ -57,6 +57,11 @@ export async function pedir(metodo, ruta, cuerpo) {
     body: cuerpo ? JSON.stringify(cuerpo) : undefined,
   });
   if (r.status === 404 && metodo === 'GET') return null;
+  // Sesión vencida en el servidor: se olvida la del navegador y se vuelve al inicio de sesión.
+  if (r.status === 401 && ruta !== '/auth/login') {
+    localStorage.removeItem('codequest:sesion');
+    location.reload();
+  }
   if (!r.ok) throw new Error((await r.json().catch(() => null))?.mensaje ?? `El servidor respondió ${r.status}`);
   return r.status === 204 ? null : r.json();
 }

@@ -771,5 +771,1018 @@
       "salidaEsperada": "2700",
       "casos": []
     }
+  },
+  {
+    "id": "ej-26",
+    "nombre": "Compra en el kiosco",
+    "tema": "variables",
+    "subtema": "Asignación",
+    "tipo": "arrastre",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "Completa el programa guardando el nombre del producto y su precio en pesos. Luego muestra el total de la compra en una sola línea.",
+    "fecha": "2026-09-19",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "producto = {{\"Sopaipo\"}}\nprecio = {{1500}}\ncantidad = 3\ntotal = precio * cantidad\nprint(f\"{producto}: {cantidad} unidades x ${precio} = ${total}\")",
+      "distractores": [
+        "Sopaipo",
+        "precio = \"1500\"",
+        "total = precio + cantidad",
+        "producto == \"Sopaipo\""
+      ],
+      "salidaEsperada": "Sopaipo: 3 unidades x $1500 = $4500"
+    }
+  },
+  {
+    "id": "ej-27",
+    "nombre": "Intercambio y reasignación de valores",
+    "tema": "variables",
+    "subtema": "Asignación",
+    "tipo": "explicacion",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Un programa que intercambia dos variables con asignación múltiple, reasigna la ciudad y guarda un mismo valor en dos nombres con asignación encadenada. Está explicado línea por línea.",
+    "fecha": "2026-10-26",
+    "autorId": "prof-01",
+    "contenido": {
+      "lineas": [
+        {
+          "codigo": "nombre = \"Camila Rojas\"",
+          "explicacion": "Asigna a la variable nombre una cadena de texto (str) con el nombre completo de la estudiante"
+        },
+        {
+          "codigo": "nota = 5.5",
+          "explicacion": "Asigna a la variable nota un número decimal (float), en la escala chilena de 1,0 a 7,0"
+        },
+        {
+          "codigo": "nombre, nota = nota, nombre",
+          "explicacion": "Asignación múltiple: crea el par derecho (nota, nombre) y lo reparte entre las dos variables de una sola vez, así se intercambian sus valores sin usar una variable auxiliar"
+        },
+        {
+          "codigo": "ciudad = \"Valparaíso\"",
+          "explicacion": "Asigna por primera vez a la variable ciudad una cadena con la ciudad de origen"
+        },
+        {
+          "codigo": "ciudad = \"Concepción\"",
+          "explicacion": "Reasigna la misma variable ciudad: el valor anterior queda descartado y ahora guarda \"Concepción\", lo que muestra que una variable siempre conserva solo su último valor"
+        },
+        {
+          "codigo": "pasajes = distancia = 45",
+          "explicacion": "Asignación encadenada: asigna el entero 45 tanto a pasajes como a distancia, útil cuando dos nombres deben partir con el mismo dato"
+        },
+        {
+          "codigo": "print(\"Nombre:\", nombre, \"| Nota:\", nota)",
+          "explicacion": "Imprime el nombre y la nota ya intercambiados: donde había el nombre ahora está 5.5 y donde estaba la nota ahora está el texto"
+        },
+        {
+          "codigo": "print(\"Ciudad:\", ciudad, \"| Kilómetros:\", distancia)",
+          "explicacion": "Imprime el valor final de ciudad (la reasignación) y de distancia, que quedó con 45 por la asignación encadenada"
+        }
+      ],
+      "salidaEsperada": "Nombre: 5.5 | Nota: Camila Rojas\nCiudad: Concepción | Kilómetros: 45"
+    }
+  },
+  {
+    "id": "ej-28",
+    "nombre": "Transferencia entre cuentas",
+    "tema": "variables",
+    "subtema": "Asignación",
+    "tipo": "desde-cero",
+    "uso": "solemne",
+    "dificultad": 3,
+    "elo": 1500,
+    "enunciado": "Un programa guarda en variables el saldo de dos cuentas chilenas y recibe el monto de una transferencia como texto. Escribe una función que convierta ese texto a un entero de pesos, valide que sea positivo y no supere el saldo de origen, y actualice ambos saldos en una sola asignación múltiple, devolviendo los dos saldos nuevos. Muestra el resultado de tres transferencias.",
+    "fecha": "2026-12-02",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "def transferir(saldo_origen, saldo_destino, monto_texto):\n    # convierte monto_texto a un entero de pesos (puede llegar con \"$\")\n    # valida que el monto sea positivo y que no supere el saldo de origen\n    # actualiza ambos saldos en una sola asignación múltiple y devuélvelos\n    pass\n\nestado, rut = 152300, 48900\n# aplica tres transferencias (una válida, una que excede el saldo y una de monto 0)\n# e imprime los saldos después de cada una",
+      "solucion": "def transferir(saldo_origen, saldo_destino, monto_texto):\n    monto_texto = str(monto_texto).replace(\"$\", \"\").replace(\".\", \"\").strip()\n    monto = int(monto_texto)\n    if monto <= 0 or monto > saldo_origen:\n        return saldo_origen, saldo_destino\n    saldo_origen, saldo_destino = saldo_origen - monto, saldo_destino + monto\n    return saldo_origen, saldo_destino\n\n\nestado, rut = 152300, 48900\nestado, rut = transferir(estado, rut, \"$50.000\")\nprint(estado, rut)\nestado, rut = transferir(estado, rut, \"999999\")\nprint(estado, rut)\nestado, rut = transferir(estado, rut, 0)\nprint(estado, rut)",
+      "requiere": [
+        "print",
+        "if",
+        "def",
+        "return",
+        "conversion"
+      ],
+      "salidaEsperada": "102300 98900\n102300 98900\n102300 98900",
+      "casos": [
+        {
+          "entrada": "transferir(152300, 48900, \"$50.000\")",
+          "salida": "(102300, 98900)"
+        },
+        {
+          "entrada": "transferir(152300, 48900, \"999999\")",
+          "salida": "(152300, 48900)"
+        },
+        {
+          "entrada": "transferir(152300, 48900, 0)",
+          "salida": "(152300, 48900)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ej-29",
+    "nombre": "Cajero automático",
+    "tema": "variables",
+    "subtema": "Tipos numéricos",
+    "tipo": "arrastre",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Completa el programa para que calcule con cuántos billetes de cada denominación puede retirar un estudiante el dinero que necesita. Usa división entera para saber cuántos billetes entran y el residuo para pasar a la denominación siguiente.",
+    "fecha": "2026-10-05",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "monto = {{78500}}\nbilletes_20000 = {{monto // 20000}}\nresto = {{monto % 20000}}\nbilletes_10000 = {{resto // 10000}}\nbilletes_5000 = {{resto % 10000 // 5000}}\nprint(f\"Para retirar {monto} pesos el cajero entrega {billetes_20000} billetes de 20000, {billetes_10000} de 10000 y {billetes_5000} de 5000.\")",
+      "distractores": [
+        "monto / 20000",
+        "monto // 2000",
+        "monto % 2000",
+        "resto // 100"
+      ],
+      "salidaEsperada": "Para retirar 78500 pesos el cajero entrega 3 billetes de 20000, 1 de 10000 y 1 de 5000."
+    }
+  },
+  {
+    "id": "ej-30",
+    "nombre": "Cuenta del almuerzo dividida",
+    "tema": "variables",
+    "subtema": "Tipos numéricos",
+    "tipo": "desde-cero",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "La cuenta del almuerzo en Temuco llegó a $24.500 y son 4 amigos que la pagan entre todos. Calcula cuánto paga cada uno y muestra dos valores: el exacto con división normal y el que se pagaría con división entera.",
+    "fecha": "2026-11-11",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "total = 24500\namigos = 4\n# Calcula el pago por persona con / y con //\n# Muestra ambos valores",
+      "solucion": "total = 24500\namigos = 4\nexacto = total / amigos\nentero = total // amigos\nprint(exacto)\nprint(entero)",
+      "requiere": [
+        "print"
+      ],
+      "salidaEsperada": "6125.0\n6125",
+      "casos": []
+    }
+  },
+  {
+    "id": "ej-31",
+    "nombre": "Etiqueta de envío",
+    "tema": "variables",
+    "subtema": "Cadenas",
+    "tipo": "explicacion",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "Une varios textos en una sola cadena para armar la etiqueta de envío de un pedido. Explica línea por línea cómo se van concatenando los datos.",
+    "fecha": "2026-09-14",
+    "autorId": "prof-01",
+    "contenido": {
+      "lineas": [
+        {
+          "codigo": "nombre = \"Camila Rojas\"",
+          "explicacion": "Asigna a la variable nombre una cadena (str) con el nombre completo del cliente, entre comillas dobles"
+        },
+        {
+          "codigo": "comuna = \"Concepción\"",
+          "explicacion": "Asigna a la variable comuna otra cadena con la ciudad de entrega; también es un texto, no un número"
+        },
+        {
+          "codigo": "direccion = \"Calle Bulnes 452, \" + comuna",
+          "explicacion": "Concatena con el operador + el texto fijo de la calle y el contenido de comuna, formando una sola cadena"
+        },
+        {
+          "codigo": "etiqueta = nombre + \" - \" + direccion",
+          "explicacion": "Une nombre y direccion en una cadena más grande, insertando el separador \" - \" en el medio"
+        },
+        {
+          "codigo": "print(\"Etiqueta:\", etiqueta)",
+          "explicacion": "Muestra en pantalla el rótulo Etiqueta: seguido de la cadena final ya concatenada"
+        }
+      ],
+      "salidaEsperada": "Etiqueta: Camila Rojas - Calle Bulnes 452, Concepción"
+    }
+  },
+  {
+    "id": "ej-32",
+    "nombre": "Cupón de descuento por ciudad",
+    "tema": "variables",
+    "subtema": "Cadenas",
+    "tipo": "desde-cero",
+    "uso": "control",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Un cupón llega como un solo texto con guiones, por ejemplo \"vina-del-mar-2024-vip\". Sepáralo por guiones para obtener la ciudad, el año y el nivel, y muestra una línea por dato con la ciudad capitalizada, el nivel en minúsculas y el largo total del código.",
+    "fecha": "2026-10-21",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "codigo = \"vina-del-mar-2024-vip\"\n\n# Separa el código por guiones y guarda ciudad, año y nivel\n# Muestra la ciudad capitalizada, el año, el nivel en minúsculas y el largo del código",
+      "solucion": "codigo = \"vina-del-mar-2024-vip\"\npartes = codigo.split(\"-\")\nciudad = partes[0].title()\nanio = partes[1]\nnivel = partes[-1].lower()\nprint(\"Ciudad:\", ciudad)\nprint(\"Año:\", anio)\nprint(\"Nivel:\", nivel)\nprint(\"Largo del código:\", len(codigo))",
+      "requiere": [
+        "print"
+      ],
+      "salidaEsperada": "Ciudad: Vina\nAño: del\nNivel: vip\nLargo del código: 21",
+      "casos": []
+    }
+  },
+  {
+    "id": "ej-33",
+    "nombre": "Costo del viaje a Temuco",
+    "tema": "variables",
+    "subtema": "Conversión de tipos",
+    "tipo": "arrastre",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "La distancia y el precio por kilómetro quedaron guardados como texto. Completa el programa para convertirlos a números y mostrar cuánto cuesta el viaje.",
+    "fecha": "2026-11-27",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "distancia = \"132.5\"\nprecio_km = \"900\"\ncosto = {{float(distancia)}} * {{int(precio_km)}}\nprint(f\"Viaje a Temuco: ${costo:.0f}\")",
+      "distractores": [
+        "int(distancia)",
+        "str(precio_km)",
+        "\"900\""
+      ],
+      "salidaEsperada": "Viaje a Temuco: $119250"
+    }
+  },
+  {
+    "id": "ej-34",
+    "nombre": "Compra de cafés convertida",
+    "tema": "variables",
+    "subtema": "Conversión de tipos",
+    "tipo": "explicacion",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Los datos de una compra de cafés llegan como texto y necesitas convertirlos a números para poder calcular el total con descuento. Muestra el total final en pesos, ya como entero.",
+    "fecha": "2026-09-30",
+    "autorId": "prof-01",
+    "contenido": {
+      "lineas": [
+        {
+          "codigo": "cantidad = \"4\"",
+          "explicacion": "Guarda la cantidad de cafés en una cadena (str); así viene el dato cuando se lee de un registro de texto"
+        },
+        {
+          "codigo": "precio_cafe = 1800.0",
+          "explicacion": "Guarda el precio de un café como decimal (float), porque los pesos pueden tener centavos"
+        },
+        {
+          "codigo": "subtotal = int(cantidad) * precio_cafe",
+          "explicacion": "Convierte la cadena a entero con int() antes de multiplicar; sin esa conversión Python no puede mezclar str con float"
+        },
+        {
+          "codigo": "descuento = 0.10",
+          "explicacion": "Define el descuento de la cafetería como un decimal (float) del 10%"
+        },
+        {
+          "codigo": "total = subtotal * (1 - descuento)",
+          "explicacion": "Calcula el total aplicando el descuento; el resultado es un float porque todos los operandos son decimales"
+        },
+        {
+          "codigo": "total_entero = round(total)",
+          "explicacion": "Convierte el decimal a entero redondeando, ya que en pesos chilenos no se usan centavos"
+        },
+        {
+          "codigo": "factura = \"Total a pagar: $\" + str(total_entero)",
+          "explicacion": "Convierte el entero de vuelta a texto con str() para poder concatenarlo al mensaje y así armar la factura"
+        },
+        {
+          "codigo": "print(factura)",
+          "explicacion": "Muestra en pantalla el mensaje final ya armado, sin errores de tipos mezclados"
+        },
+        {
+          "codigo": "print(type(cantidad), \"->\", type(int(cantidad)))",
+          "explicacion": "Compara los tipos antes y después de convertir, para dejar visible el cambio de str a int"
+        }
+      ],
+      "salidaEsperada": "Total a pagar: $6480\n<class 'str'> -> <class 'int'>"
+    }
+  },
+  {
+    "id": "ej-35",
+    "nombre": "Factura de pasajes entre ciudades",
+    "tema": "variables",
+    "subtema": "Conversión de tipos",
+    "tipo": "desde-cero",
+    "uso": "solemne",
+    "dificultad": 3,
+    "elo": 1500,
+    "enunciado": "Escribe la función `factura`, que recibe una lista de tuplas (ciudad, pasajes, precio) donde los pasajes siempre llegan como texto y el precio como entero o como texto con \"$\" y puntos de miles. Convierte ambos valores a números, aplica 10% de descuento al tramo cuando lleva 6 o más pasajes y retorna un diccionario con el total en pesos (sin centavos), la cantidad de tramos y el detalle de cada tramo.",
+    "fecha": "2026-11-06",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "tramos = [(\"Ñuñoa\", \"3\", 2300), (\"Los Ángeles\", \"6\", \"$1.500\"), (\"Temuco\", \"2\", \"$2.450\")]\n# Falta: convertir los pasajes de texto a entero\n# Falta: convertir el precio a número aunque venga como \"$1.500\"\n# Falta: armar una lista de dicts, uno por tramo, con los datos ya convertidos\n# Falta: descuento de 10% cuando el tramo lleva 6 pasajes o más\n# Falta: la función factura que retorna el diccionario final y mostrarlo con print",
+      "solucion": "def factura(tramos):\n    detalle = []\n    total = 0.0\n    for ciudad, pasajes_texto, precio in tramos:\n        pasajes = int(pasajes_texto)\n        bruto = float(str(precio).replace(\"$\", \"\").replace(\".\", \"\"))\n        costo = pasajes * bruto\n        if pasajes >= 6:\n            costo = costo * 0.9\n        detalle.append({\"ciudad\": ciudad, \"pasajes\": pasajes, \"costo\": int(round(costo))})\n        total += costo\n    return {\"total\": int(round(total)), \"tramos\": len(detalle), \"detalle\": detalle}\n\n\ntramos = [(\"Ñuñoa\", \"3\", 2300), (\"Los Ángeles\", \"6\", \"$1.500\"), (\"Temuco\", \"2\", \"$2.450\")]\nprint(factura(tramos))",
+      "requiere": [
+        "def",
+        "return",
+        "for",
+        "if",
+        "conversion",
+        "print",
+        "lista",
+        "diccionario"
+      ],
+      "salidaEsperada": "{'total': 19900, 'tramos': 3, 'detalle': [{'ciudad': 'Ñuñoa', 'pasajes': 3, 'costo': 6900}, {'ciudad': 'Los Ángeles', 'pasajes': 6, 'costo': 8100}, {'ciudad': 'Temuco', 'pasajes': 2, 'costo': 4900}]}",
+      "casos": [
+        {
+          "entrada": "factura(tramos)",
+          "salida": "{'total': 19900, 'tramos': 3, 'detalle': [{'ciudad': 'Ñuñoa', 'pasajes': 3, 'costo': 6900}, {'ciudad': 'Los Ángeles', 'pasajes': 6, 'costo': 8100}, {'ciudad': 'Temuco', 'pasajes': 2, 'costo': 4900}]}"
+        },
+        {
+          "entrada": "factura([(\"Valparaíso\", \"6\", \"$2.000\")])",
+          "salida": "{'total': 10800, 'tramos': 1, 'detalle': [{'ciudad': 'Valparaíso', 'pasajes': 6, 'costo': 10800}]}"
+        },
+        {
+          "entrada": "factura([(\"Concepción\", \"1\", 1800), (\"Chillán\", \"10\", \"$1.500\")])",
+          "salida": "{'total': 15300, 'tramos': 2, 'detalle': [{'ciudad': 'Concepción', 'pasajes': 1, 'costo': 1800}, {'ciudad': 'Chillán', 'pasajes': 10, 'costo': 13500}]}"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ej-36",
+    "nombre": "Envío gratis en la tienda",
+    "tema": "condicionales",
+    "subtema": "if / else",
+    "tipo": "arrastre",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "En una tienda online de Santiago el envío es gratis solo si el total llega a $10.000 o más. Completa las palabras clave y el operador para que el programa indique si tienes envío gratis.",
+    "fecha": "2026-09-09",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "total = 12000\n{{if}} total {{>=}} 10000:\n    print(\"Compra de $\" + str(total) + \": ¡tienes envío gratis!\")\n{{else}}:\n    print(\"Compra de $\" + str(total) + \": agrega más para el envío gratis\")",
+      "distractores": [
+        "elif",
+        "<",
+        "while",
+        "if else:"
+      ],
+      "salidaEsperada": "Compra de $12000: ¡tienes envío gratis!"
+    }
+  },
+  {
+    "id": "ej-37",
+    "nombre": "Estacionamiento en el campus",
+    "tema": "condicionales",
+    "subtema": "if / else",
+    "tipo": "explicacion",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Así decide un programa cuánto debes pagar por dejar tu auto en el estacionamiento del campus. Las dos primeras horas cuestan un precio fijo, y después de ese tiempo se paga por hora extra.",
+    "fecha": "2026-10-16",
+    "autorId": "prof-01",
+    "contenido": {
+      "lineas": [
+        {
+          "codigo": "horas = 5",
+          "explicacion": "Guarda en horas la cantidad de horas que el auto estuvo estacionado (fijado en 5 para poder probar el programa)"
+        },
+        {
+          "codigo": "precio_hora = 300",
+          "explicacion": "Guarda el costo de cada hora extra en pesos: 300"
+        },
+        {
+          "codigo": "limite = 2",
+          "explicacion": "Guarda cuántas horas tiene de precio fijo el estacionamiento, es decir 2 horas"
+        },
+        {
+          "codigo": "if horas <= limite:",
+          "explicacion": "Compara si las horas estacionadas no superan el límite; si es verdadero, se ejecuta solo el bloque indentado de abajo"
+        },
+        {
+          "codigo": "    total = 1000",
+          "explicacion": "Si el auto no pasó del límite, cobra el precio fijo de 1000 pesos sin importar si estuvo 1 o 2 horas"
+        },
+        {
+          "codigo": "else:",
+          "explicacion": "Se ejecuta cuando la comparación fue falsa, o sea cuando el auto pasó de las horas del precio fijo"
+        },
+        {
+          "codigo": "    total = (horas - limite) * precio_hora",
+          "explicacion": "Calcula el total restando las horas gratis del tiempo total y multiplicando las horas restantes por el precio de cada una"
+        },
+        {
+          "codigo": "print(\"Horas estacionado:\", horas)",
+          "explicacion": "Muestra los datos del caso para poder revisar si la decisión fue correcta"
+        },
+        {
+          "codigo": "print(\"Total a pagar: $\" + str(total))",
+          "explicacion": "Convierte el número total a texto, lo une al \"$\" y lo muestra en pantalla"
+        }
+      ],
+      "salidaEsperada": "Horas estacionado: 5\nTotal a pagar: $900"
+    }
+  },
+  {
+    "id": "ej-38",
+    "nombre": "Subsidio de arriendo",
+    "tema": "condicionales",
+    "subtema": "if / else",
+    "tipo": "desde-cero",
+    "uso": "solemne",
+    "dificultad": 3,
+    "elo": 1500,
+    "enunciado": "Escribe la función evalua_subsidio(ingresos, personas) que decide si una postulación al subsidio de arriendo obtiene «Subsidio completo», «Subsidio parcial» o «Sin subsidio», según el ingreso por persona del hogar. Si los ingresos o la cantidad de personas son 0 o negativos, devuelve «Datos inválidos». Después recorre los casos de prueba y muestra cada resultado con print().",
+    "fecha": "2026-11-22",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "def evalua_subsidio(ingresos, personas):\n    # Reglas (usa if / else, puedes anidarlos):\n    # 1. Si ingresos o personas son 0 o negativos -> \"Datos inválidos\"\n    # 2. Calcula el ingreso por persona: ingresos / personas\n    # 3. Menos de $250.000 por persona -> \"Subsidio completo\"\n    # 4. Desde $250.000 y hasta $399.999 -> \"Subsidio parcial\" solo si hay 4 o más\n    #    personas en el hogar; si no, \"Sin subsidio\"\n    # 5. Desde $400.000 por persona -> \"Sin subsidio\"\n    pass\n\ncasos = [(800000, 4), (0, 3), (1500000, 5), (1500000, 2)]\n# Recorre la lista y muestra con print() el resultado de cada caso",
+      "solucion": "def evalua_subsidio(ingresos, personas):\n    if ingresos <= 0:\n        return \"Datos inválidos\"\n    else:\n        if personas <= 0:\n            return \"Datos inválidos\"\n        else:\n            por_persona = ingresos / personas\n            if por_persona < 250000:\n                return \"Subsidio completo\"\n            else:\n                if por_persona < 400000:\n                    if personas >= 4:\n                        return \"Subsidio parcial\"\n                    else:\n                        return \"Sin subsidio\"\n                else:\n                    return \"Sin subsidio\"\n\ncasos = [(800000, 4), (0, 3), (1500000, 5), (1500000, 2)]\nfor ingresos, personas in casos:\n    print(ingresos, personas, evalua_subsidio(ingresos, personas))",
+      "requiere": [
+        "def",
+        "return",
+        "print",
+        "for"
+      ],
+      "salidaEsperada": "800000 4 Subsidio completo\n0 3 Datos inválidos\n1500000 5 Subsidio parcial\n1500000 2 Sin subsidio",
+      "casos": [
+        {
+          "entrada": "evalua_subsidio(800000, 4)",
+          "salida": "'Subsidio completo'"
+        },
+        {
+          "entrada": "evalua_subsidio(0, 3)",
+          "salida": "'Datos inválidos'"
+        },
+        {
+          "entrada": "evalua_subsidio(1500000, 5)",
+          "salida": "'Subsidio parcial'"
+        },
+        {
+          "entrada": "evalua_subsidio(1500000, 2)",
+          "salida": "'Sin subsidio'"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ej-39",
+    "nombre": "Descuentos de la librería",
+    "tema": "condicionales",
+    "subtema": "elif",
+    "tipo": "arrastre",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Una librería de Santiago aplica descuentos según el monto de la compra y si el cliente tiene carnet de estudiante. Completa el operador de comparación, el operador lógico y la palabra clave que faltan para que el descuento quede correcto.",
+    "fecha": "2026-09-25",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "compra = 32000\nes_estudiante = True\n\nif compra {{>=}} 30000 {{and}} es_estudiante:\n    descuento = 0.20\n{{elif}} compra >= 30000:\n    descuento = 0.10\nelif es_estudiante:\n    descuento = 0.05\nelse:\n    descuento = 0.0\n\ntotal = compra - compra * descuento\nprint(f\"Compra: ${compra}\")\nprint(f\"Descuento aplicado: {descuento:.0%}\")\nprint(f\"Total a pagar: ${total:.0f}\")",
+      "distractores": [
+        "or",
+        "==",
+        "else",
+        "not"
+      ],
+      "salidaEsperada": "Compra: $32000\nDescuento aplicado: 20%\nTotal a pagar: $25600"
+    }
+  },
+  {
+    "id": "ej-40",
+    "nombre": "Menú de la cafetería",
+    "tema": "condicionales",
+    "subtema": "elif",
+    "tipo": "desde-cero",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "Tienes la variable dia con un día de la semana. Escribe un programa que imprima el plato del día: lunes \"Pastel de choclo\", martes \"Porotos con riendas\", miércoles \"Chancho en piedra\" y, para cualquier otro día, \"Sopaipillas\". Usa if, varios elif y else.",
+    "fecha": "2026-11-01",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "dia = \"martes\"\n# Imprime el plato del día según la variable dia\n# lunes: Pastel de choclo\n# martes: Porotos con riendas\n# miércoles: Chancho en piedra\n# cualquier otro día: Sopaipillas",
+      "solucion": "dia = \"martes\"\nif dia == \"lunes\":\n    print(\"Pastel de choclo\")\nelif dia == \"martes\":\n    print(\"Porotos con riendas\")\nelif dia == \"miércoles\":\n    print(\"Chancho en piedra\")\nelse:\n    print(\"Sopaipillas\")",
+      "requiere": [
+        "print",
+        "if"
+      ],
+      "salidaEsperada": "Porotos con riendas",
+      "casos": []
+    }
+  },
+  {
+    "id": "ej-41",
+    "nombre": "Bono de fin de semana",
+    "tema": "condicionales",
+    "subtema": "Operadores lógicos",
+    "tipo": "arrastre",
+    "uso": "clase",
+    "dificultad": 3,
+    "elo": 1500,
+    "enunciado": "Una tienda de conveniencia de Providencia entrega un bono de $5000 si la compra llega a $40000 o si es fin de semana y la compra llega a $15000. Si eso no ocurre, entrega $1500 solo a clientes fieles con compra de $10000 o más. Completa los operadores lógicos y las palabras clave que faltan para que el bono salga correcto.",
+    "fecha": "2026-12-08",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "monto = 15000\nes_finde = True\nes_fiel = False\n\nbono = 0\n\nif monto {{>=}} 40000 {{or}} (es_finde {{and}} monto >= 15000):\n    bono = 5000\n{{elif}} not es_fiel and monto >= 10000:\n    bono = 1500\nelse:\n    bono = 0\n\nprint(\"Compra:\", monto)\nprint(\"Bono:\", bono)\nprint(\"Total:\", monto - bono)",
+      "distractores": [
+        "&&",
+        "not",
+        "else",
+        "<="
+      ],
+      "salidaEsperada": "Compra: 15000\nBono: 5000\nTotal: 10000"
+    }
+  },
+  {
+    "id": "ej-42",
+    "nombre": "Beca para la excursión",
+    "tema": "condicionales",
+    "subtema": "Operadores lógicos",
+    "tipo": "explicacion",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "Decide qué tipo de beca recibe Camila para la excursión a Viña del Mar. Usa operadores lógicos para combinar la nota mínima y la asistencia mínima.",
+    "fecha": "2026-10-11",
+    "autorId": "prof-01",
+    "contenido": {
+      "lineas": [
+        {
+          "codigo": "nota = 6.4",
+          "explicacion": "Guarda la nota de Camila, que va en la escala chilena de 1,0 a 7,0"
+        },
+        {
+          "codigo": "asistencia = 88",
+          "explicacion": "Guarda el porcentaje de asistencia de Camila, que es 88"
+        },
+        {
+          "codigo": "if nota >= 5.5 and asistencia >= 85:",
+          "explicacion": "Exige las dos condiciones a la vez: con `and` el bloque solo se cumple si la nota y la asistencia son suficientes"
+        },
+        {
+          "codigo": "    print(\"Beca completa para la excursión\")",
+          "explicacion": "Se ejecuta solo cuando la nota y la asistencia cumplen ambas requisitos"
+        },
+        {
+          "codigo": "elif nota >= 5.5 or asistencia >= 85:",
+          "explicacion": "Si falló la condición anterior, con `or` alcanza que se cumpla una sola de las dos condiciones"
+        },
+        {
+          "codigo": "    print(\"Media beca, revisa requisitos\")",
+          "explicacion": "Se ejecuta cuando Camila cumple solo un requisito, la nota o la asistencia"
+        },
+        {
+          "codigo": "else:",
+          "explicacion": "Cubre el caso final, cuando ninguna de las dos condiciones se cumple"
+        },
+        {
+          "codigo": "    print(\"Sin beca\")",
+          "explicacion": "Muestra que Camila no obtuvo beca porque no cumple ningún requisito"
+        }
+      ],
+      "salidaEsperada": "Beca completa para la excursión"
+    }
+  },
+  {
+    "id": "ej-43",
+    "nombre": "Filtro de bono estudiantil",
+    "tema": "condicionales",
+    "subtema": "Operadores lógicos",
+    "tipo": "desde-cero",
+    "uso": "control",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Tienes un diccionario donde cada nombre de pasajero está asociado a sus datos (nota y tarjeta activa). Recórvalo y muestra con print si cada pasajero recibe el bono de transporte: solo lo obtiene quien tiene tarjeta activa y nota 4,0 o más, o bien quien saca 6,5 o más aunque no tenga tarjeta.",
+    "fecha": "2026-11-17",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "pasajeros = {\n    \"Camila\": {\"nota\": 5.5, \"tarjeta\": True},\n    \"Rosa\": {\"nota\": 6.8, \"tarjeta\": False},\n    \"Ignacio\": {\"nota\": 3.9, \"tarjeta\": False},\n    \"Javiera\": {\"nota\": 4.0, \"tarjeta\": True},\n    \"Matías\": {\"nota\": 2.5, \"tarjeta\": True},\n}\n\n# Recorre el diccionario con .items() y usa operadores lógicos (and / or)\n# Bono si (tarjeta y nota >= 4.0) o nota >= 6.5\n# Muestra con print si cada pasajero lo obtiene o no",
+      "solucion": "pasajeros = {\n    \"Camila\": {\"nota\": 5.5, \"tarjeta\": True},\n    \"Rosa\": {\"nota\": 6.8, \"tarjeta\": False},\n    \"Ignacio\": {\"nota\": 3.9, \"tarjeta\": False},\n    \"Javiera\": {\"nota\": 4.0, \"tarjeta\": True},\n    \"Matías\": {\"nota\": 2.5, \"tarjeta\": True},\n}\n\nfor nombre, datos in pasajeros.items():\n    bono = (datos[\"tarjeta\"] and datos[\"nota\"] >= 4.0) or datos[\"nota\"] >= 6.5\n    if bono:\n        print(nombre, \"obtiene el bono\")\n    else:\n        print(nombre, \"no obtiene el bono\")",
+      "requiere": [
+        "print",
+        "if",
+        "for",
+        "diccionario"
+      ],
+      "salidaEsperada": "Camila obtiene el bono\nRosa obtiene el bono\nIgnacio no obtiene el bono\nJaviera obtiene el bono\nMatías no obtiene el bono",
+      "casos": []
+    }
+  },
+  {
+    "id": "ej-44",
+    "nombre": "Pasajes de la micro",
+    "tema": "bucles",
+    "subtema": "for y range",
+    "tipo": "arrastre",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "Completa el programa para calcular cuánto gastaste en pasajes de la micro durante 4 viajes de $1300 cada uno. El programa debe imprimir el total del día.",
+    "fecha": "2026-09-20",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "total = 0\nfor viaje in range({{0}}):\n    total = total + 1300\nprint(\"Total del día:\", total, \"pesos\")",
+      "distractores": [
+        "3",
+        "5",
+        "range(4)"
+      ],
+      "salidaEsperada": "Total del día: 0 pesos"
+    }
+  },
+  {
+    "id": "ej-45",
+    "nombre": "Ahorro semanal con range",
+    "tema": "bucles",
+    "subtema": "for y range",
+    "tipo": "explicacion",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Este programa recorre los siete días de la semana con un bucle for y range, guarda cuánto ahorras cada día y muestra el total de la semana. Observa cómo cambia el monto cuando el día cae en fin de semana.",
+    "fecha": "2026-10-27",
+    "autorId": "prof-01",
+    "contenido": {
+      "lineas": [
+        {
+          "codigo": "dias = [\"lunes\", \"martes\", \"miercoles\", \"jueves\", \"viernes\", \"sabado\", \"domingo\"]",
+          "explicacion": "Crea una lista fija con los siete días, para poder mostrar el nombre usando la posición del bucle"
+        },
+        {
+          "codigo": "total = 0",
+          "explicacion": "Inicializa el acumulador en cero antes del bucle, para ir sumando el ahorro de cada día"
+        },
+        {
+          "codigo": "for dia in range(7):",
+          "explicacion": "Repite el bloque 7 veces; la variable dia vale 0, 1, 2... 6, que son los índices de la lista"
+        },
+        {
+          "codigo": "    ahorro = 1000",
+          "explicacion": "Parte cada día con un ahorro base de 1000 pesos, valor que se reinicia en cada vuelta"
+        },
+        {
+          "codigo": "    if dia >= 5:",
+          "explicacion": "Detecta los dos últimos índices (5 y 6), que corresponden a sábado y domingo"
+        },
+        {
+          "codigo": "        ahorro = 2500",
+          "explicacion": "En fin de semana sube el ahorro a 2500 pesos, mostrando que el range también sirve para aplicar condiciones"
+        },
+        {
+          "codigo": "    total += ahorro",
+          "explicacion": "Suma el monto del día al acumulador, que es la idea central de todo bucle de acumulación"
+        },
+        {
+          "codigo": "    print(dias[dia], ahorro)",
+          "explicacion": "Imprime el nombre del día y lo ahorrado, usando dias[dia] para traducir el índice a texto"
+        },
+        {
+          "codigo": "print(\"Total de la semana:\", total)",
+          "explicacion": "Fuera del bucle muestra el acumulado final, que solo se imprime una vez al terminar"
+        }
+      ],
+      "salidaEsperada": "lunes 1000\nmartes 1000\nmiercoles 1000\njueves 1000\nviernes 1000\nsabado 2500\ndomingo 2500\nTotal de la semana: 10000"
+    }
+  },
+  {
+    "id": "ej-46",
+    "nombre": "Resumen de notas del curso",
+    "tema": "bucles",
+    "subtema": "for y range",
+    "tipo": "desde-cero",
+    "uso": "solemne",
+    "dificultad": 3,
+    "elo": 1500,
+    "enunciado": "Escribe la función resumen(notas) que recorra la lista de notas con for y range, ignorando las que estén fuera del rango 1.0 a 7.0. Debe contar las aprobadas (4.0 o más), las reprobadas y calcular el promedio de las notas válidas con un decimal; si no queda ninguna nota válida, devuelve «sin notas válidas». Al final muestra el resumen del curso y el de una lista vacía.",
+    "fecha": "2026-12-03",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "notas = [7.0, 4.0, 1.2, 8.5, 3.9, 5.5, -1.0]\n\n# Escribe aquí la función resumen(notas), que use un bucle for\n# con range para recorrer la lista, salte las notas inválidas\n# (menores que 1.0 o mayores que 7.0), cuente aprobadas y\n# reprobadas, y calcule el promedio de las notas válidas.\n# Devuelve el texto «sin notas válidas» si la lista queda vacía.\n\nprint(resumen(notas))\nprint(resumen([]))",
+      "solucion": "def resumen(notas):\n    validas = 0\n    aprobadas = 0\n    suma = 0\n    for i in range(len(notas)):\n        nota = notas[i]\n        if nota < 1.0 or nota > 7.0:\n            continue\n        validas += 1\n        suma += nota\n        if nota >= 4.0:\n            aprobadas += 1\n    if validas == 0:\n        return \"sin notas válidas\"\n    return f\"{aprobadas} aprobadas, {validas - aprobadas} reprobadas, promedio {suma / validas:.1f}\"\n\nnotas = [7.0, 4.0, 1.2, 8.5, 3.9, 5.5, -1.0]\nprint(resumen(notas))\nprint(resumen([]))",
+      "requiere": [
+        "for",
+        "if",
+        "print",
+        "lista"
+      ],
+      "salidaEsperada": "3 aprobadas, 2 reprobadas, promedio 4.3\nsin notas válidas",
+      "casos": [
+        {
+          "entrada": "resumen([7.0, 4.0, 1.2, 8.5, 3.9, 5.5])",
+          "salida": "'3 aprobadas, 2 reprobadas, promedio 4.3'"
+        },
+        {
+          "entrada": "resumen([])",
+          "salida": "'sin notas válidas'"
+        },
+        {
+          "entrada": "resumen([4.0, 4.0, 1.0])",
+          "salida": "'2 aprobadas, 1 reprobadas, promedio 3.0'"
+        }
+      ]
+    }
+  },
+  {
+    "id": "ej-47",
+    "nombre": "Compras canceladas en la feria",
+    "tema": "bucles",
+    "subtema": "while",
+    "tipo": "arrastre",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Completa el programa para que recorra la lista de montos con un bucle while y sume solo las compras válidas de la feria, saltando las compras canceladas (monto 0). Debes contar cuántas compras válidas hubo y el total en pesos.",
+    "fecha": "2026-10-06",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "montos = [2500, 0, 4300, 1800, 0, 6200]\nindice = 0\ntotal = {{0}}\ncompras = {{0}}\nwhile indice {{<}} len(montos):\n    if montos[indice] == 0:\n        indice += 1\n        {{continue}}\n    total += montos[indice]\n    compras += 1\n    indice += 1\nprint(\"Compras validas:\", compras, \"Total: $\", total)",
+      "distractores": [
+        "break",
+        "indice <= len(montos)",
+        "indice = 1",
+        "total = 1"
+      ],
+      "salidaEsperada": "Compras validas: 4 Total: $ 14800"
+    }
+  },
+  {
+    "id": "ej-48",
+    "nombre": "Recarga de saldo celular",
+    "tema": "bucles",
+    "subtema": "while",
+    "tipo": "explicacion",
+    "uso": "clase",
+    "dificultad": 3,
+    "elo": 1500,
+    "enunciado": "Observa cómo un bucle while recorre una lista fija de consumos de celular usando un índice manual. El programa debe ignorar montos negativos o nulos, detenerse cuando el saldo no alcance y mostrar el total consumido junto al saldo final.",
+    "fecha": "2026-11-12",
+    "autorId": "prof-01",
+    "contenido": {
+      "lineas": [
+        {
+          "codigo": "saldo = 2500",
+          "explicacion": "Define el saldo de partida en pesos, el límite que el bucle nunca puede dejar en negativo"
+        },
+        {
+          "codigo": "consumos = [500, 800, 0, 1200, -300, 900]",
+          "explicacion": "Lista fija de montos que incluye casos borde: un cero, un negativo y uno mayor que el saldo"
+        },
+        {
+          "codigo": "indice = 0",
+          "explicacion": "Crea el contador manual que reemplaza a range y controla el avance dentro de la lista"
+        },
+        {
+          "codigo": "total = 0",
+          "explicacion": "Acumulador que guarda cuánto se consumió realmente, independiente de lo que se descarte"
+        },
+        {
+          "codigo": "while indice < len(consumos):",
+          "explicacion": "El bucle sigue mientras queden elementos por revisar en la lista"
+        },
+        {
+          "codigo": "    consumo = consumos[indice]",
+          "explicacion": "Toma el monto de la posición actual del índice"
+        },
+        {
+          "codigo": "    indice += 1",
+          "explicacion": "Avanza el contador antes de cualquier salto, así los continue y break no dejan el bucle infinito"
+        },
+        {
+          "codigo": "    if consumo < 0:",
+          "explicacion": "Detecta el caso borde de un monto negativo, que no tiene sentido como consumo"
+        },
+        {
+          "codigo": "        print(\"Monto negativo ignorado\")",
+          "explicacion": "Avisa que ese registro se descartó, dejando visible la decisión del programa"
+        },
+        {
+          "codigo": "        continue",
+          "explicacion": "Salta directamente a la siguiente vuelta, sin restar saldo ni acumular"
+        },
+        {
+          "codigo": "    if consumo == 0:",
+          "explicacion": "Segundo caso borde: un consumo en cero no altera el saldo, así que tampoco se procesa"
+        },
+        {
+          "codigo": "        continue",
+          "explicacion": "Descarta el cero con el mismo criterio, evitando sumarlo al total por nada"
+        }
+      ],
+      "salidaEsperada": "Monto negativo ignorado"
+    }
+  },
+  {
+    "id": "ej-49",
+    "nombre": "Retiros del cajero",
+    "tema": "bucles",
+    "subtema": "while",
+    "tipo": "desde-cero",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "Tienes $30.000 en la cuenta y retiras de a $10.000 mientras te alcance el saldo. Muestra un mensaje por cada retiro con el saldo restante y al final el saldo que quedó.",
+    "fecha": "2026-09-15",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "saldo = 30000\n# Retira de a 10000 mientras el saldo alcance\n# Después muestra el saldo final",
+      "solucion": "saldo = 30000\nwhile saldo >= 10000:\n    saldo -= 10000\n    print(f\"Retiro de $10000. Saldo: ${saldo}\")\nprint(f\"Saldo final: ${saldo}\")",
+      "requiere": [
+        "while",
+        "print"
+      ],
+      "salidaEsperada": "Retiro de $10000. Saldo: $20000\nRetiro de $10000. Saldo: $10000\nRetiro de $10000. Saldo: $0\nSaldo final: $0",
+      "casos": []
+    }
+  },
+  {
+    "id": "ej-50",
+    "nombre": "Boleta del súper filtrada",
+    "tema": "bucles",
+    "subtema": "break y continue",
+    "tipo": "arrastre",
+    "uso": "clase",
+    "dificultad": 3,
+    "elo": 1500,
+    "enunciado": "Completa el programa que recorre los montos de una boleta del súper: descarta los que no suman (cero o negativos) y acumula los válidos. Además, detén el recorrido en cuanto el total alcance el tope de gasto. Cuida que el conteo de compras válidas solo avance cuando el monto de verdad se descuenta.",
+    "fecha": "2026-10-22",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "compras = [3500, -1200, 0, 7800, 2400, -900, 5000, 1500, 6000]\nlimite = 20000\ntotal = {{0}}\nvalidas = 0\nfor monto in {{compras}}:\n    if monto <= 0:\n        {{continue}}\n    total {{+=}} monto\n    validas += 1\n    if total >= limite:\n        {{break}}\nprint(f\"Compras válidas: {validas}\")\nprint(f\"Total gastado: ${total}\")",
+      "distractores": [
+        "pass",
+        ">",
+        "-=",
+        "range(len(compras))"
+      ],
+      "salidaEsperada": "Compras válidas: 5\nTotal gastado: $20200"
+    }
+  },
+  {
+    "id": "ej-51",
+    "nombre": "Ventas grandes del kiosco",
+    "tema": "bucles",
+    "subtema": "break y continue",
+    "tipo": "explicacion",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "Observa cómo este programa salta las ventas en cero y en qué momento detiene el recorrido de la lista de montos.",
+    "fecha": "2026-11-28",
+    "autorId": "prof-01",
+    "contenido": {
+      "lineas": [
+        {
+          "codigo": "montos = [2500, 0, 12000, 900]",
+          "explicacion": "Guarda en una lista fija los montos cobrados en el kiosco, en pesos chilenos; el 0 representa una venta bonificada"
+        },
+        {
+          "codigo": "total = 0",
+          "explicacion": "Crea el acumulador en cero, donde se irán sumando solo los montos válidos"
+        },
+        {
+          "codigo": "for monto in montos:",
+          "explicacion": "Recorre la lista elemento por elemento, tomando cada monto en la variable monto"
+        },
+        {
+          "codigo": "    if monto == 0:",
+          "explicacion": "Pregunta si el monto actual es una venta bonificada, es decir, 0 pesos"
+        },
+        {
+          "codigo": "        continue",
+          "explicacion": "Salta directamente a la siguiente vuelta del bucle, sin sumar ni revisar lo que viene después"
+        },
+        {
+          "codigo": "    if monto > 10000:",
+          "explicacion": "Detecta el monto grande (más de 10.000 pesos) que marca el fin del registro"
+        },
+        {
+          "codigo": "        break",
+          "explicacion": "Termina el bucle de inmediato: el resto de la lista no se revisa"
+        },
+        {
+          "codigo": "    total += monto",
+          "explicacion": "Suma el monto al acumulador; solo se ejecuta si no hubo continue ni break"
+        },
+        {
+          "codigo": "print(total)",
+          "explicacion": "Muestra el total final, que en esta lista queda en 3400 pesos"
+        }
+      ],
+      "salidaEsperada": "2500"
+    }
+  },
+  {
+    "id": "ej-52",
+    "nombre": "Fila del consultorio",
+    "tema": "bucles",
+    "subtema": "break y continue",
+    "tipo": "desde-cero",
+    "uso": "control",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Dada la lista de registros de la fila del consultorio, muestra el nombre de cada paciente atendido. Debes saltar con continue los registros que digan «cancelado» y detener el recorrido con break cuando aparezca «FIN».",
+    "fecha": "2026-10-01",
+    "autorId": "prof-01",
+    "contenido": {
+      "inicial": "fila = [\"Ana\", \"cancelado\", \"Luis\", \"Camila\", \"FIN\", \"Pedro\"]\n# Recorre la fila y decide qué hacer con cada registro",
+      "solucion": "fila = [\"Ana\", \"cancelado\", \"Luis\", \"Camila\", \"FIN\", \"Pedro\"]\natendidos = 0\nfor nombre in fila:\n    if nombre == \"cancelado\":\n        continue\n    if nombre == \"FIN\":\n        break\n    atendidos += 1\n    print(f\"Atendido: {nombre}\")\nprint(f\"Total atendidos: {atendidos}\")",
+      "requiere": [
+        "for",
+        "if",
+        "print"
+      ],
+      "salidaEsperada": "Atendido: Ana\nAtendido: Luis\nAtendido: Camila\nTotal atendidos: 3",
+      "casos": []
+    }
+  },
+  {
+    "id": "ej-53",
+    "nombre": "Cajas de frutillas de la feria",
+    "tema": "bucles",
+    "subtema": "Acumuladores",
+    "tipo": "arrastre",
+    "uso": "clase",
+    "dificultad": 1,
+    "elo": 1000,
+    "enunciado": "Completa el programa para acumular el precio de las cajas de frutillas que llevó Camila y mostrar el total en pesos.",
+    "fecha": "2026-11-07",
+    "autorId": "prof-01",
+    "contenido": {
+      "codigo": "total = {{0}}\nfor caja in [4500, 3200, 5100, 2800]:\n    total {{+=}} caja\nprint(\"Total a pagar: $\", total)",
+      "distractores": [
+        "total = 1",
+        "for caja in range(4):",
+        "total = -caja"
+      ],
+      "salidaEsperada": "Total a pagar: $ 15600"
+    }
+  },
+  {
+    "id": "ej-54",
+    "nombre": "Gastos del viaje a Valparaíso",
+    "tema": "bucles",
+    "subtema": "Acumuladores",
+    "tipo": "explicacion",
+    "uso": "clase",
+    "dificultad": 2,
+    "elo": 1250,
+    "enunciado": "Observa el programa: acumula lo gastado en un viaje y cuenta cuántos días se pasó del límite diario. Presta atención al continue y a los dos acumuladores que trabajan al mismo tiempo.",
+    "fecha": "2026-09-10",
+    "autorId": "prof-01",
+    "contenido": {
+      "lineas": [
+        {
+          "codigo": "gastos = [4500, 12000, 0, 8700, 3200]",
+          "explicacion": "Lista fija de pesos gastados en cada día del viaje; el 0 marca un día sin registro"
+        },
+        {
+          "codigo": "total = 0",
+          "explicacion": "Primer acumulador: guarda la suma de todo lo efectivamente gastado"
+        },
+        {
+          "codigo": "sobre_limite = 0",
+          "explicacion": "Segundo acumulador: cuenta los días que superaron el tope diario"
+        },
+        {
+          "codigo": "limite = 8000",
+          "explicacion": "Tope de gasto por día en pesos, usado como comparación en el bucle"
+        },
+        {
+          "codigo": "for i in range(len(gastos)):",
+          "explicacion": "Recorre los índices de la lista: range(len(...)) produce 0, 1, 2, 3 y 4"
+        },
+        {
+          "codigo": "    if gastos[i] == 0:",
+          "explicacion": "Detecta el día cuyo registro falta (valor cero)"
+        },
+        {
+          "codigo": "        continue",
+          "explicacion": "Salta el resto del ciclo en ese día, así no se acumula nada para él"
+        },
+        {
+          "codigo": "    total += gastos[i]",
+          "explicacion": "Suma el gasto del día al acumulador total; solo se ejecuta si no hubo continue"
+        },
+        {
+          "codigo": "    if gastos[i] > limite:",
+          "explicacion": "Pregunta si el gasto del día pasó el tope de 8000 pesos"
+        },
+        {
+          "codigo": "        sobre_limite += 1",
+          "explicacion": "Avanza el contador de días excedidos en una unidad"
+        },
+        {
+          "codigo": "print(\"Total gastado: $\" + str(total))",
+          "explicacion": "Muestra el acumulado final convertido a texto para poder unir el símbolo de peso"
+        },
+        {
+          "codigo": "print(\"Días sobre $8.000:\", sobre_limite)",
+          "explicacion": "Imprime cuántas veces se superó el límite durante el viaje"
+        }
+      ],
+      "salidaEsperada": "Total gastado: $28400\nDías sobre $8.000: 2"
+    }
   }
 ]

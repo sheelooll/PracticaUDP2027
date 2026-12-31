@@ -78,22 +78,22 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 6.1
+        "nota": 6.7
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 6.0
+        "nota": 5.9
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 6.5
+        "nota": 6.4
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 6.2
+        "nota": 6.7
       }
     ],
     "historialElo": [
@@ -103,35 +103,35 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1183
+        "elo": 1196
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1264
+        "elo": 1271
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1295
+        "elo": 1307
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1363
+        "elo": 1340
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1412
+        "elo": 1390
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1444
+        "elo": 1479
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1504
+        "elo": 1499
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1568
+        "elo": 1542
       },
       {
         "fecha": "2026-12-07",
@@ -148,22 +148,22 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 5.5
+        "nota": 5.9
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 6.2
+        "nota": 6.3
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 5.8
+        "nota": 7.0
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 6.7
+        "nota": 6.5
       }
     ],
     "historialElo": [
@@ -173,35 +173,35 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1175
+        "elo": 1209
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1221
+        "elo": 1217
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1276
+        "elo": 1300
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1349
+        "elo": 1342
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1389
+        "elo": 1367
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1450
+        "elo": 1410
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1494
+        "elo": 1486
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1524
+        "elo": 1527
       },
       {
         "fecha": "2026-12-07",
@@ -218,7 +218,7 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 5.1
+        "nota": 5.6
       },
       {
         "evaluacion": "Solemne 1",
@@ -228,12 +228,12 @@
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 5.4
+        "nota": 5.3
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 6.4
+        "nota": 6.6
       }
     ],
     "historialElo": [
@@ -243,35 +243,35 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1153
+        "elo": 1165
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1212
+        "elo": 1225
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1255
+        "elo": 1248
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1284
+        "elo": 1282
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1330
+        "elo": 1321
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1381
+        "elo": 1394
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1408
+        "elo": 1418
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1440
+        "elo": 1452
       },
       {
         "fecha": "2026-12-07",
@@ -293,17 +293,17 @@
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 5.9
+        "nota": 5.6
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 6.3
+        "nota": 5.8
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 6.3
+        "nota": 5.6
       }
     ],
     "historialElo": [
@@ -317,23 +317,23 @@
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1206
+        "elo": 1213
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1252
+        "elo": 1216
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1257
+        "elo": 1260
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1312
+        "elo": 1299
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1361
+        "elo": 1352
       },
       {
         "fecha": "2026-11-23",
@@ -341,7 +341,7 @@
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1424
+        "elo": 1444
       },
       {
         "fecha": "2026-12-07",
@@ -358,22 +358,22 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 5.5
+        "nota": 5.4
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 5.5
+        "nota": 4.8
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 5.5
+        "nota": 5.1
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 4.9
+        "nota": 5.0
       }
     ],
     "historialElo": [
@@ -383,11 +383,11 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1150
+        "elo": 1132
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1181
+        "elo": 1155
       },
       {
         "fecha": "2026-10-26",
@@ -395,23 +395,23 @@
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1230
+        "elo": 1258
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1288
+        "elo": 1295
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1301
+        "elo": 1310
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1342
+        "elo": 1352
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1370
+        "elo": 1367
       },
       {
         "fecha": "2026-12-07",
@@ -428,22 +428,22 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 5.4
+        "nota": 4.6
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 5.2
+        "nota": 5.4
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 4.8
+        "nota": 5.6
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 5.8
+        "nota": 5.5
       }
     ],
     "historialElo": [
@@ -453,35 +453,35 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1130
+        "elo": 1116
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1149
+        "elo": 1148
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1160
+        "elo": 1174
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1179
+        "elo": 1220
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1214
+        "elo": 1245
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1270
+        "elo": 1278
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1266
+        "elo": 1286
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1322
+        "elo": 1314
       },
       {
         "fecha": "2026-12-07",
@@ -498,22 +498,22 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 4.7
+        "nota": 5.1
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 4.9
+        "nota": 4.7
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 5.2
+        "nota": 4.8
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 5.1
+        "nota": 4.9
       }
     ],
     "historialElo": [
@@ -523,35 +523,35 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1083
+        "elo": 1105
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1117
+        "elo": 1120
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1134
+        "elo": 1148
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1189
+        "elo": 1154
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1218
+        "elo": 1212
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1215
+        "elo": 1238
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1234
+        "elo": 1232
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1259
+        "elo": 1283
       },
       {
         "fecha": "2026-12-07",
@@ -568,12 +568,12 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 3.9
+        "nota": 4.7
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 4.1
+        "nota": 4.3
       },
       {
         "evaluacion": "Control 2",
@@ -583,7 +583,7 @@
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 4.7
+        "nota": 5.4
       }
     ],
     "historialElo": [
@@ -593,35 +593,35 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1068
+        "elo": 1088
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1108
+        "elo": 1122
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1149
+        "elo": 1151
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1138
+        "elo": 1130
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1159
+        "elo": 1172
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1192
+        "elo": 1202
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1225
+        "elo": 1224
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1258
+        "elo": 1239
       },
       {
         "fecha": "2026-12-07",
@@ -638,22 +638,22 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 4.4
+        "nota": 4.3
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 3.8
+        "nota": 4.5
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 4.3
+        "nota": 3.8
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 4.4
+        "nota": 4.2
       }
     ],
     "historialElo": [
@@ -663,35 +663,35 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1050
+        "elo": 1070
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1065
+        "elo": 1091
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1115
+        "elo": 1084
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1141
+        "elo": 1108
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1150
+        "elo": 1133
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1146
+        "elo": 1143
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1183
+        "elo": 1163
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1199
+        "elo": 1178
       },
       {
         "fecha": "2026-12-07",
@@ -708,12 +708,12 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 4.5
+        "nota": 3.6
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 3.4
+        "nota": 4.4
       },
       {
         "evaluacion": "Control 2",
@@ -733,35 +733,35 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1051
+        "elo": 1028
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1040
+        "elo": 1075
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1071
+        "elo": 1061
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1074
+        "elo": 1095
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1080
+        "elo": 1111
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1123
+        "elo": 1094
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1127
+        "elo": 1125
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1135
+        "elo": 1136
       },
       {
         "fecha": "2026-12-07",
@@ -778,22 +778,22 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 4.1
+        "nota": 4.2
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 3.1
+        "nota": 3.3
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 3.5
+        "nota": 3.2
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 3.6
+        "nota": 3.7
       }
     ],
     "historialElo": [
@@ -803,35 +803,35 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1046
+        "elo": 1015
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1051
+        "elo": 1018
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1030
+        "elo": 1048
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1032
+        "elo": 1029
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1076
+        "elo": 1047
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1068
+        "elo": 1044
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1074
+        "elo": 1076
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1086
+        "elo": 1064
       },
       {
         "fecha": "2026-12-07",
@@ -848,22 +848,22 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 3.3
+        "nota": 3.0
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 3.8
+        "nota": 4.0
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 3.7
+        "nota": 3.2
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 3.8
+        "nota": 3.1
       }
     ],
     "historialElo": [
@@ -873,35 +873,35 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1030
+        "elo": 1013
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1031
-      },
-      {
-        "fecha": "2026-10-26",
         "elo": 1016
       },
       {
+        "fecha": "2026-10-26",
+        "elo": 1030
+      },
+      {
         "fecha": "2026-11-02",
-        "elo": 1039
+        "elo": 1029
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1020
+        "elo": 1033
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1015
+        "elo": 1012
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1018
+        "elo": 1034
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1028
+        "elo": 1051
       },
       {
         "fecha": "2026-12-07",
@@ -918,22 +918,22 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 3.3
+        "nota": 3.0
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 3.6
+        "nota": 2.9
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 2.8
+        "nota": 2.9
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 2.6
+        "nota": 2.9
       }
     ],
     "historialElo": [
@@ -943,35 +943,35 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 992
+        "elo": 1011
       },
       {
         "fecha": "2026-10-19",
-        "elo": 985
+        "elo": 986
       },
       {
         "fecha": "2026-10-26",
-        "elo": 972
+        "elo": 994
       },
       {
         "fecha": "2026-11-02",
-        "elo": 979
+        "elo": 963
       },
       {
         "fecha": "2026-11-09",
-        "elo": 993
+        "elo": 969
       },
       {
         "fecha": "2026-11-16",
-        "elo": 968
+        "elo": 994
       },
       {
         "fecha": "2026-11-23",
-        "elo": 979
+        "elo": 973
       },
       {
         "fecha": "2026-11-30",
-        "elo": 976
+        "elo": 979
       },
       {
         "fecha": "2026-12-07",
@@ -988,22 +988,22 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 5.6
+        "nota": 5.9
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 6.5
+        "nota": 6.4
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 5.5
+        "nota": 6.5
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 6.1
+        "nota": 5.9
       }
     ],
     "historialElo": [
@@ -1013,35 +1013,35 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1162
+        "elo": 1201
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1243
+        "elo": 1244
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1289
+        "elo": 1251
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1318
+        "elo": 1291
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1347
+        "elo": 1354
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1381
+        "elo": 1402
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1443
+        "elo": 1459
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1472
+        "elo": 1502
       },
       {
         "fecha": "2026-12-07",
@@ -1058,22 +1058,22 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 5.5
+        "nota": 4.8
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 4.8
+        "nota": 4.9
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 4.8
+        "nota": 5.8
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 4.8
+        "nota": 5.5
       }
     ],
     "historialElo": [
@@ -1083,35 +1083,35 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1127
+        "elo": 1132
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1178
+        "elo": 1166
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1210
+        "elo": 1169
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1206
+        "elo": 1230
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1240
+        "elo": 1251
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1301
+        "elo": 1304
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1297
+        "elo": 1332
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1336
+        "elo": 1350
       },
       {
         "fecha": "2026-12-07",
@@ -1128,22 +1128,22 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 4.8
+        "nota": 4.7
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 4.6
+        "nota": 4.2
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 5.1
+        "nota": 4.3
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 4.4
+        "nota": 4.8
       }
     ],
     "historialElo": [
@@ -1153,35 +1153,35 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1114
+        "elo": 1098
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1139
+        "elo": 1132
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1174
+        "elo": 1175
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1184
+        "elo": 1176
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1188
+        "elo": 1226
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1235
+        "elo": 1226
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1265
+        "elo": 1261
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1268
+        "elo": 1272
       },
       {
         "fecha": "2026-12-07",
@@ -1198,17 +1198,17 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 4.6
+        "nota": 4.1
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 3.8
+        "nota": 5.1
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 4.7
+        "nota": 5.2
       },
       {
         "evaluacion": "Solemne 2",
@@ -1223,35 +1223,35 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1081
+        "elo": 1091
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1102
+        "elo": 1086
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1115
+        "elo": 1111
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1119
+        "elo": 1126
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1149
+        "elo": 1152
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1174
+        "elo": 1155
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1186
+        "elo": 1176
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1208
+        "elo": 1218
       },
       {
         "fecha": "2026-12-07",
@@ -1268,22 +1268,22 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 4.9
+        "nota": 5.8
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 5.9
+        "nota": 6.0
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 5.4
+        "nota": 5.6
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 6.4
+        "nota": 5.8
       }
     ],
     "historialElo": [
@@ -1293,7 +1293,7 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1143
+        "elo": 1140
       },
       {
         "fecha": "2026-10-19",
@@ -1301,27 +1301,27 @@
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1245
+        "elo": 1239
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1248
+        "elo": 1272
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1289
+        "elo": 1316
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1342
+        "elo": 1337
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1382
+        "elo": 1391
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1423
+        "elo": 1413
       },
       {
         "fecha": "2026-12-07",
@@ -1338,22 +1338,22 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 3.8
+        "nota": 4.0
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 4.2
+        "nota": 4.5
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 4.5
+        "nota": 4.3
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 4.5
+        "nota": 4.4
       }
     ],
     "historialElo": [
@@ -1363,19 +1363,19 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1060
+        "elo": 1050
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1055
+        "elo": 1068
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1083
+        "elo": 1067
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1086
+        "elo": 1116
       },
       {
         "fecha": "2026-11-09",
@@ -1383,15 +1383,15 @@
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1136
+        "elo": 1111
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1122
+        "elo": 1129
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1158
+        "elo": 1133
       },
       {
         "fecha": "2026-12-07",
@@ -1408,22 +1408,22 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 4.7
+        "nota": 4.6
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 5.4
+        "nota": 5.6
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 5.7
+        "nota": 5.8
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 5.9
+        "nota": 5.2
       }
     ],
     "historialElo": [
@@ -1433,35 +1433,35 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1139
+        "elo": 1154
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1157
+        "elo": 1153
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1213
+        "elo": 1182
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1230
+        "elo": 1242
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1281
+        "elo": 1269
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1291
+        "elo": 1282
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1320
+        "elo": 1351
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1368
+        "elo": 1353
       },
       {
         "fecha": "2026-12-07",
@@ -1478,22 +1478,22 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 4.3
+        "nota": 4.0
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 3.2
+        "nota": 4.0
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 3.8
+        "nota": 3.7
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 3.4
+        "nota": 3.5
       }
     ],
     "historialElo": [
@@ -1503,35 +1503,35 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1026
+        "elo": 1017
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1056
+        "elo": 1019
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1039
+        "elo": 1031
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1069
+        "elo": 1068
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1081
+        "elo": 1042
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1089
+        "elo": 1068
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1063
+        "elo": 1088
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1066
+        "elo": 1072
       },
       {
         "fecha": "2026-12-07",
@@ -1548,22 +1548,22 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 4.6
+        "nota": 5.2
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 4.2
+        "nota": 4.5
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 4.7
+        "nota": 4.1
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 4.2
+        "nota": 5.0
       }
     ],
     "historialElo": [
@@ -1573,15 +1573,15 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 1101
+        "elo": 1106
       },
       {
         "fecha": "2026-10-19",
-        "elo": 1125
+        "elo": 1096
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1127
+        "elo": 1136
       },
       {
         "fecha": "2026-11-02",
@@ -1589,19 +1589,19 @@
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1204
+        "elo": 1179
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1193
+        "elo": 1207
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1229
+        "elo": 1206
       },
       {
         "fecha": "2026-11-30",
-        "elo": 1243
+        "elo": 1270
       },
       {
         "fecha": "2026-12-07",
@@ -1618,22 +1618,22 @@
       {
         "evaluacion": "Control 1",
         "fecha": "2026-09-25",
-        "nota": 3.8
+        "nota": 3.6
       },
       {
         "evaluacion": "Solemne 1",
         "fecha": "2026-10-16",
-        "nota": 3.1
+        "nota": 3.2
       },
       {
         "evaluacion": "Control 2",
         "fecha": "2026-11-13",
-        "nota": 3.9
+        "nota": 3.1
       },
       {
         "evaluacion": "Solemne 2",
         "fecha": "2026-12-04",
-        "nota": 3.4
+        "nota": 3.7
       }
     ],
     "historialElo": [
@@ -1643,35 +1643,35 @@
       },
       {
         "fecha": "2026-10-12",
-        "elo": 998
+        "elo": 1023
       },
       {
         "fecha": "2026-10-19",
-        "elo": 987
+        "elo": 995
       },
       {
         "fecha": "2026-10-26",
-        "elo": 1003
+        "elo": 1007
       },
       {
         "fecha": "2026-11-02",
-        "elo": 1030
+        "elo": 1016
       },
       {
         "fecha": "2026-11-09",
-        "elo": 1008
+        "elo": 1028
       },
       {
         "fecha": "2026-11-16",
-        "elo": 1032
+        "elo": 1015
       },
       {
         "fecha": "2026-11-23",
-        "elo": 1002
+        "elo": 1030
       },
       {
         "fecha": "2026-11-30",
-        "elo": 996
+        "elo": 1035
       },
       {
         "fecha": "2026-12-07",

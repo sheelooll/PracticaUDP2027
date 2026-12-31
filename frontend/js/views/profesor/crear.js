@@ -4,7 +4,7 @@ import { ir } from '../../core/router.js';
 import { respuestasDe, revisarSintaxis, CONSTRUCCIONES } from '../../core/verificador.js';
 import { TIPOS, USOS, DIFICULTADES, listarOntologia, obtenerEjercicio, guardarEjercicio } from '../../services/ejercicioService.js';
 import { listarDocumentos } from '../../services/documentoService.js';
-import { generarEjercicio } from '../../services/iaService.js';
+import { estadoIA, generarEjercicio } from '../../services/iaService.js';
 import { crearArbol } from '../../components/ontologia.js';
 import { crearEditor } from '../../components/editor.js';
 import { crearArrastre } from '../../components/arrastre.js';
@@ -84,8 +84,19 @@ export async function crear({ sesion, params: [id] }) {
     const instrucciones = h('textarea', { rows: 4, placeholder: 'Por ejemplo: usa un contexto de deportes y evita las listas' });
     const base = h('select', {}, opciones([['', 'Sin documento'], ...documentos.map((x) => [x.id, x.titulo])]));
     const boton = h('button', { type: 'button', class: 'boton boton-ancho' }, 'Cargar borrador de ejemplo');
+    const estado = h('p', { class: 'ia-estado' }, 'Buscando el modelo…');
+    const detalle = h('p', {}, 'Aquí generará el enunciado, el código y los casos de prueba. Por ahora carga un ejemplo del tema elegido y no usa tus indicaciones.');
+    let textoBoton = boton.textContent;
+    estadoIA().then((ia) => {
+      if (!ia?.conectado) { estado.textContent = 'Sin conectar'; return; }
+      estado.textContent = ia.modelo ? `Conectado: ${ia.modelo}` : 'Conectado';
+      estado.classList.add('conectado');
+      detalle.textContent = 'Genera el enunciado, el código y los casos de prueba con tus indicaciones. El código se ejecuta antes de mostrártelo. Tarda cerca de un minuto.';
+      boton.textContent = textoBoton = 'Generar con IA';
+    });
     boton.addEventListener('click', async () => {
       boton.disabled = true;
+      boton.textContent = 'Generando…';
       error.textContent = '';
       try {
         const b = await generarEjercicio({ tema: d.tema, tipo: d.tipo, uso: uso.value, dificultad: Number(dificultad.value), documentoId: base.value || null, instrucciones: instrucciones.value });
@@ -94,12 +105,12 @@ export async function crear({ sesion, params: [id] }) {
         d.subtema = b.subtema;
         pintarArbol();
         pintarTipo(b.contenido);
-        aviso('Borrador cargado. Revísalo antes de guardar.');
+        aviso(b.simulado ? 'Borrador de ejemplo cargado. Revísalo antes de guardar.' : 'Borrador generado por la IA. Revísalo antes de guardar.');
       } catch (e) { aviso(e.message, 'error'); }
       boton.disabled = false;
+      boton.textContent = textoBoton;
     });
-    return h('aside', { class: 'ia' }, h('h2', {}, 'Modelo de IA #1'), h('p', { class: 'ia-estado' }, 'Sin conectar'),
-      h('p', {}, 'Aquí generará el enunciado, el código y los casos de prueba. Por ahora carga un ejemplo del tema elegido y no usa tus indicaciones.'),
+    return h('aside', { class: 'ia' }, h('h2', {}, 'Modelo de IA #1'), estado, detalle,
       campo('Documento base', base), campo('Indicaciones', instrucciones), boton);
   }
 }
